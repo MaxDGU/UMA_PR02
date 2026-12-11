@@ -1,7 +1,26 @@
-# Paper figure/table → raw data map (EMNLP submission)
+# Paper figure/table → raw data map (arXiv / EMNLP submission)
 
 Plotting scripts for every figure live in `writing/figure_scripts/` (paths inside
 them point at della; swap the input paths for the copies in this directory).
+
+## Final Paper Results (KL-Regularized Stage 2, Held-Out Problems & Students)
+The final arXiv/paper Figures 3, 4, 5, 10 and Table 2 use 5-epoch KL-regularized
+Stage 2 human fine-tuning (`best` by val NLL) on held-out problems and held-out
+students in both domains, rebuilt by `writing/figure_scripts/rebuild_paper_figures_pathB.py`:
+- **Fractions ($\beta=0.50$, 5 seeds `42–46`):** `fraction_kl_sweep/rollouts/frac_cpt_kl0p5_seed42..46.csv.gz`
+  and full 1-ep / 5-ep sweep summaries in `fraction_kl_sweep/results/{summary,per_seed}.csv`
+  (MAE 4.8 mean-bar / 5.42 ± 0.46 per-seed; NLL 2.144).
+  - **Figure 4 (Strategy TVD = 0.171):** 2-shot Gemini Flash classifications in
+    `fraction_kl_sweep/tvd_judge/out_flash/chunk_00..15.json` (`tvd_workflow_flash.py`).
+  - **Figures 5 & 10 (1,000-profile grid, $\mathcal{W}_1 = 11.0$, $r = 0.87$):**
+    `fraction_kl_sweep/grid_1000_kl0p5/grid_stage2_r0000..0059.csv.gz` (`eval_grid_1000.py`).
+- **Decimals (structured CoT + $\beta=0.13$, 2-fold held-out problems × 5 seeds `42–46`):**
+  `decimal_reasoning/heldout_problems/rollouts/{cpt_reasoning_structured_kl0p13,direct_reasoning_structured}_fold{0,1}_seed42..46.csv.gz`
+  and pooled/fold summaries in `decimal_reasoning/heldout_problems/results/`
+  (pooled across all 12 unseen problems on the 19 held-out students: MAE 10.9, NLL 1.794).
+  Transcript normalization & verification scripts: `decimal_reasoning/structured_rewrite/`.
+
+---
 
 Every figure and table in the paper repo (ch-shin/emnlp202026-humanlike-math-reasoning)
 maps to per-sample inference outputs in this directory. All rollouts: T=1.0,
@@ -102,13 +121,15 @@ Scripts: `plot_trajectory_at_T10_magh.py`, `plot_frombase_trajectory_at_T10_magh
 `plot_humanft_temperature_curve.py`, `plot_distill_temperature_curve.py`.
 
 ## Checkpoints
-Base-4B checkpoints (both domains, incl. per-epoch fine-tuning trajectories and
-the decimal CV fold models) are on HuggingFace:
-**huggingface.co/MaxDGUPTA/uma-cognitive-llm-checkpoints** (private — ask Max
-for access; its README has the layout and a PeftModel loading snippet).
-The Instruct-2507 canonical checkpoints (distill + distill+humanFT, both
-domains) are there too under `*/instruct_*`; only seed-variance checkpoints
-remain della-only.
+Base-4B checkpoints (both domains, incl. the final KL-regularized Stage 2
+adapters, per-epoch fine-tuning trajectories, and decimal CV fold models) are on
+HuggingFace:
+**https://huggingface.co/MaxDGUPTA/uma-cognitive-llm-checkpoints** (public; its
+README has the full layout and a `PeftModel` loading snippet):
+- **Final paper Fractions (5-ep, $\beta=0.50$, 5 seeds):** `fractions/distill_kl0p5_humanft/seed_42..46`
+- **Final paper Decimals (structured CoT, $\beta=0.13$, 2 folds × 5 seeds):**
+  `decimals/structured_cot_kl0p13_fold0/seed_42..46` and `decimals/structured_cot_kl0p13_fold1/seed_42..46`
+- Earlier unregularized ($\beta=0$), Instruct-2507 (`*/instruct_*`), and panel/model-scaling checkpoints are preserved in the same repo.
 
 della originals under `/scratch/gpfs/GRIFFITHS/mg7411/llm_student/UMA_PR02_feat_humanft/results/transformer_replication/`:
 - Base 4B distill (fractions): `qwen3_4b_panel25_default_base_e1_ailab_20260502_171918_4Bretry_lora/best`

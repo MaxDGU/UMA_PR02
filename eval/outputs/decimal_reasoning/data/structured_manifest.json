@@ -1,0 +1,30 @@
+{
+  "files": {
+    "reasoning_structured_train.csv": {
+      "rows": 660,
+      "subjects": 55,
+      "rows_with_structured_reasoning": 636,
+      "fallback_rows": 24,
+      "sha256": "fe716e95008a258af0fd0ca319942faba565c99546f3f510d9939e2ffec0c3d8"
+    },
+    "reasoning_structured_val.csv": {
+      "rows": 215,
+      "subjects": 18,
+      "rows_with_structured_reasoning": 188,
+      "fallback_rows": 27,
+      "sha256": "983cd25af0677dfa957819d7dd194fcb79951304b4ba596305a260c1dc2d12ca"
+    }
+  },
+  "status_counts": {
+    "train": {
+      "OK": 636,
+      "UNRECOVERABLE": 23,
+      "ORIG_NO_SPEECH": 1
+    },
+    "val": {
+      "OK": 188,
+      "UNRECOVERABLE": 16,
+      "ORIG_NO_SPEECH": 11
+    }
+  }
+}

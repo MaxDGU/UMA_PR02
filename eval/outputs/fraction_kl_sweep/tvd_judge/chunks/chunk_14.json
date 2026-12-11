@@ -1,0 +1,602 @@
+[
+ {
+  "id": "p14_s42_00",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s42_01",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s42_02",
+  "problem": "4/5-3/5",
+  "answer": "1/2",
+  "trace": "I took 5 minus 3 and got 2. I took 4 minus 5 and got 1. I took 4/5 minus 5/3 and got 1/2. I took 4/5 minus 3/5 and got 1/2. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. I subtracted the smaller number from the bigger number. So I got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p14_s42_03",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s42_04",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I did 4 minus 3 and got 1. I did 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s42_05",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s42_06",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s42_07",
+  "problem": "4/5-3/5",
+  "answer": "1/2",
+  "trace": "I took 5 minus 3 and got 2. I took 4 minus 5 and got 1. I took 4/5 minus 5/3 and got 1/2. I took 4/5 minus 3/5 and got 1/2. I thought about flipping the second fraction and changing it to multiplication, but I kept it in this form. I subtracted the smaller number from the bigger number. So I got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p14_s42_08",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s42_09",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s42_10",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s42_11",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s42_12",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s42_13",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s42_14",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s42_15",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s42_16",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s42_17",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s42_18",
+  "problem": "4/5-3/5",
+  "answer": "1/2",
+  "trace": "I took 5 minus 3 and got 2. I took 4 minus 5 and got 1. I took 4/5 minus 5/3 and got 1/2. I took 4/5 minus 3/5 and got 1/2. I thought about flipping the second fraction and changing it to multiplication, but I decided that wasn't necessary. I subtracted the smaller number from the bigger number. So I got 1/2. I checked for a greatest common factor. So I got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p14_s42_19",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1, and I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s43_00",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s43_01",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s43_02",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s43_03",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s43_04",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the numerators. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s43_05",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s43_06",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s43_07",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I subtracted 4 minus 3 to get 1. I subtracted 4/5 minus 3/5 to get 1/5. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s43_08",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s43_09",
+  "problem": "4/5-3/5",
+  "answer": "1/2",
+  "trace": "I took 5 minus 3 and got 2. I took 4 minus 5 and got 1. I took 4/5 minus 5/3 and got 1/2. I took 4/5 minus 3/5 and got 1/2. I thought about flipping the second fraction and changing it to multiplication, but I didn't because it would have changed the whole number part. So I got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p14_s43_10",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s43_11",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s43_12",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s43_13",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s43_14",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1, and I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. I checked for a greatest common factor, and since there isn't one, I kept it as a fraction. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s43_15",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s43_16",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the numerators.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s43_17",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s43_18",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s43_19",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s44_00",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s44_01",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s44_02",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s44_03",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s44_04",
+  "problem": "4/5-3/5",
+  "answer": "0/1",
+  "trace": "I subtracted 4 minus 3 and got 1. I subtracted 5 minus 5 and got 0. I got 0/1. I checked for a greatest common factor. So I got 0/1.\n### answer: 0/1"
+ },
+ {
+  "id": "p14_s44_05",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I did 4/5 minus 3/5. I got 1/5. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s44_06",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s44_07",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s44_08",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s44_09",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s44_10",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s44_11",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s44_12",
+  "problem": "4/5-3/5",
+  "answer": "1/2",
+  "trace": "I took 5 minus 3 and got 2. I took 4 minus 5 and got 1. I took 4/5 minus 5/3 and got 1/2. I took 4/5 minus 3/5 and got 1/2. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. I subtracted the smaller number from the bigger number. So I got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p14_s44_13",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s44_14",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s44_15",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s44_16",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s44_17",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s44_18",
+  "problem": "4/5-3/5",
+  "answer": "1/2",
+  "trace": "I took 5 minus 3 and got 2. I took 4 minus 5 and got 1. I took 4/5 minus 5/3 and got 1/2. I took 4/5 minus 3/5 and got 1/2. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. I subtracted the smaller number from the bigger number. So I got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p14_s44_19",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s45_00",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s45_01",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s45_02",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s45_03",
+  "problem": "4/5-3/5",
+  "answer": "1/2",
+  "trace": "I took 5 minus 3 and got 2. I took 4 minus 5 and got 1. I took 4/5 minus 5/3 and got 1/2. I took 4/5 minus 3/5 and got 1/2. I thought about flipping the second fraction and changing it to multiplication, but I kept it in this form. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p14_s45_04",
+  "problem": "4/5-3/5",
+  "answer": "1/2",
+  "trace": "I took 5 minus 3 and got 2. I took 4 minus 5 and got 1. I got 1. I took 4/5 minus 5/3 and got 1/2. I took 4/5 minus 3/5 and got 1/2. I thought about flipping the second fraction and changing it to multiplication, but I didn't because it wasn't necessary. I subtracted the smaller number from the bigger number. So I got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p14_s45_05",
+  "problem": "4/5-3/5",
+  "answer": "0/1",
+  "trace": "I subtracted 4 minus 3 and got 1. I subtracted 5 minus 5 and got 0. I got 0/1. I subtracted the smaller number from the bigger number. So I got 0/1.\n### answer: 0/1"
+ },
+ {
+  "id": "p14_s45_06",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s45_07",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s45_08",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s45_09",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s45_10",
+  "problem": "4/5-3/5",
+  "answer": "1/2",
+  "trace": "I subtracted 5 minus 3 and got 2. I subtracted 4 minus 5 and got 1. I got 1/2. I subtracted the smaller number from the bigger number. So I got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p14_s45_11",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s45_12",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I subtracted 4 minus 3 and got 1. I subtracted 4/5 minus 3/5 and got 1/5. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s45_13",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s45_14",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s45_15",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s45_16",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I subtracted the smaller number from the bigger number and kept the denominator the same. I subtracted 4 minus 3 and got 1. I subtracted 4/5 minus 3/5 and got 1/5. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s45_17",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s45_18",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s45_19",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s46_00",
+  "problem": "4/5-3/5",
+  "answer": "1/0",
+  "trace": "For 4/5 minus 3/5, I subtracted 4 minus 3 and got 1. I subtracted 5 minus 5 and got 0. I subtracted the smaller number from the bigger number. So I got 1/0.\n### answer: 1/0"
+ },
+ {
+  "id": "p14_s46_01",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s46_02",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s46_03",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I found my answer by subtracting 4 minus 3 and got 1. I kept the bottom number the same, because the bottom numbers are the same.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s46_04",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s46_05",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I just subtracted the smaller number from the bigger number and kept the 5 there, so I got 1/5. I checked for a greatest common factor. 1 and 5 are the only factors for 1, and 1 isn't a factor for 5, so I kept it as 1/5. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s46_06",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s46_07",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s46_08",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s46_09",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s46_10",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s46_11",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s46_12",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s46_13",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s46_14",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s46_15",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s46_16",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s46_17",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s46_18",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5. I subtracted the smaller number from the bigger number. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p14_s46_19",
+  "problem": "4/5-3/5",
+  "answer": "1/5",
+  "trace": "I took 4 minus 3 and got 1. I took 4/5 minus 3/5 and got 1/5.\n### answer: 1/5"
+ }
+]

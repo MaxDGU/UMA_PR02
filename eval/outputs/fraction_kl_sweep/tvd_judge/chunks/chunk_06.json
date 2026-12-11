@@ -1,0 +1,602 @@
+[
+ {
+  "id": "p06_s42_00",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4, took 3 plus 3 and got 6, took 6 plus 3 and got 9, took 9 plus 3 and got 12, took 3 times 4 and got 12. I took 20 divided by 4 and got 5, took 5 times 1 and got 5, took 1 times 5 and got 5. I took 12 plus 5 and got 17. I divided the bigger number by the smaller number and kept only the whole-number part.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s42_01",
+  "problem": "3/5+1/4",
+  "answer": "4/9",
+  "trace": "I took 5 plus 4 and got 9. I took 3 plus 1 and got 4. I took 3/5 plus 1/4 and got 4/9. I thought about changing it to multiplication, but I kept it in this form. So I got 4/9.\n### answer: 4/9"
+ },
+ {
+  "id": "p06_s42_02",
+  "problem": "3/5+1/4",
+  "answer": "7/6",
+  "trace": "I took 5 plus 1 and got 6. I took 3 plus 4 and got 7. I took 3/5 plus 4/1 and got 7/6. I took 3/5 plus 1/4 and got 7/6. I thought about flipping the second fraction and changing it to multiplication, but I kept it in this form. So I got 7/6.\n### answer: 7/6"
+ },
+ {
+  "id": "p06_s42_03",
+  "problem": "3/5+1/4",
+  "answer": "6/7",
+  "trace": "I took 3 plus 4 and got 7. I took 5 plus 1 and got 6. I took 5/3 plus 1/4 and got 6/7. I took 3/5 plus 1/4 and got 6/7. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it as addition.\n### answer: 6/7"
+ },
+ {
+  "id": "p06_s42_04",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I divided the bigger number by the smaller number. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s42_05",
+  "problem": "3/5+1/4",
+  "answer": "4/9",
+  "trace": "I took 5 plus 4 and got 9. I took 3 plus 1 and got 4. I took 3/5 plus 1/4 and got 4/9. I checked for a greatest common factor. So I got 4/9.\n### answer: 4/9"
+ },
+ {
+  "id": "p06_s42_06",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I took 12 plus 5 and got 17. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s42_07",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I divided the bigger number by the smaller number and kept only the whole-number part.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s42_08",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I divided the bigger number by the smaller number and kept only the whole-number part.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s42_09",
+  "problem": "3/5+1/4",
+  "answer": "4/9",
+  "trace": "I took 5 plus 4 and got 9. I took 3 plus 1 and got 4. I took 3/5 plus 1/4 and got 4/9. I checked for a greatest common factor. So I got 4/9.\n### answer: 4/9"
+ },
+ {
+  "id": "p06_s42_10",
+  "problem": "3/5+1/4",
+  "answer": "12/12",
+  "trace": "I added the smaller number to the bigger number to get 12, and then I added the smaller number to the bigger number to get 4, and I got 12/12. I thought about changing the bottom numbers to be the same number, but I didn't do it because it didn't change the answer.\n### answer: 12/12"
+ },
+ {
+  "id": "p06_s42_11",
+  "problem": "3/5+1/4",
+  "answer": "",
+  "trace": "I took 5 times 4 and got 20. I took 4 times 5 and got 20. I took 3 plus 1 and got 4. I took 3/20 plus 1/20 and got 4/20. I took 4 divided by 4 and got 1. I took 3/20 plus 1/20 and got 1/20. I took 20 divided by 4 and got 5. I took 3/20 plus 1/20 and got 1/5. I changed the bottom numbers and kept the top numbers the same. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. I checked for a greatest common factor and then used it to simplify it. So I got 1/5.\n### answer"
+ },
+ {
+  "id": "p06_s42_12",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I divided the bigger number by the smaller number. I used the whole-number part after dividing. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s42_13",
+  "problem": "3/5+1/4",
+  "answer": "6/7",
+  "trace": "I took 3 plus 4 and got 7. I took 5 plus 1 and got 6. I took 5/3 plus 1/4 and got 6/7. I took 3/5 plus 1/4 and got 6/7. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. So I got 6/7.\n### answer: 6/7"
+ },
+ {
+  "id": "p06_s42_14",
+  "problem": "3/5+1/4",
+  "answer": "4/9",
+  "trace": "I took 5 plus 4 and got 9. I took 3 plus 1 and got 4. I took 3/5 plus 1/4 and got 4/9.\n### answer: 4/9"
+ },
+ {
+  "id": "p06_s42_15",
+  "problem": "3/5+1/4",
+  "answer": "4/9",
+  "trace": "I took 5 plus 4 and got 9. I took 3 plus 1 and got 4. I took 3/5 plus 1/4 and got 4/9.\n### answer: 4/9"
+ },
+ {
+  "id": "p06_s42_16",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I worked out that division directly. I divided the bigger number by the smaller number. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s42_17",
+  "problem": "3/5+1/4",
+  "answer": "6/7",
+  "trace": "I took 3 plus 4 and got 7. I took 5 plus 1 and got 6. I took 5/3 plus 1/4 and got 6/7. I took 3/5 plus 1/4 and got 6/7. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. So I got 6/7.\n### answer: 6/7"
+ },
+ {
+  "id": "p06_s42_18",
+  "problem": "3/5+1/4",
+  "answer": "13/20",
+  "trace": "I got 17/20 because 20 divided by 5 is 4 so I multiplied 4 by 3 and got 12. I multiplied 3 by 4 and got 12. I divided 4 by 4 and got 1 so I multiplied 1 by 1 and got 1. I added 12 plus 1 and got 13. I divided 20 by 5 and got 4 so I divided 12 plus 1 and got 13. I worked out that division directly. I checked for a greatest common factor. So I got 13/20.\n### answer: 13/20"
+ },
+ {
+  "id": "p06_s42_19",
+  "problem": "3/5+1/4",
+  "answer": "4/20",
+  "trace": "I took 5 times 4 and got 20. I took 4 times 5 and got 20. I took 3 plus 1 and got 4. I took 3/20 plus 1/20 and got 4/20. I took 3/5 plus 1/4 and got 4/20. I changed the bottom numbers and kept the top numbers the same.\n### answer: 4/20"
+ },
+ {
+  "id": "p06_s43_00",
+  "problem": "3/5+1/4",
+  "answer": "4/9",
+  "trace": "I took 5 plus 4 and got 9. I took 3 plus 1 and got 4. I took 3/5 plus 1/4 and got 4/9. I checked for a greatest common factor. So I got 4/9.\n### answer: 4/9"
+ },
+ {
+  "id": "p06_s43_01",
+  "problem": "3/5+1/4",
+  "answer": "1/5",
+  "trace": "I took 5 times 4 and got 20. I took 4 times 5 and got 20. I took 3 plus 1 and got 4. I took 3/20 plus 1/20 and got 4/20. I took 4 divided by 4 and got 1. I took 3/20 plus 1/20 and got 1/20. I took 20 divided by 4 and got 5. I took 3/20 plus 1/20 and got 1/5. I changed the bottom numbers and kept the top numbers the same. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor and then used it to simplify it. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p06_s43_02",
+  "problem": "3/5+1/4",
+  "answer": "6/7",
+  "trace": "I took 3 plus 4 and got 7. I took 5 plus 1 and got 6. I took 5/3 plus 1/4 and got 6/7. I took 3/5 plus 1/4 and got 6/7.\n### answer: 6/7"
+ },
+ {
+  "id": "p06_s43_03",
+  "problem": "3/5+1/4",
+  "answer": "4/20",
+  "trace": "I took 5 times 4 and got 20. I took 4 times 5 and got 20. I took 3 plus 1 and got 4. I took 3/20 plus 1/20 and got 4/20. I took 3/5 plus 1/4 and got 4/20. I changed the bottom numbers and kept the top numbers the same.\n### answer: 4/20"
+ },
+ {
+  "id": "p06_s43_04",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing. I checked for a greatest common factor. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s43_05",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I took 12 plus 5 and got 17. I checked for a greatest common factor. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s43_06",
+  "problem": "3/5+1/4",
+  "answer": "4/20",
+  "trace": "I took 5 times 4 and got 20. I took 4 times 5 and got 20. I took 3 plus 1 and got 4. I took 3/20 plus 1/20 and got 4/20. I took 3/5 plus 1/4 and got 4/20.\n### answer: 4/20"
+ },
+ {
+  "id": "p06_s43_07",
+  "problem": "3/5+1/4",
+  "answer": "4/9",
+  "trace": "I took 5 plus 4 and got 9. I took 3 plus 1 and got 4. I took 3/5 plus 1/4 and got 4/9.\n### answer: 4/9"
+ },
+ {
+  "id": "p06_s43_08",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I took 12 plus 5 and got 17. I checked for a greatest common factor. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s43_09",
+  "problem": "3/5+1/4",
+  "answer": "4/9",
+  "trace": "I took 5 plus 4 and got 9. I took 3 plus 1 and got 4. I took 3/5 plus 1/4 and got 4/9.\n### answer: 4/9"
+ },
+ {
+  "id": "p06_s43_10",
+  "problem": "3/5+1/4",
+  "answer": "4/9",
+  "trace": "I took 5 plus 4 and got 9. I took 3 plus 1 and got 4. I took 3/5 plus 1/4 and got 4/9. I checked for a greatest common factor. So I got 4/9.\n### answer: 4/9"
+ },
+ {
+  "id": "p06_s43_11",
+  "problem": "3/5+1/4",
+  "answer": "4/9",
+  "trace": "I took 5 plus 4 and got 9. I took 3 plus 1 and got 4. I took 3/5 plus 1/4 and got 4/9. I thought about changing the bottom numbers, but I didn't have to.\n### answer: 4/9"
+ },
+ {
+  "id": "p06_s43_12",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I worked out that division directly. I checked for a greatest common factor. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s43_13",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 9 plus 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 17/20\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s43_14",
+  "problem": "3/5+1/4",
+  "answer": "4/9",
+  "trace": "I took 5 plus 4 and got 9. I took 3 plus 1 and got 4. I took 3/5 plus 1/4 and got 4/9.\n### answer: 4/9"
+ },
+ {
+  "id": "p06_s43_15",
+  "problem": "3/5+1/4",
+  "answer": "4/9",
+  "trace": "I took 5 plus 4 and got 9. I took 3 plus 1 and got 4. I took 3/5 plus 1/4 and got 4/9. I checked for a greatest common factor. So I got 4/9.\n### answer: 4/9"
+ },
+ {
+  "id": "p06_s43_16",
+  "problem": "3/5+1/4",
+  "answer": "4/9",
+  "trace": "I took 5 plus 4 and got 9. I took 3 plus 1 and got 4. I took 3/5 plus 1/4 and got 4/9. I checked for a greatest common factor. So I got 4/9.\n### answer: 4/9"
+ },
+ {
+  "id": "p06_s43_17",
+  "problem": "3/5+1/4",
+  "answer": "6/7",
+  "trace": "I took 3 plus 4 and got 7. I took 5 plus 1 and got 6. I took 5/3 plus 1/4 and got 6/7. I took 3/5 plus 1/4 and got 6/7.\n### answer: 6/7"
+ },
+ {
+  "id": "p06_s43_18",
+  "problem": "3/5+1/4",
+  "answer": "7/6",
+  "trace": "I took 5 plus 1 and got 6. I took 3 plus 4 and got 7. I took 3/5 plus 4/1 and got 7/6. I took 3/5 plus 1/4 and got 7/6. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. So I got 7/6.\n### answer: 7/6"
+ },
+ {
+  "id": "p06_s43_19",
+  "problem": "3/5+1/4",
+  "answer": "6/7",
+  "trace": "I took 3 plus 4 and got 7. I took 5 plus 1 and got 6. I took 5/3 plus 1/4 and got 6/7. I took 3/5 plus 1/4 and got 6/7. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. So I got 6/7.\n### answer: 6/7"
+ },
+ {
+  "id": "p06_s44_00",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s44_01",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I took 12 plus 5 and got 17. I checked for a greatest common factor. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s44_02",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s44_03",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "For this answer I took 20 divided by 5 and got 4. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 9 plus 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I divided the bigger number by the smaller number and kept only the whole-number part.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s44_04",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I took 12 plus 5 and got 17. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s44_05",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I took 12 plus 5 and got 17. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s44_06",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I took 12 plus 5 and got 17. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s44_07",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I took 12 plus 5 and got 17. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s44_08",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I took 12 plus 5 and got 17. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s44_09",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4, and then I took 4 times 3 and got 12, and then I took 3 times 4 and got 12. I took 20 divided by 4 and got 5, and then I took 5 times 1 and got 5, and then I took 1 times 5 and got 5. I took 2 plus 5 and got 7, and then I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s44_10",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "For each fraction, I had to add 20 divided by 5 and get 4 and 4 times 3 and get 12. I had to add 3 times 4 and get 12. I had to add 20 divided by 4 and get 5 and 1 times 5 and get 5. I had to add 5 plus 1 and get 6. I had to add 12 plus 5 and get 17. I used the whole-number part after dividing. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s44_11",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 9 plus 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I divided the bigger number by the smaller number. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s44_12",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 9 plus 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing. I checked for a greatest common factor. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s44_13",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I divided the bigger number by the smaller number. I used the whole-number part after dividing. I checked for a greatest common factor. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s44_14",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s44_15",
+  "problem": "3/5+1/4",
+  "answer": "6/7",
+  "trace": "I took 3 plus 4 and got 7. I took 5 plus 1 and got 6. I took 5/3 plus 1/4 and got 6/7. I took 3/5 plus 1/4 and got 6/7. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. So I got 6/7.\n### answer: 6/7"
+ },
+ {
+  "id": "p06_s44_16",
+  "problem": "3/5+1/4",
+  "answer": "4/9",
+  "trace": "I took 5 plus 4 and got 9. I took 3 plus 1 and got 4. I took 3/5 plus 1/4 and got 4/9. I checked for a greatest common factor. So I got 4/9.\n### answer: 4/9"
+ },
+ {
+  "id": "p06_s44_17",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 9 plus 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s44_18",
+  "problem": "3/5+1/4",
+  "answer": "4/9",
+  "trace": "I did addition. I put 5 plus 4 and got 9. I put 3 plus 1 and got 4. I put 3/5 plus 1/4 and got 4/9. I thought about changing it to multiplication, but I didn't.\n### answer: 4/9"
+ },
+ {
+  "id": "p06_s44_19",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 5 times 4, and got 20. I took 3 times 4 and got 12. I took 4 times 5, and got 20. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I took 12 plus 5 and got 17. I checked for a greatest common factor. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s45_00",
+  "problem": "3/5+1/4",
+  "answer": "4/9",
+  "trace": "I took 5 plus 4 and got 9. I took 3 plus 1 and got 4. I took 3/5 plus 1/4 and got 4/9. I checked for a greatest common factor. So I got 4/9.\n### answer: 4/9"
+ },
+ {
+  "id": "p06_s45_01",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s45_02",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I took 12 plus 5 and got 17. I checked for a greatest common factor. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s45_03",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I took 12 plus 5 and got 17. I checked for a greatest common factor. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s45_04",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I took 12 plus 5 and got 17. I checked for a greatest common factor. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s45_05",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I divided the bigger number by the smaller number and kept only the whole-number part.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s45_06",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I took 12 plus 5 and got 17. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s45_07",
+  "problem": "3/5+1/4",
+  "answer": "4/9",
+  "trace": "I took 5 plus 4 and got 9. I took 3 plus 1 and got 4. I took 3/5 plus 1/4 and got 4/9. I checked for a greatest common factor. So I got 4/9.\n### answer: 4/9"
+ },
+ {
+  "id": "p06_s45_08",
+  "problem": "3/5+1/4",
+  "answer": "6/7",
+  "trace": "I got 17/20 because I added 3 plus 4 and got 7. I added 5 plus 1 and got 6. I added 5/3 plus 1/4 and got 6/7. I flipped one of the fractions. I thought about changing it to multiplication, but I decided against it. So I got 6/7.\n### answer: 6/7"
+ },
+ {
+  "id": "p06_s45_09",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I worked out that division directly. I divided the bigger number by the smaller number.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s45_10",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I worked out that division directly. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s45_11",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I just added the numerators and kept the denominators the same. I checked for a greatest common factor, and there was none, so I left it alone. I thought about changing it to multiplication, but I decided not to.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s45_12",
+  "problem": "3/5+1/4",
+  "answer": "4/9",
+  "trace": "I took 5 plus 4 and got 9. I took 3 plus 1 and got 4. I took 3/5 plus 1/4 and got 4/9.\n### answer: 4/9"
+ },
+ {
+  "id": "p06_s45_13",
+  "problem": "3/5+1/4",
+  "answer": "7/6",
+  "trace": "I took 5 plus 1 and got 6. I took 3 plus 4 and got 7. I took 3/5 plus 4/1 and got 7/6. I took 3/5 plus 1/4 and got 7/6. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. So I got 7/6.\n### answer: 7/6"
+ },
+ {
+  "id": "p06_s45_14",
+  "problem": "3/5+1/4",
+  "answer": "4/9",
+  "trace": "I took 5 plus 4 and got 9. I took 3 plus 1 and got 4. I took 3/5 plus 1/4 and got 4/9. I checked for a greatest common factor. So I got 4/9.\n### answer: 4/9"
+ },
+ {
+  "id": "p06_s45_15",
+  "problem": "3/5+1/4",
+  "answer": "4/9",
+  "trace": "I took 5 plus 4 and got 9. I took 3 plus 1 and got 4. I took 3/5 plus 1/4 and got 4/9. I checked for a greatest common factor. So I got 4/9.\n### answer: 4/9"
+ },
+ {
+  "id": "p06_s45_16",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 9 plus 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing. I checked for a greatest common factor. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s45_17",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s45_18",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I took 12 plus 5 and got 17.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s45_19",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I worked out that division directly. I divided the bigger number by the smaller number. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s46_00",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I added 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I divided 20 by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s46_01",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I took 12 plus 5 and got 17. I checked for a greatest common factor. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s46_02",
+  "problem": "3/5+1/4",
+  "answer": "4/9",
+  "trace": "I took 5 plus 4 and got 9. I took 3 plus 1 and got 4. I took 3/5 plus 1/4 and got 4/9. I checked for a greatest common factor. So I got 4/9.\n### answer: 4/9"
+ },
+ {
+  "id": "p06_s46_03",
+  "problem": "3/5+1/4",
+  "answer": "6/7",
+  "trace": "I took 3 plus 4 and got 7. I took 5 plus 1 and got 6. I took 5/3 plus 1/4 and got 6/7. I took 3/5 plus 1/4 and got 6/7. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. So I got 6/7.\n### answer: 6/7"
+ },
+ {
+  "id": "p06_s46_04",
+  "problem": "3/5+1/4",
+  "answer": "4/9",
+  "trace": "I took 5 plus 4 and got 9. I took 3 plus 1 and got 4. I took 3/5 plus 1/4 and got 4/9. I thought about changing it to multiplication, but I kept it as addition. So I got 4/9.\n### answer: 4/9"
+ },
+ {
+  "id": "p06_s46_05",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I took 12 plus 5 and got 17. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s46_06",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I got 17/20, and then I reduced it to 1/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s46_07",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I took 12 plus 5 and got 17.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s46_08",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I divided the bigger number by the smaller number and kept only the whole-number part.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s46_09",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s46_10",
+  "problem": "3/5+1/4",
+  "answer": "4/9",
+  "trace": "I took 5 plus 4 and got 9. I took 3 plus 1 and got 4. I took 3/5 plus 1/4 and got 4/9. I checked for a greatest common factor. So I got 4/9.\n### answer: 4/9"
+ },
+ {
+  "id": "p06_s46_11",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s46_12",
+  "problem": "3/5+1/4",
+  "answer": "",
+  "trace": "I took 5 times 4 and got 20. I took 4 times 5 and got 20. I took 3 plus 1 and got 4. I took 3/20 plus 1/20 and got 4/20. I took 4 divided by 4 and got 1. I took 3/20 plus 1/20 and got 1/20. I took 20 divided by 4 and got 5. I took 3/20 plus 1/20 and got 1/5. I changed the bottom numbers and kept the top numbers the same. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing. I checked for a greatest common factor and then used it to simplify it. So I got 1/5.\n### answer:"
+ },
+ {
+  "id": "p06_s46_13",
+  "problem": "3/5+1/4",
+  "answer": "1/5",
+  "trace": "I took 5 times 4 and got 20. I took 4 times 5 and got 20. I took 3 plus 1 and got 4. I took 3/20 plus 1/20 and got 4/20. I took 4 divided by 4 and got 1. I took 3/20 plus 1/20 and got 1/20. I took 20 divided by 4 and got 5. I took 3/20 plus 1/20 and got 1/5. I changed the bottom numbers and kept the top numbers the same. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor and then used it to simplify it. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p06_s46_14",
+  "problem": "3/5+1/4",
+  "answer": "6/7",
+  "trace": "I took 3 plus 4 and got 7. I took 5 plus 1 and got 6. I took 5/3 plus 1/4 and got 6/7. I took 3/5 plus 1/4 and got 6/7. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it as addition.\n### answer: 6/7"
+ },
+ {
+  "id": "p06_s46_15",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I took 12 plus 5 and got 17. I checked for a greatest common factor. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s46_16",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s46_17",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I worked out that division directly. I used the whole-number part after dividing. I checked for a greatest common factor. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s46_18",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I took 12 plus 5 and got 17. I checked for a greatest common factor. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "p06_s46_19",
+  "problem": "3/5+1/4",
+  "answer": "17/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 plus 5 and got 7. I took 1 plus 0 and got 1. I got 1. I took 12 plus 5 and got 17. So I got 17/20.\n### answer: 17/20"
+ }
+]

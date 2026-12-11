@@ -1,0 +1,602 @@
+[
+ {
+  "id": "p10_s42_00",
+  "problem": "3/5:1/4",
+  "answer": "1/10",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2. I took 12/20 divided by 5/20 and got 2/20. I took 2 divided by 2 and got 1. I took 12/20 divided by 5/20 and got 1/20. I took 20 divided by 2 and got 10. I divided the bigger number by the smaller number. I used the whole-number part after dividing. I checked for a greatest common factor and then used it to simplify it. So I got 1/10.\n### answer: 1/10"
+ },
+ {
+  "id": "p10_s42_01",
+  "problem": "3/5:1/4",
+  "answer": "5/12",
+  "trace": "I took 3 times 4 and got 12. I took 5 times 1 and got 5. I took 5/3 times 1/4 and got 5/12. I took 3/5 divided by 1/4 and got 5/12. I flipped one of the fractions. So I got 5/12.\n### answer: 5/12"
+ },
+ {
+  "id": "p10_s42_02",
+  "problem": "3/5:1/4",
+  "answer": "3/20",
+  "trace": "I took 5 times 4 and got 20. I took 4 times 5 and got 20. I took 3 divided by 1 and got 3. I took 3/20 divided by 1/20 and got 3/20. I took 3/5 divided by 1/4 and got 3/20. I changed the bottom numbers and kept the top numbers the same. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 3/20.\n### answer: 3/20"
+ },
+ {
+  "id": "p10_s42_03",
+  "problem": "3/5:1/4",
+  "answer": "12/5",
+  "trace": "I took 5 times 1 and got 5. I took 3 times 4 and got 12. I took 3/5 times 4/1 and got 12/5. I took 3/5 divided by 1/4 and got 12/5.\n### answer: 12/5"
+ },
+ {
+  "id": "p10_s42_04",
+  "problem": "3/5:1/4",
+  "answer": "3/1",
+  "trace": "I took 5 divided by 4 and got 1. I took 3 divided by 1 and got 3. I took 3/5 divided by 1/4 and got 3/1.\n### answer: 3/1"
+ },
+ {
+  "id": "p10_s42_05",
+  "problem": "3/5:1/4",
+  "answer": "3/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20. I took 3/5 divided by 1/4 and got 3/20.\n### answer: 3/20"
+ },
+ {
+  "id": "p10_s42_06",
+  "problem": "3/5:1/4",
+  "answer": "1.25/3",
+  "trace": "I did 3 divided by 1 and got 3, and 5 divided by 4 and got 1.25. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. So I got 1.25/3\n### answer: 1.25/3"
+ },
+ {
+  "id": "p10_s42_07",
+  "problem": "3/5:1/4",
+  "answer": "3/20",
+  "trace": "I took 5 times 4 and got 20. I took 4 times 5 and got 20. I took 3 divided by 1 and got 3. I took 3/20 divided by 1/20 and got 3/20. I took 3/5 divided by 1/4 and got 3/20. I changed the bottom numbers and kept the top numbers the same. I divided the bigger number by the smaller number. So I got 3/20.\n### answer: 3/20"
+ },
+ {
+  "id": "p10_s42_08",
+  "problem": "3/5:1/4",
+  "answer": "5/12",
+  "trace": "I took 3 times 4 and got 12. I took 5 times 1 and got 5. I took 5/3 times 1/4 and got 5/12. I took 3/5 divided by 1/4 and got 5/12. I flipped one of the fractions. So I got 5/12.\n### answer: 5/12"
+ },
+ {
+  "id": "p10_s42_09",
+  "problem": "3/5:1/4",
+  "answer": "1/5",
+  "trace": "I took 20 divided by 5 and got 4. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 9 plus 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I divided the bigger number by the smaller number. I used the whole-number part after dividing. I checked for a greatest common factor and then used it to simplify it. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p10_s42_10",
+  "problem": "3/5:1/4",
+  "answer": "5/12",
+  "trace": "I took 3 times 4 and got 12. I took 5 times 1 and got 5. I took 5/3 times 1/4 and got 5/12. I took 3/5 divided by 1/4 and got 5/12. I flipped one of the fractions. So I got 5/12.\n### answer: 5/12"
+ },
+ {
+  "id": "p10_s42_11",
+  "problem": "3/5:1/4",
+  "answer": "3/1.25",
+  "trace": "I took 5 divided by 4 and got 1.25. I took 3 divided by 1 and got 3. I took 3/5 divided by 1/4 and got 3/1.25. I worked out that division directly. So I got 3/1.25.\n### answer: 3/1.25"
+ },
+ {
+  "id": "p10_s42_12",
+  "problem": "3/5:1/4",
+  "answer": "2.4/20",
+  "trace": "I took 20 divided by 5 and got 4, I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5, I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2.4. I took 12/20 divided by 5/20 and got 2.4/20. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. So I got 2.4/20.\n### answer: 2.4/20"
+ },
+ {
+  "id": "p10_s42_13",
+  "problem": "3/5:1/4",
+  "answer": "1.2/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 9 plus 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number.\n### answer: 1.2/20"
+ },
+ {
+  "id": "p10_s42_14",
+  "problem": "3/5:1/4",
+  "answer": "5/12",
+  "trace": "I took 3 times 4 and got 12. I took 5 times 1 and got 5. I took 5/3 times 1/4 and got 5/12. I took 3/5 divided by 1/4 and got 5/12. I flipped one of the fractions. So I got 5/12.\n### answer: 5/12"
+ },
+ {
+  "id": "p10_s42_15",
+  "problem": "3/5:1/4",
+  "answer": "3/1.25",
+  "trace": "I took 5 divided by 4 and got 1.25. I took 3 divided by 1 and got 3. I took 3/5 divided by 1/4 and got 3/1.25. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. So I got 3/1.25.\n### answer: 3/1.25"
+ },
+ {
+  "id": "p10_s42_16",
+  "problem": "3/5:1/4",
+  "answer": "2/5",
+  "trace": "I took 3/5 divided by 1/4 and got 2/5. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 2/5.\n### answer: 2/5"
+ },
+ {
+  "id": "p10_s42_17",
+  "problem": "3/5:1/4",
+  "answer": "12/5",
+  "trace": "I took 5 times 1 and got 5. I took 3 times 4 and got 12. I took 3/5 times 4/1 and got 12/5. I took 3/5 divided by 1/4 and got 12/5.\n### answer: 12/5"
+ },
+ {
+  "id": "p10_s42_18",
+  "problem": "3/5:1/4",
+  "answer": "2/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2. I took 12/20 divided by 5/20 and got 2/20. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing. So I got 2/20.\n### answer: 2/20"
+ },
+ {
+  "id": "p10_s42_19",
+  "problem": "3/5:1/4",
+  "answer": "1.25/3",
+  "trace": "I took 3 divided by 1 and got 3. I took 5 divided by 4 and got 1.25. I took 5/3 divided by 4/1 and got 1.25/3. I took 3/5 divided by 1/4 and got 1.25/3. I flipped one of the fractions. So I got 1.25/3.\n### answer: 1.25/3"
+ },
+ {
+  "id": "p10_s43_00",
+  "problem": "3/5:1/4",
+  "answer": "1.25/3",
+  "trace": "I took 3 divided by 1 and got 3. I took 5 divided by 4 and got 1.25. I took 5/3 divided by 4/1 and got 1.25/3. I took 3/5 divided by 1/4 and got 1.25/3. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. So I got 1.25/3.\n### answer: 1.25/3"
+ },
+ {
+  "id": "p10_s43_01",
+  "problem": "3/5:1/4",
+  "answer": "12/5",
+  "trace": "I took 5 times 1 and got 5. I took 3 times 4 and got 12. I took 3/5 times 4/1 and got 12/5. I took 3/5 divided by 1/4 and got 12/5. I flipped one of the fractions. So I got 12/5.\n### answer: 12/5"
+ },
+ {
+  "id": "p10_s43_02",
+  "problem": "3/5:1/4",
+  "answer": "2.4/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2.4. I took 12/20 divided by 5/20 and got 2.4/20. I took 3/5 divided by 1/4 and got 2.4/20. I divided the bigger number by the smaller number. So I got 2.4/20.\n### answer: 2.4/20"
+ },
+ {
+  "id": "p10_s43_03",
+  "problem": "3/5:1/4",
+  "answer": "2.4/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2.4. I took 12/20 divided by 5/20 and got 2.4/20. I took 3/5 divided by 1/4 and got 2.4/20. I worked out that division directly. So I got 2.4/20.\n### answer: 2.4/20"
+ },
+ {
+  "id": "p10_s43_04",
+  "problem": "3/5:1/4",
+  "answer": "2/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2. I took 12/20 divided by 5/20 and got 2/20. I worked out that division directly. I used the whole-number part after dividing. So I got 2/20.\n### answer: 2/20"
+ },
+ {
+  "id": "p10_s43_05",
+  "problem": "3/5:1/4",
+  "answer": "3/1",
+  "trace": "I took 5 divided by 4 and got 1. I took 3 divided by 1 and got 3. I took 3/5 divided by 1/4 and got 3/1. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 3/1.\n### answer: 3/1"
+ },
+ {
+  "id": "p10_s43_06",
+  "problem": "3/5:1/4",
+  "answer": "2/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 9 plus 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing.\n### answer: 2/20"
+ },
+ {
+  "id": "p10_s43_07",
+  "problem": "3/5:1/4",
+  "answer": "5/1.333",
+  "trace": "I took 3 divided by 4 and got 1.333. I took 5 divided by 1 and got 5. I took 5/3 divided by 1/4 and got 5/1.333. I took 3/5 divided by 1/4 and got 5/1.333. I flipped one of the fractions. So I got 5/1.333.\n### answer: 5/1.333"
+ },
+ {
+  "id": "p10_s43_08",
+  "problem": "3/5:1/4",
+  "answer": "1/10",
+  "trace": "I did 20 divided by 5 and got 4. I did 4 times 3 and got 12. I did 3 times 4 and got 12. I did 20 divided by 4 and got 5. I did 5 times 1 and got 5. I did 1 times 5 and got 5. I did 12 divided by 5 and got 2. I did 12/20 divided by 5/20 and got 2/20. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing. I checked for a greatest common factor and then used it to simplify it. So I got 1/10.\n### answer: 1/10"
+ },
+ {
+  "id": "p10_s43_09",
+  "problem": "3/5:1/4",
+  "answer": "3/20",
+  "trace": "I took 5 times 4 and got 20. I took 4 times 5 and got 20. I took 3 divided by 1 and got 3. I took 3/20 divided by 1/20 and got 3/20. I took 3/5 divided by 1/4 and got 3/20. I changed the bottom numbers and kept the top numbers the same. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 3/20.\n### answer: 3/20"
+ },
+ {
+  "id": "p10_s43_10",
+  "problem": "3/5:1/4",
+  "answer": "5/12",
+  "trace": "I took 3 times 4 and got 12. I took 5 times 1 and got 5. I took 5/3 times 1/4 and got 5/12. I took 3/5 divided by 1/4 and got 5/12. I flipped one of the fractions. So I got 5/12.\n### answer: 5/12"
+ },
+ {
+  "id": "p10_s43_11",
+  "problem": "3/5:1/4",
+  "answer": "2.4/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2.4. I took 12/20 divided by 5/20 and got 2.4/20. I worked out that division directly. So I got 2.4/20.\n### answer: 2.4/20"
+ },
+ {
+  "id": "p10_s43_12",
+  "problem": "3/5:1/4",
+  "answer": "2/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2. I took 12/20 divided by 5/20 and got 2/20. I worked out that division directly. I used the whole-number part after dividing. So I got 2/20.\n### answer: 2/20"
+ },
+ {
+  "id": "p10_s43_13",
+  "problem": "3/5:1/4",
+  "answer": "12/5",
+  "trace": "I took 5 times 1 and got 5. I took 3 times 4 and got 12. I took 3/5 times 4/1 and got 12/5. I took 3/5 divided by 1/4 and got 12/5.\n### answer: 12/5"
+ },
+ {
+  "id": "p10_s43_14",
+  "problem": "3/5:1/4",
+  "answer": "2/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2. I took 12/20 divided by 5/20 and got 2/20. I worked out that division directly. I used the whole-number part after dividing. So I got 2/20.\n### answer: 2/20"
+ },
+ {
+  "id": "p10_s43_15",
+  "problem": "3/5:1/4",
+  "answer": "2.4/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2.4. I took 12/20 divided by 5/20 and got 2.4/20. I took 3/5 divided by 1/4 and got 2.4/20. I divided the bigger number by the smaller number. So I got 2.4/20.\n### answer: 2.4/20"
+ },
+ {
+  "id": "p10_s43_16",
+  "problem": "3/5:1/4",
+  "answer": "3/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20. I took 3/5 divided by 1/4 and got 3/20.\n### answer: 3/20"
+ },
+ {
+  "id": "p10_s43_17",
+  "problem": "3/5:1/4",
+  "answer": "3/1",
+  "trace": "I took 5 divided by 4 and got 1. I took 3 divided by 1 and got 3. I took 3/5 divided by 1/4 and got 3/1. I worked out that division directly. I used the whole-number part after dividing. So I got 3/1.\n### answer: 3/1"
+ },
+ {
+  "id": "p10_s43_18",
+  "problem": "3/5:1/4",
+  "answer": "2/5",
+  "trace": "I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. I checked for a greatest common factor and then used it to simplify it. So I got 2/5.\n### answer: 2/5"
+ },
+ {
+  "id": "p10_s43_19",
+  "problem": "3/5:1/4",
+  "answer": "3/1.25",
+  "trace": "I took 5 divided by 4 and got 1.25. I took 3 divided by 1 and got 3. I took 3/5 divided by 1/4 and got 3/1.25. I worked out that division directly. So I got 3/1.25.\n### answer: 3/1.25"
+ },
+ {
+  "id": "p10_s44_00",
+  "problem": "3/5:1/4",
+  "answer": "12/5",
+  "trace": "I took 5 times 1 and got 5. I took 3 times 4 and got 12. I took 3/5 times 4/1 and got 12/5. I took 3/5 divided by 1/4 and got 12/5.\n### answer: 12/5"
+ },
+ {
+  "id": "p10_s44_01",
+  "problem": "3/5:1/4",
+  "answer": "3/1",
+  "trace": "I took 5 divided by 4 and got 1, I took 3 divided by 1 and got 3. I took 3/5 divided by 1/4 and got 3/1. I divided the bigger number by the smaller number and kept only the whole-number part.\n### answer: 3/1"
+ },
+ {
+  "id": "p10_s44_02",
+  "problem": "3/5:1/4",
+  "answer": "5/12",
+  "trace": "I took 3 times 4 and got 12. I took 5 times 1 and got 5. I took 5/3 times 1/4 and got 5/12. I took 3/5 divided by 1/4 and got 5/12. I flipped one of the fractions. So I got 5/12.\n### answer: 5/12"
+ },
+ {
+  "id": "p10_s44_03",
+  "problem": "3/5:1/4",
+  "answer": "12/5",
+  "trace": "I took 5 times 1 and got 5. I took 3 times 4 and got 12. I took 3/5 times 4/1 and got 12/5. I took 3/5 divided by 1/4 and got 12/5. I flipped one of the fractions. So I got 12/5.\n### answer: 12/5"
+ },
+ {
+  "id": "p10_s44_04",
+  "problem": "3/5:1/4",
+  "answer": "3/1.25",
+  "trace": "I took 5 divided by 4 and got 1.25. I took 3 divided by 1 and got 3. I took 3/5 divided by 1/4 and got 3/1.25. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. So I got 3/1.25.\n### answer: 3/1.25"
+ },
+ {
+  "id": "p10_s44_05",
+  "problem": "3/5:1/4",
+  "answer": "3/20",
+  "trace": "I divided 5 times 4 and got 20. I divided 4 times 5 and got 20. I divided 3 by 1 and got 3. I divided 3/20 by 1/20 and got 3/20. I divided 3/5 by 1/4 and got 3/20. I changed the bottom numbers and kept the top numbers the same. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor. So I got 3/20.\n### answer: 3/20"
+ },
+ {
+  "id": "p10_s44_06",
+  "problem": "3/5:1/4",
+  "answer": "3/1.25",
+  "trace": "I took 5 divided by 4 and got 1.25. I took 3 divided by 1 and got 3. I took 3/5 divided by 1/4 and got 3/1.25. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. So I got 3/1.25.\n### answer: 3/1.25"
+ },
+ {
+  "id": "p10_s44_07",
+  "problem": "3/5:1/4",
+  "answer": "2.4/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 9 plus 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing. So I got 2.4/20.\n### answer: 2.4/20"
+ },
+ {
+  "id": "p10_s44_08",
+  "problem": "3/5:1/4",
+  "answer": "2/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 9 plus 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. I checked for a greatest common factor. So I got 2/20.\n### answer: 2/20"
+ },
+ {
+  "id": "p10_s44_09",
+  "problem": "3/5:1/4",
+  "answer": "3/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20. I took 3/5 divided by 1/4 and got 3/20.\n### answer: 3/20"
+ },
+ {
+  "id": "p10_s44_10",
+  "problem": "3/5:1/4",
+  "answer": "5/12",
+  "trace": "I took 3 times 4 and got 12. I took 5 times 1 and got 5. I took 5/3 times 1/4 and got 5/12. I took 3/5 divided by 1/4 and got 5/12. I flipped one of the fractions. So I got 5/12.\n### answer: 5/12"
+ },
+ {
+  "id": "p10_s44_11",
+  "problem": "3/5:1/4",
+  "answer": "2/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2. I took 12/20 divided by 5/20 and got 2/20. I worked out that division directly. I used the whole-number part after dividing. So I got 2/20.\n### answer: 2/20"
+ },
+ {
+  "id": "p10_s44_12",
+  "problem": "3/5:1/4",
+  "answer": "2.4/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 9 plus 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 2.4/20\n### answer: 2.4/20"
+ },
+ {
+  "id": "p10_s44_13",
+  "problem": "3/5:1/4",
+  "answer": "5/12",
+  "trace": "I took 3 times 4 and got 12. I took 5 times 1 and got 5. I took 5/3 times 1/4 and got 5/12. I took 3/5 divided by 1/4 and got 5/12.\n### answer: 5/12"
+ },
+ {
+  "id": "p10_s44_14",
+  "problem": "3/5:1/4",
+  "answer": "3/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20. I took 3/5 divided by 1/4 and got 3/20.\n### answer: 3/20"
+ },
+ {
+  "id": "p10_s44_15",
+  "problem": "3/5:1/4",
+  "answer": "0/5",
+  "trace": "For 3 divided by 4, I got 0. I've worked out that division directly. So I got 0/5.\n### answer: 0/5"
+ },
+ {
+  "id": "p10_s44_16",
+  "problem": "3/5:1/4",
+  "answer": "3/1",
+  "trace": "I took 5 divided by 4 and got 1. I took 3 divided by 1 and got 3. I took 3/5 divided by 1/4 and got 3/1. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 3/1.\n### answer: 3/1"
+ },
+ {
+  "id": "p10_s44_17",
+  "problem": "3/5:1/4",
+  "answer": "3/20",
+  "trace": "I took 5 times 4 and got 20. I took 4 times 5 and got 20. I took 3 divided by 1 and got 3. I took 3/20 divided by 1/20 and got 3/20. I took 3/5 divided by 1/4 and got 3/20. I changed the bottom numbers and kept the top numbers the same. I used the whole-number part after dividing. So I got 3/20.\n### answer: 3/20"
+ },
+ {
+  "id": "p10_s44_18",
+  "problem": "3/5:1/4",
+  "answer": "2.4/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2.4. I took 12/20 divided by 5/20 and got 2.4/20. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. So I got 2.4/20.\n### answer: 2.4/20"
+ },
+ {
+  "id": "p10_s44_19",
+  "problem": "3/5:1/4",
+  "answer": "2",
+  "trace": "I took 20 divided by 5 and got 4, 3 plus 3 and got 6, 6 plus 3 and got 9, 9 plus 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5, 5 times 1 and got 5. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2.4. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 2.\n### answer: 2"
+ },
+ {
+  "id": "p10_s45_00",
+  "problem": "3/5:1/4",
+  "answer": "3/20",
+  "trace": "I took 5 times 4 and got 20. I took 4 times 5 and got 20. I took 3 divided by 1 and got 3. I took 3/20 divided by 1/20 and got 3/20. I took 3/5 divided by 1/4 and got 3/20. I changed the bottom numbers and kept the top numbers the same. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 3/20.\n### answer: 3/20"
+ },
+ {
+  "id": "p10_s45_01",
+  "problem": "3/5:1/4",
+  "answer": "5/12",
+  "trace": "I took 3 times 4 and got 12. I took 5 times 1 and got 5. I took 5/3 times 1/4 and got 5/12. I took 3/5 divided by 1/4 and got 5/12. I flipped one of the fractions. So I got 5/12.\n### answer: 5/12"
+ },
+ {
+  "id": "p10_s45_02",
+  "problem": "3/5:1/4",
+  "answer": "5/12",
+  "trace": "I took 3/5 times 4/1 and got 12/5. I took 5/3 times 1/4 and got 5/12. I took 3/5 divided by 1/4 and got 5/12. I flipped one of the fractions. So I got 5/12.\n### answer: 5/12"
+ },
+ {
+  "id": "p10_s45_03",
+  "problem": "3/5:1/4",
+  "answer": "2/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2. I took 12/20 divided by 5/20 and got 2/20. I took 3/5 divided by 1/4 and got 2/20.\n### answer: 2/20"
+ },
+ {
+  "id": "p10_s45_04",
+  "problem": "3/5:1/4",
+  "answer": "3/1",
+  "trace": "I took 5 divided by 4 and got 1. I took 3 divided by 1 and got 3. I took 3/5 divided by 1/4 and got 3/1. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor. So I got 3/1.\n### answer: 3/1"
+ },
+ {
+  "id": "p10_s45_05",
+  "problem": "3/5:1/4",
+  "answer": "2/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2. I took 12/20 divided by 5/20 and got 2/20. I took 3/5 divided by 1/4 and got 2/20. I used the whole-number part after dividing. So I got 2/20.\n### answer: 2/20"
+ },
+ {
+  "id": "p10_s45_06",
+  "problem": "3/5:1/4",
+  "answer": "5/12",
+  "trace": "I divided 3 times 4 and got 12. I divided 5 times 1 and got 5. I divided 5/3 times 1/4 and got 5/12. I divided 3/5 by 1/4 and got 5/12. I flipped one of the fractions. So I got 5/12.\n### answer: 5/12"
+ },
+ {
+  "id": "p10_s45_07",
+  "problem": "3/5:1/4",
+  "answer": "5/12",
+  "trace": "I took 3 times 4 and got 12. I took 5 times 1 and got 5. I took 5/3 times 1/4 and got 5/12. I took 3/5 divided by 1/4 and got 5/12. I flipped one of the fractions. So I got 5/12.\n### answer: 5/12"
+ },
+ {
+  "id": "p10_s45_08",
+  "problem": "3/5:1/4",
+  "answer": "5/12",
+  "trace": "I took 3 times 4 and got 12. I took 5 times 1 and got 5. I took 5/3 times 1/4 and got 5/12. I took 3/5 divided by 1/4 and got 5/12. I flipped one of the fractions. So I got 5/12.\n### answer: 5/12"
+ },
+ {
+  "id": "p10_s45_09",
+  "problem": "3/5:1/4",
+  "answer": "1",
+  "trace": "I got 1.2. I divided the bigger number by the smaller number and then kept only the whole-number part. So I got 1.\n### answer: 1"
+ },
+ {
+  "id": "p10_s45_10",
+  "problem": "3/5:1/4",
+  "answer": "3/1.25",
+  "trace": "I took 5 divided by 4 and got 1.25. I took 3 divided by 1 and got 3. I took 3/5 divided by 1/4 and got 3/1.25. I worked out that division directly. I divided the bigger number by the smaller number. So I got 3/1.25.\n### answer: 3/1.25"
+ },
+ {
+  "id": "p10_s45_11",
+  "problem": "3/5:1/4",
+  "answer": "2/20",
+  "trace": "I took 5 times 4 to get 20. I took 3 times 4 to get 12. I took 4 times 5 to get 20. I took 1 times 5 to get 5. I took 12 divided by 5 to get 2. I took 12/20 divided by 5/20 to get 2/20. I took 3/5 divided by 1/4 to get 2/20. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 2/20.\n### answer: 2/20"
+ },
+ {
+  "id": "p10_s45_12",
+  "problem": "3/5:1/4",
+  "answer": "2/20",
+  "trace": "I took 20 divided by 5 and got 4, and I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5, and I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2. I took 12/20 divided by 5/20 and got 2/20. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing. So I got 2/20.\n### answer: 2/20"
+ },
+ {
+  "id": "p10_s45_13",
+  "problem": "3/5:1/4",
+  "answer": "2.4/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2.4. I took 12/20 divided by 5/20 and got 2.4/20. I worked out that division directly. I divided the bigger number by the smaller number. I used the whole-number part after dividing. So I got 2.4/20.\n### answer: 2.4/20"
+ },
+ {
+  "id": "p10_s45_14",
+  "problem": "3/5:1/4",
+  "answer": "2.4/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 9 plus 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I worked out that division directly. I used the whole-number part after dividing. So I got 2.4/20.\n### answer: 2.4/20"
+ },
+ {
+  "id": "p10_s45_15",
+  "problem": "3/5:1/4",
+  "answer": "2.4/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2.4. I took 12/20 divided by 5/20 and got 2.4/20. I worked out that division directly. So I got 2.4/20.\n### answer: 2.4/20"
+ },
+ {
+  "id": "p10_s45_16",
+  "problem": "3/5:1/4",
+  "answer": "3/1",
+  "trace": "I took 5 divided by 4 and got 1. I took 3 divided by 1 and got 3. I took 3/5 divided by 1/4 and got 3/1. I divided the bigger number by the smaller number and kept only the whole-number part.\n### answer: 3/1"
+ },
+ {
+  "id": "p10_s45_17",
+  "problem": "3/5:1/4",
+  "answer": "3/1",
+  "trace": "I took 5 divided by 4 and got 1. I took 3 divided by 1 and got 3. I took 3/5 divided by 1/4 and got 3/1. I worked out that division directly. I used the whole-number part after dividing. So I got 3/1.\n### answer: 3/1"
+ },
+ {
+  "id": "p10_s45_18",
+  "problem": "3/5:1/4",
+  "answer": "2/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2. I took 12/20 divided by 5/20 and got 2/20. I used the whole-number part after dividing. So I got 2/20.\n### answer: 2/20"
+ },
+ {
+  "id": "p10_s45_19",
+  "problem": "3/5:1/4",
+  "answer": "12/5",
+  "trace": "I took 5 times 1 and got 5. I took 3 times 4 and got 12. I took 3/5 times 4/1 and got 12/5. I took 3/5 divided by 1/4 and got 12/5. I flipped one of the fractions. So I got 12/5.\n### answer: 12/5"
+ },
+ {
+  "id": "p10_s46_00",
+  "problem": "3/5:1/4",
+  "answer": "1/10",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2. I took 12/20 divided by 5/20 and got 2/20. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. I used the whole-number part after dividing. I checked for a greatest common factor and then used it to simplify it. So I got 1/10.\n### answer: 1/10"
+ },
+ {
+  "id": "p10_s46_01",
+  "problem": "3/5:1/4",
+  "answer": "3/20",
+  "trace": "I chose 3/5 times 1/4 for this problem. I flipped the second fraction. I did 5 times 4 and got 20. I did 3 times 1 and got 3. I did 3/5 times 1/4 and got 3/20. I did 3/5 divided by 1/4 and got 3/20. I checked for a greatest common factor. So I got 3/20.\n### answer: 3/20"
+ },
+ {
+  "id": "p10_s46_02",
+  "problem": "3/5:1/4",
+  "answer": "3/1",
+  "trace": "I took 5 divided by 4 and got 1. I took 3 divided by 1 and got 3. I took 3/5 divided by 1/4 and got 3/1.\n### answer: 3/1"
+ },
+ {
+  "id": "p10_s46_03",
+  "problem": "3/5:1/4",
+  "answer": "12/5",
+  "trace": "I took 5 times 1 and got 5. I took 3 times 4 and got 12. I took 3/5 times 4/1 and got 12/5. I took 3/5 divided by 1/4 and got 12/5. I checked for a greatest common factor. So I got 12/5.\n### answer: 12/5"
+ },
+ {
+  "id": "p10_s46_04",
+  "problem": "3/5:1/4",
+  "answer": "3/1",
+  "trace": "I took 5 divided by 4 and got 1. I took 3 divided by 1 and got 3. I took 3/5 divided by 1/4 and got 3/1. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing. So I got 3/1.\n### answer: 3/1"
+ },
+ {
+  "id": "p10_s46_05",
+  "problem": "3/5:1/4",
+  "answer": "2.4/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2.4. I took 12/20 divided by 5/20 and got 2.4/20. I took 3/5 divided by 1/4 and got 2.4/20. I worked out that division directly. So I got 2.4/20.\n### answer: 2.4/20"
+ },
+ {
+  "id": "p10_s46_06",
+  "problem": "3/5:1/4",
+  "answer": "2.4/20",
+  "trace": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2.4. I took 12/20 divided by 5/20 and got 2.4/20. I took 3/5 divided by 1/4 and got 2.4/20. I divided the bigger number by the smaller number. So I got 2.4/20.\n### answer: 2.4/20"
+ },
+ {
+  "id": "p10_s46_07",
+  "problem": "3/5:1/4",
+  "answer": "3/1.25",
+  "trace": "I took 5 divided by 4 and got 1.25. I took 3 divided by 1 and got 3. I took 3/5 divided by 1/4 and got 3/1.25. I worked out that division directly. So I got 3/1.25.\n### answer: 3/1.25"
+ },
+ {
+  "id": "p10_s46_08",
+  "problem": "3/5:1/4",
+  "answer": "3/1.25",
+  "trace": "I took 5 divided by 4 and got 1.25. I took 3 divided by 1 and got 3. I took 3/5 divided by 1/4 and got 3/1.25. I worked out that division directly. So I got 3/1.25.\n### answer: 3/1.25"
+ },
+ {
+  "id": "p10_s46_09",
+  "problem": "3/5:1/4",
+  "answer": "2.4/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2.4. I took 12/20 divided by 5/20 and got 2.4/20. I worked out that division directly. I divided the bigger number by the smaller number. I used the whole-number part after dividing. So I got 2.4/20.\n### answer: 2.4/20"
+ },
+ {
+  "id": "p10_s46_10",
+  "problem": "3/5:1/4",
+  "answer": "3/1",
+  "trace": "I took 5 divided by 4 and got 1. I took 3 divided by 1 and got 3. I took 3/5 divided by 1/4 and got 3/1. I divided the bigger number by the smaller number and kept only the whole-number part.\n### answer: 3/1"
+ },
+ {
+  "id": "p10_s46_11",
+  "problem": "3/5:1/4",
+  "answer": "5/12",
+  "trace": "I took 3 times 4 and got 12. I took 5 times 1 and got 5. I took 5/3 times 1/4 and got 5/12. I took 3/5 divided by 1/4 and got 5/12. I flipped one of the fractions. So I got 5/12.\n### answer: 5/12"
+ },
+ {
+  "id": "p10_s46_12",
+  "problem": "3/5:1/4",
+  "answer": "2.4/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2.4. I took 12/20 divided by 5/20 and got 2.4/20. I divided the bigger number by the smaller number. I used the whole-number part after dividing. So I got 2.4/20.\n### answer: 2.4/20"
+ },
+ {
+  "id": "p10_s46_13",
+  "problem": "3/5:1/4",
+  "answer": "3/20",
+  "trace": "I took 5 times 4 and got 20. I took 4 times 5 and got 20. I took 3 divided by 1 and got 3. I took 3/20 divided by 1/20 and got 3/20. I took 3/5 divided by 1/4 and got 3/20. I changed the bottom numbers and kept the top numbers the same. I worked out that division directly. I checked for a greatest common factor. So I got 3/20.\n### answer: 3/20"
+ },
+ {
+  "id": "p10_s46_14",
+  "problem": "3/5:1/4",
+  "answer": "2/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 9 plus 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2. I worked out that division directly. I used the whole-number part after dividing. So I got 2/20.\n### answer: 2/20"
+ },
+ {
+  "id": "p10_s46_15",
+  "problem": "3/5:1/4",
+  "answer": "2/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2. I took 12/20 divided by 5/20 and got 2/20. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 2/20.\n### answer: 2/20"
+ },
+ {
+  "id": "p10_s46_16",
+  "problem": "3/5:1/4",
+  "answer": "3/1",
+  "trace": "I took 5 divided by 4 and got 1. I took 3 divided by 1 and got 3. I took 3/5 divided by 1/4 and got 3/1. I divided the bigger number by the smaller number and kept only the whole-number part.\n### answer: 3/1"
+ },
+ {
+  "id": "p10_s46_17",
+  "problem": "3/5:1/4",
+  "answer": "3/1",
+  "trace": "I took 5 divided by 4 and got 1. I took 3 divided by 1 and got 3. I took 3/5 divided by 1/4 and got 3/1. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor. So I got 3/1.\n### answer: 3/1"
+ },
+ {
+  "id": "p10_s46_18",
+  "problem": "3/5:1/4",
+  "answer": "2.4/20",
+  "trace": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2.4. I took 12/20 divided by 5/20 and got 2.4/20. I worked out that division directly. So I got 2.4/20.\n### answer: 2.4/20"
+ },
+ {
+  "id": "p10_s46_19",
+  "problem": "3/5:1/4",
+  "answer": "3/1.25",
+  "trace": "I took 5 divided by 4 and got 1.25. I took 3 divided by 1 and got 3. I took 3/5 divided by 1/4 and got 3/1.25. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor. So I got 3/1.25.\n### answer: 3/1.25"
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "id": "p01_s42_00",
+  "problem": "2/3+3/5",
+  "answer": "6/7",
+  "trace": "I took 2 plus 5 and got 7, and 3 plus 3 and got 6. I got 6/7. I thought about changing the bottom numbers to 15 and 10 but I thought about it and decided it didn't matter. So I got 6/7. I checked for a greatest common factor. And then I checked for a whole-number part. So I got 6/7.\n### answer: 6/7"
+ },
+ {
+  "id": "p01_s42_01",
+  "problem": "2/3+3/5",
+  "answer": "5/15",
+  "trace": "I took 3 times 5 and got 15. I took 5 times 3 and got 15. I took 2 plus 3 and got 5. I took 2/15 plus 3/15 and got 5/15. I took 2/3 plus 3/5 and got 5/15. I changed the bottom numbers and kept the top numbers the same.\n### answer: 5/15"
+ },
+ {
+  "id": "p01_s42_02",
+  "problem": "2/3+3/5",
+  "answer": "5/8",
+  "trace": "I took 3 plus 5 and got 8. I took 2 plus 3 and got 5. I took 2/3 plus 3/5 and got 5/8. I checked for a greatest common factor. So I got 5/8.\n### answer: 5/8"
+ },
+ {
+  "id": "p01_s42_03",
+  "problem": "2/3+3/5",
+  "answer": "7/6",
+  "trace": "I took 3 plus 3 and got 6. I took 2 plus 5 and got 7. I took 2/3 plus 5/3 and got 7/6. I took 2/3 plus 3/5 and got 7/6. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. So I got 7/6.\n### answer: 7/6"
+ },
+ {
+  "id": "p01_s42_04",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I took 2/3 plus 3/5 and got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s42_05",
+  "problem": "2/3+3/5",
+  "answer": "6/7",
+  "trace": "I took 2 plus 5 and got 7. I took 3 plus 3 and got 6. I took 3/2 plus 3/5 and got 6/7. I took 2/3 plus 3/5 and got 6/7. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. So I got 6/7.\n### answer: 6/7"
+ },
+ {
+  "id": "p01_s42_06",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 3 times 5, and 5 times 3. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I took 2/3 plus 3/5 and got 19/15. I checked for a greatest common factor. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s42_07",
+  "problem": "2/3+3/5",
+  "answer": "5/8",
+  "trace": "I took 3 plus 5 and got 8. I took 2 plus 3 and got 5. I took 2/3 plus 3/5 and got 5/8.\n### answer: 5/8"
+ },
+ {
+  "id": "p01_s42_08",
+  "problem": "2/3+3/5",
+  "answer": "7/6",
+  "trace": "I took 3 plus 3 and got 6. I took 2 plus 5 and got 7. I took 2/3 plus 5/3 and got 7/6. I took 2/3 plus 3/5 and got 7/6. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. I checked for a greatest common factor. So I got 7/6.\n### answer: 7/6"
+ },
+ {
+  "id": "p01_s42_09",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I took 2/3 plus 3/5 and got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s42_10",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I did 15 divided by 3 and got 5, and 2 plus 2 and got 4, and 4 plus 2 and got 6, and 6 plus 2 and got 8, and 8 plus 2 and got 10. I did 2 times 5 and got 10. I did 15 divided by 5 and got 3, and 3 plus 3 and got 6, and 6 plus 3 and got 9. I did 3 times 3 and got 9. I worked out that division directly. I used the whole-number part after dividing. I checked for a greatest common factor. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s42_11",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 5 times 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I divided the bigger number by the smaller number and kept only the whole-number part.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s42_12",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I took 2/3 plus 3/5 and got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s42_13",
+  "problem": "2/3+3/5",
+  "answer": "6/7",
+  "trace": "I took 2 plus 5 and got 7. I took 3 plus 3 and got 6. I took 3/2 plus 3/5 and got 6/7. I took 2/3 plus 3/5 and got 6/7. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. So I got 6/7.\n### answer: 6/7"
+ },
+ {
+  "id": "p01_s42_14",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I took 2/3 plus 3/5 and got 19/15. I checked for a greatest common factor. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s42_15",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I took 2/3 plus 3/5 and got 19/15. I checked for a greatest common factor. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s42_16",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I took 2/3 plus 3/5 and got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s42_17",
+  "problem": "2/3+3/5",
+  "answer": "5/8",
+  "trace": "For trial and error, I added 3 and 5 and got 8. I added 2 and 3 and got 5. I got 5/8. I tried that, but I think I did it wrong. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form.\n### answer: 5/8"
+ },
+ {
+  "id": "p01_s42_18",
+  "problem": "2/3+3/5",
+  "answer": "5/8",
+  "trace": "I took 3 plus 5 and got 8. I took 2 plus 3 and got 5. I took 2/3 plus 3/5 and got 5/8.\n### answer: 5/8"
+ },
+ {
+  "id": "p01_s42_19",
+  "problem": "2/3+3/5",
+  "answer": "5/15",
+  "trace": "I took 3 times 5 and got 15. I took 5 times 3 and got 15. I took 2 plus 3 and got 5. I took 2/15 plus 3/15 and got 5/15. I took 2/3 plus 3/5 and got 5/15. I changed the bottom numbers and kept the top numbers the same.\n### answer: 5/15"
+ },
+ {
+  "id": "p01_s43_00",
+  "problem": "2/3+3/5",
+  "answer": "5/15",
+  "trace": "I took 3 times 5 and got 15. I took 5 times 3 and got 15. I took 2 plus 3 and got 5. I took 2/15 plus 3/15 and got 5/15. I took 2/3 plus 3/5 and got 5/15. I changed the bottom numbers and kept the top numbers the same. So I got 5/15.\n### answer: 5/15"
+ },
+ {
+  "id": "p01_s43_01",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 5 times 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I divided the bigger number by the smaller number. I checked for a greatest common factor. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s43_02",
+  "problem": "2/3+3/5",
+  "answer": "7/6",
+  "trace": "I took 3 plus 3 and got 6. I took 2 plus 5 and got 7. I took 2/3 plus 5/3 and got 7/6. I took 2/3 plus 3/5 and got 7/6.\n### answer: 7/6"
+ },
+ {
+  "id": "p01_s43_03",
+  "problem": "2/3+3/5",
+  "answer": "6/7",
+  "trace": "I took 2 plus 5 and got 7. I took 3 plus 3 and got 6. I took 3/2 plus 3/5 and got 6/7. I took 2/3 plus 3/5 and got 6/7. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. So I got 6/7.\n### answer: 6/7"
+ },
+ {
+  "id": "p01_s43_04",
+  "problem": "2/3+3/5",
+  "answer": "5/8",
+  "trace": "I took 3 plus 5 and got 8. I took 2 plus 3 and got 5. I took 2/3 plus 3/5 and got 5/8. I checked for a greatest common factor. So I got 5/8.\n### answer: 5/8"
+ },
+ {
+  "id": "p01_s43_05",
+  "problem": "2/3+3/5",
+  "answer": "7/6",
+  "trace": "I took 3 plus 3 and got 6. I took 2 plus 5 and got 7. I took 2/3 plus 5/3 and got 7/6. I took 2/3 plus 3/5 and got 7/6. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it as addition because the denominators were the same.\n### answer: 7/6"
+ },
+ {
+  "id": "p01_s43_06",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 5 times 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I worked out that division directly. I checked for a greatest common factor. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s43_07",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 5 times 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s43_08",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I took 2/3 plus 3/5 and got 19/15. I checked for a greatest common factor. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s43_09",
+  "problem": "2/3+3/5",
+  "answer": "6/7",
+  "trace": "I took 2 plus 5 and got 7. I took 3 plus 3 and got 6. I took 3/2 plus 3/5 and got 6/7. I took 2/3 plus 3/5 and got 6/7. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. So I got 6/7.\n### answer: 6/7"
+ },
+ {
+  "id": "p01_s43_10",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 2 plus 2 and got 4. I took 4 plus 2 and got 6. I took 6 plus 2 and got 8. I took 8 plus 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number and checked for a greatest common factor. I used the whole-number part after dividing. I checked for a greatest common factor. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s43_11",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I took 2/3 plus 3/5 and got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s43_12",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 2 plus 2 and got 4. I took 4 plus 2 and got 6. I took 6 plus 2 and got 8. I took 8 plus 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s43_13",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I took 2/3 plus 3/5 and got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s43_14",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 5 times 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. I checked for a greatest common factor. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s43_15",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 5 times 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s43_16",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I took 2/3 plus 3/5 and got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s43_17",
+  "problem": "2/3+3/5",
+  "answer": "5/8",
+  "trace": "I did 3 plus 5 and got 8. I did 2 plus 3 and got 5. I did 2/3 plus 3/5 and got 5/8. I thought about changing it to multiplication, but I kept it in this form.\n### answer: 5/8"
+ },
+ {
+  "id": "p01_s43_18",
+  "problem": "2/3+3/5",
+  "answer": "6/7",
+  "trace": "I took 2 plus 5 and got 7. I took 3 plus 3 and got 6. I took 3/2 plus 3/5 and got 6/7. I took 2/3 plus 3/5 and got 6/7. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. So I got 6/7.\n### answer: 6/7"
+ },
+ {
+  "id": "p01_s43_19",
+  "problem": "2/3+3/5",
+  "answer": "5/8",
+  "trace": "I took 3 plus 5 and got 8. I took 2 plus 3 and got 5. I took 2/3 plus 3/5 and got 5/8. I checked for a greatest common factor. So I got 5/8.\n### answer: 5/8"
+ },
+ {
+  "id": "p01_s44_00",
+  "problem": "2/3+3/5",
+  "answer": "6/7",
+  "trace": "I took 2 plus 5 and got 7. I took 3 plus 3 and got 6. I took 3/2 plus 3/5 and got 6/7. I took 2/3 plus 3/5 and got 6/7. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it as addition. So I got 6/7.\n### answer: 6/7"
+ },
+ {
+  "id": "p01_s44_01",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 15 divided by 3 and got 5, took 2 plus 2 and got 4. Took 4 plus 2 and got 6. Took 6 plus 2 and got 8. Took 8 plus 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3, I took 3 plus 3 and got 6, took 6 plus 3 and got 9, I took 3 times 3 and got 9. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s44_02",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 5 times 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing. I checked for a greatest common factor. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s44_03",
+  "problem": "2/3+3/5",
+  "answer": "5/15",
+  "trace": "I took 3 times 5, and got 15. I took 5 times 3, and got 15. I took 2 plus 3, and got 5. I took 2/15 plus 3/15 and got 5/15. I took 2/3 plus 3/5 and got 5/15. I changed the bottom numbers and kept the top numbers the same.\n### answer: 5/15"
+ },
+ {
+  "id": "p01_s44_04",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I took 2/3 plus 3/5 and got 19/15. I checked for a greatest common factor. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s44_05",
+  "problem": "2/3+3/5",
+  "answer": "5/8",
+  "trace": "I took 3 plus 5 and got 8. I took 2 plus 3 and got 5. I took 2/3 plus 3/5 and got 5/8. I checked for a greatest common factor. So I got 5/8.\n### answer: 5/8"
+ },
+ {
+  "id": "p01_s44_06",
+  "problem": "2/3+3/5",
+  "answer": "5/8",
+  "trace": "I took 3 plus 5 and got 8. I took 2 plus 3 and got 5. I took 2/3 plus 3/5 and got 5/8.\n### answer: 5/8"
+ },
+ {
+  "id": "p01_s44_07",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I took 2/3 plus 3/5 and got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s44_08",
+  "problem": "2/3+3/5",
+  "answer": "5/8",
+  "trace": "I took 3 plus 5 and got 8. I took 2 plus 3 and got 5. I took 2/3 plus 3/5 and got 5/8.\n### answer: 5/8"
+ },
+ {
+  "id": "p01_s44_09",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I took 2/3 plus 3/5 and got 19/15. I checked for a greatest common factor. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s44_10",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I took 2/3 plus 3/5 and got 19/15. I checked for a greatest common factor. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s44_11",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I took 2/3 plus 3/5 and got 19/15. I checked for a greatest common factor and got 19/15 because it doesn't have one.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s44_12",
+  "problem": "2/3+3/5",
+  "answer": "5/8",
+  "trace": "I took 3 plus 5 and got 8. I took 2 plus 3 and got 5. I took 2/3 plus 3/5 and got 5/8.\n### answer: 5/8"
+ },
+ {
+  "id": "p01_s44_13",
+  "problem": "2/3+3/5",
+  "answer": "6/7",
+  "trace": "I took 2 plus 5 and got 7. I took 3 plus 3 and got 6. I took 3/2 plus 3/5 and got 6/7. I took 2/3 plus 3/5 and got 6/7. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. So I got 6/7.\n### answer: 6/7"
+ },
+ {
+  "id": "p01_s44_14",
+  "problem": "2/3+3/5",
+  "answer": "5/15",
+  "trace": "I took 3 times 5 and got 15. I took 5 times 3 and got 15. I took 2 plus 3 and got 5. I took 2/15 plus 3/15 and got 5/15. I took 2/3 plus 3/5 and got 5/15. I changed the bottom numbers and kept the top numbers the same. So I got 5/15.\n### answer: 5/15"
+ },
+ {
+  "id": "p01_s44_15",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 5 times 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I worked out that division directly. I used the whole-number part after dividing. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s44_16",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I thought about changing it to multiplication, but I didn't do that because it didn't make sense. I figured out that 3 times 5 is 15 and 2 times 5 is 10. I got 10. I worked out that 5 times 3 is 15 and 3 times 3 is 9. I got 19. I didn't change it to multiplication. I added the smaller number to the bigger number. I checked for a greatest common factor. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s44_17",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I took 2/3 plus 3/5 and got 19/15. I checked for a greatest common factor.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s44_18",
+  "problem": "2/3+3/5",
+  "answer": "7/6",
+  "trace": "I got 11/15. I added 3 to 3 and got 6. I added 2 to 5 and got 7. I got 7/6. I added 2/3 to 3/5 and got 7/6. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. So I got 7/6.\n### answer: 7/6"
+ },
+ {
+  "id": "p01_s44_19",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 15 divided by 3 and got 5, and took 2 plus 2 and got 4. I took 4 plus 2 and got 6. I took 6 plus 2 and got 8. I took 8 plus 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3, and took 3 plus 3 and got 6. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s45_00",
+  "problem": "2/3+3/5",
+  "answer": "5/8",
+  "trace": "I took 3 plus 5 and got 8. I took 2 plus 3 and got 5. I took 2/3 plus 3/5 and got 5/8. I checked for a greatest common factor. So I got 5/8.\n### answer: 5/8"
+ },
+ {
+  "id": "p01_s45_01",
+  "problem": "2/3+3/5",
+  "answer": "5/8",
+  "trace": "I took 3 plus 5 and got 8. I took 2 plus 3 and got 5. I took 2/3 plus 3/5 and got 5/8.\n### answer: 5/8"
+ },
+ {
+  "id": "p01_s45_02",
+  "problem": "2/3+3/5",
+  "answer": "5/15",
+  "trace": "I took 3 times 5 and got 15. I took 5 times 3 and got 15. I took 2 plus 3 and got 5. I took 2/15 plus 3/15 and got 5/15. I took 2/3 plus 3/5 and got 5/15. I changed the bottom numbers and kept the top numbers the same. So I got 5/15.\n### answer: 5/15"
+ },
+ {
+  "id": "p01_s45_03",
+  "problem": "2/3+3/5",
+  "answer": "7/6",
+  "trace": "I took 3 plus 3 and got 6. I took 2 plus 5 and got 7. I took 2/3 plus 5/3 and got 7/6. I took 2/3 plus 3/5 and got 7/6. I thought about flipping the second fraction and changing it to multiplication, but I kept it in this form. So I got 7/6.\n### answer: 7/6"
+ },
+ {
+  "id": "p01_s45_04",
+  "problem": "2/3+3/5",
+  "answer": "5/8",
+  "trace": "I took 3 plus 5 and got 8. I took 2 plus 3 and got 5. I took 2/3 plus 3/5 and got 5/8. I checked for a greatest common factor. So I got 5/8.\n### answer: 5/8"
+ },
+ {
+  "id": "p01_s45_05",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "For this problem I multiplied 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s45_06",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I just added the bottom numbers and kept the top number the same. I thought about changing the bottom numbers, but I couldn't find a number that went into both 3 and 5. I just kept it in that form. So I got 19/15. I checked for a greatest common factor, and I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s45_07",
+  "problem": "2/3+3/5",
+  "answer": "5/8",
+  "trace": "I took 3 plus 5 and got 8. I took 2 plus 3 and got 5. I took 2/3 plus 3/5 and got 5/8. I checked for a greatest common factor. So I got 5/8.\n### answer: 5/8"
+ },
+ {
+  "id": "p01_s45_08",
+  "problem": "2/3+3/5",
+  "answer": "6/7",
+  "trace": "I took 2 plus 5 and got 7. I took 3 plus 3 and got 6. I took 3/2 plus 3/5 and got 6/7. I took 2/3 plus 3/5 and got 6/7. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. So I got 6/7.\n### answer: 6/7"
+ },
+ {
+  "id": "p01_s45_09",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s45_10",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 5 times 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I worked out that division directly. I checked for a greatest common factor. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s45_11",
+  "problem": "2/3+3/5",
+  "answer": "6/7",
+  "trace": "I took 2 plus 5 and got 7. I took 3 plus 3 and got 6. I took 3/2 plus 3/5 and got 6/7. I took 2/3 plus 3/5 and got 6/7. I flipped one of the fractions. I think I messed up though.\n### answer: 6/7"
+ },
+ {
+  "id": "p01_s45_12",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I took 2/3 plus 3/5 and got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s45_13",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 2 plus 2 and got 4. I took 4 plus 2 and got 6. I took 6 plus 2 and got 8. I took 8 plus 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I divided the bigger number by the smaller number. I used the whole-number part after dividing. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s45_14",
+  "problem": "2/3+3/5",
+  "answer": "7/6",
+  "trace": "I took 3 plus 3 and got 6. I took 2 plus 5 and got 7. I took 2/3 plus 5/3 and got 7/6. I took 2/3 plus 3/5 and got 7/6. I thought about flipping the second fraction and changing it to multiplication, but I kept it in this form. So I got 7/6.\n### answer: 7/6"
+ },
+ {
+  "id": "p01_s45_15",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 5 times 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I divided the bigger number by the smaller number and kept only the whole-number part.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s45_16",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I took 2/3 plus 3/5 and got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s45_17",
+  "problem": "2/3+3/5",
+  "answer": "7/6",
+  "trace": "I took 3 plus 3 and got 6. I took 2 plus 5 and got 7. I took 2/3 plus 5/3 and got 7/6. I took 2/3 plus 3/5 and got 7/6. I thought about flipping the second fraction and changing it to multiplication, but I kept it in this form. So I got 7/6.\n### answer: 7/6"
+ },
+ {
+  "id": "p01_s45_18",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 15 divided by 3 and got 5, and then I took 2 times 5 and got 10. I took 15 divided by 5 and got 3, and then I took 3 plus 3 and got 6, and I took 6 plus 3 and got 9. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s45_19",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 5 times 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s46_00",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 2 plus 2 and got 4. I took 4 plus 2 and got 6. I took 6 plus 2 and got 8. I took 8 plus 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing. I checked for a greatest common factor. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s46_01",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 5 times 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. I checked for a greatest common factor. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s46_02",
+  "problem": "2/3+3/5",
+  "answer": "5/8",
+  "trace": "I took 3 plus 5 and got 8. I took 2 plus 3 and got 5. I took 2/3 plus 3/5 and got 5/8. I checked for a greatest common factor. So I got 5/8.\n### answer: 5/8"
+ },
+ {
+  "id": "p01_s46_03",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 5 times 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I worked out that division directly. I checked for a greatest common factor. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s46_04",
+  "problem": "2/3+3/5",
+  "answer": "5/15",
+  "trace": "I took 3 times 5 and got 15. I took 5 times 3 and got 15. I took 2 plus 3 and got 5. I took 2/15 plus 3/15 and got 5/15. I took 2/3 plus 3/5 and got 5/15. I changed the bottom numbers and kept the top numbers the same. So I got 5/15.\n### answer: 5/15"
+ },
+ {
+  "id": "p01_s46_05",
+  "problem": "2/3+3/5",
+  "answer": "6/7",
+  "trace": "I took 2 plus 5 and got 7. I took 3 plus 3 and got 6. I took 3/2 plus 3/5 and got 6/7. I took 2/3 plus 3/5 and got 6/7. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. So I got 6/7.\n### answer: 6/7"
+ },
+ {
+  "id": "p01_s46_06",
+  "problem": "2/3+3/5",
+  "answer": "5/8",
+  "trace": "I took 3 plus 5 and got 8. I took 2 plus 3 and got 5. I took 2/3 plus 3/5 and got 5/8. I checked for a greatest common factor. So I got 5/8.\n### answer: 5/8"
+ },
+ {
+  "id": "p01_s46_07",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 5 times 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor. So I got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s46_08",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I took 2/3 plus 3/5 and got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s46_09",
+  "problem": "2/3+3/5",
+  "answer": "5/8",
+  "trace": "I took 3 plus 5 and got 8. I took 2 plus 3 and got 5. I took 2/3 plus 3/5 and got 5/8.\n### answer: 5/8"
+ },
+ {
+  "id": "p01_s46_10",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I took 2/3 plus 3/5 and got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s46_11",
+  "problem": "2/3+3/5",
+  "answer": "7/6",
+  "trace": "I took 3 plus 3 to get 6. I took 2 plus 5 to get 7. I took 2/3 plus 5/3 to get 7/6. I took 2/3 plus 3/5 to get 7/6. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. So I got 7/6.\n### answer: 7/6"
+ },
+ {
+  "id": "p01_s46_12",
+  "problem": "2/3+3/5",
+  "answer": "",
+  "trace": "I took 3 times 5 and got 15. I took 5 times 3 and got 15. I took 2 plus 3 and got 5. I took 2/15 plus 3/15 and got 5/15. I took 5 divided by 5 and got 1. I took 2/15 plus 3/15 and got 1/15. I took 15 divided by 5 and got 3. I took 2/15 plus 3/15 and got 1/3. I changed the bottom numbers and kept the top numbers the same. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. I checked for a greatest common factor and then used it to simplify it. So I got 1/3.\n### answer"
+ },
+ {
+  "id": "p01_s46_13",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I took 2/3 plus 3/5 and got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s46_14",
+  "problem": "2/3+3/5",
+  "answer": "6/7",
+  "trace": "I took 2 plus 5 and got 7. I took 3 plus 3 and got 6. I took 3/2 plus 3/5 and got 6/7. I took 2/3 plus 3/5 and got 6/7. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it as addition.\n### answer: 6/7"
+ },
+ {
+  "id": "p01_s46_15",
+  "problem": "2/3+3/5",
+  "answer": "5/15",
+  "trace": "I took 3 times 5 and got 15. I took 5 times 3 and got 15. I took 2 plus 3 and got 5. I took 2/15 plus 3/15 and got 5/15. I took 2/3 plus 3/5 and got 5/15. I changed the bottom numbers and kept the top numbers the same.\n### answer: 5/15"
+ },
+ {
+  "id": "p01_s46_16",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 plus 9 and got 19. I took 10/15 plus 9/15 and got 19/15. I took 2/3 plus 3/5 and got 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s46_17",
+  "problem": "2/3+3/5",
+  "answer": "19/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 2 plus 2 and got 4. I took 4 plus 2 and got 6. I took 6 plus 2 and got 8. I took 8 plus 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I divided the bigger number by the smaller number and kept only the whole-number part.\n### answer: 19/15"
+ },
+ {
+  "id": "p01_s46_18",
+  "problem": "2/3+3/5",
+  "answer": "6/7",
+  "trace": "I took 2 plus 5 and got 7, I took 3 plus 3 and got 6, I took 3/2 plus 3/5 and got 6/7, I took 2/3 plus 3/5 and got 6/7. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. So I got 6/7.\n### answer: 6/7"
+ },
+ {
+  "id": "p01_s46_19",
+  "problem": "2/3+3/5",
+  "answer": "1/3",
+  "trace": "I took 3 times 5 and got 15. I took 5 times 3 and got 15. I took 2 plus 3 and got 5. I took 2/15 plus 3/15 and got 5/15. I took 5 divided by 5 and got 1. I took 2/15 plus 3/15 and got 1/15. I took 15 divided by 5 and got 3. I took 2/15 plus 3/15 and got 1/3. I changed the bottom numbers and kept the top numbers the same. I divided the bigger number by the smaller number. I checked for a greatest common factor and then used it to simplify it. So I got 1/3.\n### answer: 1/3"
+ }
+]

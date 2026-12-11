@@ -1,0 +1,602 @@
+[
+ {
+  "id": "p15_s42_00",
+  "problem": "4/5:3/5",
+  "answer": "1/3",
+  "trace": "I took 4 divided by 3 and got 1 and 1/3. I took 4/5 divided by 3/5 and got 1/3. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor. So I got 1/3.\n### answer: 1/3"
+ },
+ {
+  "id": "p15_s42_01",
+  "problem": "4/5:3/5",
+  "answer": "12/25",
+  "trace": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25. I took 4/5 divided by 3/5 and got 12/25.\n### answer: 12/25"
+ },
+ {
+  "id": "p15_s42_02",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1, I took 4/5 divided by 3/5 and got 1/5\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s42_03",
+  "problem": "4/5:3/5",
+  "answer": "1.333/1",
+  "trace": "I took 5 divided by 5 and got 1. I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/1. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. So I got 1.333/1.\n### answer: 1.333/1"
+ },
+ {
+  "id": "p15_s42_04",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s42_05",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1, I took 4/5 divided by 3/5 and got 1/5. I divided the bigger number by the smaller number and kept only the whole-number part.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s42_06",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/5. I used the whole-number part after dividing. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s42_07",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/5. I used the whole-number part after dividing. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s42_08",
+  "problem": "4/5:3/5",
+  "answer": "4/3",
+  "trace": "I took 5 times 3 and got 15. I took 4 times 5 and got 20. I took 4/5 times 5/3 and got 20/15. I took 20 divided by 5 and got 4. I took 4/5 times 5/3 and got 4/15. I took 15 divided by 5 and got 3. I took 4/5 times 5/3 and got 4/3. I took 4/5 divided by 3/5 and got 4/3. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. I checked for a greatest common factor and then used it to simplify it. So I got 4/3.\n### answer: 4/3"
+ },
+ {
+  "id": "p15_s42_09",
+  "problem": "4/5:3/5",
+  "answer": "1.333/5",
+  "trace": "I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/5. I worked out that division directly. So I got 1.333/5.\n### answer: 1.333/5"
+ },
+ {
+  "id": "p15_s42_10",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/5. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s42_11",
+  "problem": "4/5:3/5",
+  "answer": "1.333/1",
+  "trace": "I took 5 divided by 5 and got 1. I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/1. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. So I got 1.333/1.\n### answer: 1.333/1"
+ },
+ {
+  "id": "p15_s42_12",
+  "problem": "4/5:3/5",
+  "answer": "12/5",
+  "trace": "I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/5. I took 4/5 divided by 3/5 and got 12/5. I flipped one of the fractions. So I got 12/5.\n### answer: 12/5"
+ },
+ {
+  "id": "p15_s42_13",
+  "problem": "4/5:3/5",
+  "answer": "1.333/5",
+  "trace": "I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/5. I worked out that division directly. So I got 1.333/5.\n### answer: 1.333/5"
+ },
+ {
+  "id": "p15_s42_14",
+  "problem": "4/5:3/5",
+  "answer": "1/1",
+  "trace": "I took 5 divided by 5 and got 1. I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/1. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing. So I got 1/1.\n### answer: 1/1"
+ },
+ {
+  "id": "p15_s42_15",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s42_16",
+  "problem": "4/5:3/5",
+  "answer": "1/1",
+  "trace": "I took 5 divided by 5 and got 1. I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/1. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 1/1.\n### answer: 1/1"
+ },
+ {
+  "id": "p15_s42_17",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s42_18",
+  "problem": "4/5:3/5",
+  "answer": "15/20",
+  "trace": "I took 4 times 5 and got 20. I took 5 times 3 and got 15. I took 5/4 times 3/5 and got 15/20. I took 4/5 divided by 3/5 and got 15/20.\n### answer: 15/20"
+ },
+ {
+  "id": "p15_s42_19",
+  "problem": "4/5:3/5",
+  "answer": "1.333/5",
+  "trace": "I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/5. I worked out that division directly. So I got 1.333/5.\n### answer: 1.333/5"
+ },
+ {
+  "id": "p15_s43_00",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/5. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s43_01",
+  "problem": "4/5:3/5",
+  "answer": "3",
+  "trace": "I took 4 times 5 and got 20. I took 5 times 3 and got 15. I took 5/4 times 3/5 and got 15/20. I took 15 divided by 5 and got 3. I took 5/4 times 3/5 and got 3/20. I took 20 divided by 5 and got 4. I took 5/4 times 3/5 and got 3/4. I took 4/5 divided by 3/5 and got 3/4. I flipped one of the fractions. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. I checked for a greatest common factor and then used it to simplify it. So I got 3/4.\n### answer: 3"
+ },
+ {
+  "id": "p15_s43_02",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/5. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s43_03",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "For 4/5 divided by 3/5, I divided the larger number by the smaller number. I kept the whole-number part and changed the remainder into a fraction. I divided 4 by 3 and got 1 with a remainder of 1. So, I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s43_04",
+  "problem": "4/5:3/5",
+  "answer": "1.333/5",
+  "trace": "I divided 4 by 3 and got 1.333, and 4/5 divided by 3/5 equals 1.333/5.\n### answer: 1.333/5"
+ },
+ {
+  "id": "p15_s43_05",
+  "problem": "4/5:3/5",
+  "answer": "20/15",
+  "trace": "I took 5 times 3 and got 15. I took 4 times 5 and got 20. I took 4/5 times 5/3 and got 20/15. I took 4/5 divided by 3/5 and got 20/15.\n### answer: 20/15"
+ },
+ {
+  "id": "p15_s43_06",
+  "problem": "4/5:3/5",
+  "answer": "1.333/5",
+  "trace": "I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/5. I divided the bigger number by the smaller number. So I got 1.333/5.\n### answer: 1.333/5"
+ },
+ {
+  "id": "p15_s43_07",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/5. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s43_08",
+  "problem": "4/5:3/5",
+  "answer": "1.333/5",
+  "trace": "I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/5. I divided the bigger number by the smaller number and kept the denominator the same. So I got 1.333/5.\n### answer: 1.333/5"
+ },
+ {
+  "id": "p15_s43_09",
+  "problem": "4/5:3/5",
+  "answer": "1/1",
+  "trace": "I took 5 divided by 5 and got 1. I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/1. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor. So I got 1/1.\n### answer: 1/1"
+ },
+ {
+  "id": "p15_s43_10",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/5. I used the whole-number part after dividing. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s43_11",
+  "problem": "4/5:3/5",
+  "answer": "15/20",
+  "trace": "I took 4 times 5 and got 20. I took 5 times 3 and got 15. I took 5/4 times 3/5 and got 15/20. I took 4/5 divided by 3/5 and got 15/20. I flipped one of the fractions. So I got 15/20.\n### answer: 15/20"
+ },
+ {
+  "id": "p15_s43_12",
+  "problem": "4/5:3/5",
+  "answer": "1.333/5",
+  "trace": "I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/5. I divided the bigger number by the smaller number. So I got 1.333/5.\n### answer: 1.333/5"
+ },
+ {
+  "id": "p15_s43_13",
+  "problem": "4/5:3/5",
+  "answer": "12/25",
+  "trace": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25. I took 4/5 divided by 3/5 and got 12/25.\n### answer: 12/25"
+ },
+ {
+  "id": "p15_s43_14",
+  "problem": "4/5:3/5",
+  "answer": "1.333/5",
+  "trace": "I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/5. I divided the bigger number by the smaller number. So I got 1.333/5.\n### answer: 1.333/5"
+ },
+ {
+  "id": "p15_s43_15",
+  "problem": "4/5:3/5",
+  "answer": "15/20",
+  "trace": "I took 4 times 5 and got 20. I took 5 times 3 and got 15. I took 5/4 times 3/5 and got 15/20. I took 4/5 divided by 3/5 and got 15/20. I flipped one of the fractions. So I got 15/20.\n### answer: 15/20"
+ },
+ {
+  "id": "p15_s43_16",
+  "problem": "4/5:3/5",
+  "answer": "1/1",
+  "trace": "I took 5 divided by 5 and got 1. I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/1. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. So I got 1/1.\n### answer: 1/1"
+ },
+ {
+  "id": "p15_s43_17",
+  "problem": "4/5:3/5",
+  "answer": "4/5 times 5/3",
+  "trace": "For division, we multiply by the reciprocal. 4/5 divided by 3/5 is 4/5 times 5/3. I flipped the second fraction. I would have been able to simplify it, but I didn't.\n### answer: 4/5 times 5/3"
+ },
+ {
+  "id": "p15_s43_18",
+  "problem": "4/5:3/5",
+  "answer": "1/1",
+  "trace": "I took 5 divided by 5 and got 1. I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/1. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor. So I got 1/1.\n### answer: 1/1"
+ },
+ {
+  "id": "p15_s43_19",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/5. I divided the bigger number by the smaller number and kept only the whole-number part.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s44_00",
+  "problem": "4/5:3/5",
+  "answer": "1.333/5",
+  "trace": "I figured that one out on my own. I divided the bigger number by the smaller number and kept the base the same.\n### answer: 1.333/5"
+ },
+ {
+  "id": "p15_s44_01",
+  "problem": "4/5:3/5",
+  "answer": "1.333/1",
+  "trace": "I took 5 divided by 5 and got 1. I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/1. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. So I got 1.333/1.\n### answer: 1.333/1"
+ },
+ {
+  "id": "p15_s44_02",
+  "problem": "4/5:3/5",
+  "answer": "1.333/5",
+  "trace": "I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/5.\n### answer: 1.333/5"
+ },
+ {
+  "id": "p15_s44_03",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/5. I used the whole-number part after dividing. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s44_04",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/5. I used the whole-number part after dividing. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s44_05",
+  "problem": "4/5:3/5",
+  "answer": "0/5",
+  "trace": "I got 1/5 divided by 3/5. I divided the bigger number by the smaller number. So I got 0. I divided the bigger number by the smaller number. So I got 0/5. And I used the whole-number part after dividing. So I got 0/5.\n### answer: 0/5"
+ },
+ {
+  "id": "p15_s44_06",
+  "problem": "4/5:3/5",
+  "answer": "1.333/5",
+  "trace": "I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/5. I worked out that division directly. So I got 1.333/5.\n### answer: 1.333/5"
+ },
+ {
+  "id": "p15_s44_07",
+  "problem": "4/5:3/5",
+  "answer": "4/3",
+  "trace": "I took 5 times 3 and got 15. I took 4 times 5 and got 20. I took 4/5 times 5/3 and got 20/15. I took 20 divided by 5 and got 4. I took 4/5 times 5/3 and got 4/15. I took 15 divided by 5 and got 3. I took 4/5 times 5/3 and got 4/3. I took 4/5 divided by 3/5 and got 4/3. I divided the bigger number by the smaller number. I checked for a greatest common factor and then used it to simplify it. So I got 4/3.\n### answer: 4/3"
+ },
+ {
+  "id": "p15_s44_08",
+  "problem": "4/5:3/5",
+  "answer": "1/1",
+  "trace": "I took 5 divided by 5 and got 1. I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/1. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor. So I got 1/1.\n### answer: 1/1"
+ },
+ {
+  "id": "p15_s44_09",
+  "problem": "4/5:3/5",
+  "answer": "1.333/5",
+  "trace": "I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/5. I worked out that division directly. So I got 1.333/5.\n### answer: 1.333/5"
+ },
+ {
+  "id": "p15_s44_10",
+  "problem": "4/5:3/5",
+  "answer": "1.333/5",
+  "trace": "I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/5. I divided the bigger number by the smaller number. So I got 1.333/5.\n### answer: 1.333/5"
+ },
+ {
+  "id": "p15_s44_11",
+  "problem": "4/5:3/5",
+  "answer": "1.333/1",
+  "trace": "I took 5 divided by 5 and got 1. I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/1. I worked out that division directly. So I got 1.333/1.\n### answer: 1.333/1"
+ },
+ {
+  "id": "p15_s44_12",
+  "problem": "4/5:3/5",
+  "answer": "4/3",
+  "trace": "I took 5 times 3 and got 15. I took 4 times 5 and got 20. I took 4/5 times 5/3 and got 20/15. I took 20 divided by 5 and got 4. I took 4/5 times 5/3 and got 4/15. I took 15 divided by 5 and got 3. I took 4/5 times 5/3 and got 4/3. I took 4/5 divided by 3/5 and got 4/3. I flipped one of the fractions. I divided the bigger number by the smaller number. I used the whole-number part after dividing. I checked for a greatest common factor and then used it to simplify it. So I got 4/3.\n### answer: 4/3"
+ },
+ {
+  "id": "p15_s44_13",
+  "problem": "4/5:3/5",
+  "answer": "1/1",
+  "trace": "I took 5 divided by 5 and got 1. I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/1. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part.\n### answer: 1/1"
+ },
+ {
+  "id": "p15_s44_14",
+  "problem": "4/5:3/5",
+  "answer": "1.333/5",
+  "trace": "I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/5. I worked out that division directly. So I got 1.333/5.\n### answer: 1.333/5"
+ },
+ {
+  "id": "p15_s44_15",
+  "problem": "4/5:3/5",
+  "answer": "1.333/1",
+  "trace": "I took 5 divided by 5 and got 1. I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/1. I worked out that division directly. So I got 1.333/1.\n### answer: 1.333/1"
+ },
+ {
+  "id": "p15_s44_16",
+  "problem": "4/5:3/5",
+  "answer": "12/25",
+  "trace": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25. I took 4/5 divided by 3/5 and got 12/25. I checked for a greatest common factor. So I got 12/25.\n### answer: 12/25"
+ },
+ {
+  "id": "p15_s44_17",
+  "problem": "4/5:3/5",
+  "answer": "4/3",
+  "trace": "I took 5 times 3 and got 15. I took 4 times 5 and got 20. I took 4/5 times 5/3 and got 20/15. I took 20 divided by 5 and got 4. I took 4/5 times 5/3 and got 4/15. I took 15 divided by 5 and got 3. I took 4/5 times 5/3 and got 4/3. I took 4/5 divided by 3/5 and got 4/3. I flipped one of the fractions. I divided the bigger number by the smaller number. I used the whole-number part after dividing. I checked for a greatest common factor and then used it to simplify it. So I got 4/3.\n### answer: 4/3"
+ },
+ {
+  "id": "p15_s44_18",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/5. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s44_19",
+  "problem": "4/5:3/5",
+  "answer": "3",
+  "trace": "I took 4 times 5 and got 20. I took 5 times 3 and got 15. I took 5/4 times 3/5 and got 15/20. I took 15 divided by 5 and got 3. I took 5/4 times 3/5 and got 3/20. I took 20 divided by 5 and got 4. I took 5/4 times 3/5 and got 3/4. I took 4/5 divided by 3/5 and got 3/4. I flipped one of the fractions. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. I checked for a greatest common factor and then used it to simplify it. So I got 3/4.\n### answer: 3"
+ },
+ {
+  "id": "p15_s45_00",
+  "problem": "4/5:3/5",
+  "answer": "1/1",
+  "trace": "I took 5 divided by 5 and got 1. I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/1. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 1/1.\n### answer: 1/1"
+ },
+ {
+  "id": "p15_s45_01",
+  "problem": "4/5:3/5",
+  "answer": "12/25",
+  "trace": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25. I took 4/5 divided by 3/5 and got 12/25.\n### answer: 12/25"
+ },
+ {
+  "id": "p15_s45_02",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/5. I used the whole-number part after dividing. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s45_03",
+  "problem": "4/5:3/5",
+  "answer": "12/25",
+  "trace": "I took 5 times 5 and got 25, I took 4 times 3 and got 12, and I took 4/5 times 3/5 and got 12/25. I took 4/5 divided by 3/5 and got 12/25.\n### answer: 12/25"
+ },
+ {
+  "id": "p15_s45_04",
+  "problem": "4/5:3/5",
+  "answer": "1/1",
+  "trace": "I took 5 divided by 5 and got 1, then 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/1. I used the whole-number part after dividing. So I got 1/1.\n### answer: 1/1"
+ },
+ {
+  "id": "p15_s45_05",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/5. I used the whole-number part after dividing. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s45_06",
+  "problem": "4/5:3/5",
+  "answer": "1/1",
+  "trace": "I took 5 divided by 5 and got 1. I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/1. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing. So I got 1/1.\n### answer: 1/1"
+ },
+ {
+  "id": "p15_s45_07",
+  "problem": "4/5:3/5",
+  "answer": "1.333/5",
+  "trace": "I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/5. I divided the bigger number by the smaller number and kept the same denominator. So I got 1.333/5.\n### answer: 1.333/5"
+ },
+ {
+  "id": "p15_s45_08",
+  "problem": "4/5:3/5",
+  "answer": "12/25",
+  "trace": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25. I took 4/5 divided by 3/5 and got 12/25.\n### answer: 12/25"
+ },
+ {
+  "id": "p15_s45_09",
+  "problem": "4/5:3/5",
+  "answer": "1.333/5",
+  "trace": "I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/5. I worked out that division directly. So I got 1.333/5.\n### answer: 1.333/5"
+ },
+ {
+  "id": "p15_s45_10",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s45_11",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/5. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s45_12",
+  "problem": "4/5:3/5",
+  "answer": "1.333/1",
+  "trace": "I took 5 divided by 5 and got 1. I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/1. I divided the bigger number by the smaller number and kept only the whole-number part.\n### answer: 1.333/1"
+ },
+ {
+  "id": "p15_s45_13",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/5. I used the whole-number part after dividing. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s45_14",
+  "problem": "4/5:3/5",
+  "answer": "20/15",
+  "trace": "I took 5 times 3 and got 15. I took 4 times 5 and got 20. I took 4/5 times 5/3 and got 20/15. I took 4/5 divided by 3/5 and got 20/15.\n### answer: 20/15"
+ },
+ {
+  "id": "p15_s45_15",
+  "problem": "4/5:3/5",
+  "answer": "12/25",
+  "trace": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25. I took 4/5 divided by 3/5 and got 12/25. I checked for a greatest common factor. So I got 12/25.\n### answer: 12/25"
+ },
+ {
+  "id": "p15_s45_16",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1 and I took 4/5 divided by 3/5 and got 1/5. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s45_17",
+  "problem": "4/5:3/5",
+  "answer": "1.333/5",
+  "trace": "I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/5. I worked out that division directly. So I got 1.333/5.\n### answer: 1.333/5"
+ },
+ {
+  "id": "p15_s45_18",
+  "problem": "4/5:3/5",
+  "answer": "1.333/5",
+  "trace": "I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/5. I divided the bigger number by the smaller number. So I got 1.333/5.\n### answer: 1.333/5"
+ },
+ {
+  "id": "p15_s45_19",
+  "problem": "4/5:3/5",
+  "answer": "1.333/5",
+  "trace": "I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/5. I divided the bigger number by the smaller number. So I got 1.333/5.\n### answer: 1.333/5"
+ },
+ {
+  "id": "p15_s46_00",
+  "problem": "4/5:3/5",
+  "answer": "1.333/5",
+  "trace": "I took 4 divided by 3 and got 1.333, I took 4/5 divided by 3/5 and got 1.333/5. I worked out that division directly. So I got 1.333/5.\n### answer: 1.333/5"
+ },
+ {
+  "id": "p15_s46_01",
+  "problem": "4/5:3/5",
+  "answer": "1.333/5",
+  "trace": "I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/5. I worked out that division directly. So I got 1.333/5.\n### answer: 1.333/5"
+ },
+ {
+  "id": "p15_s46_02",
+  "problem": "4/5:3/5",
+  "answer": "1.333/5",
+  "trace": "I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/5. I worked out that division directly. So I got 1.333/5.\n### answer: 1.333/5"
+ },
+ {
+  "id": "p15_s46_03",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/5. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s46_04",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I thought about dividing the bigger number by the smaller number and then changing it to a fraction. I tried that, but it didn't work. So I guessed. I thought about changing it to multiplication, but I didn't try that. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s46_05",
+  "problem": "4/5:3/5",
+  "answer": "1/1",
+  "trace": "I took 5 divided by 5 and got 1, 4 divided by 3 and got 1, 4/5 divided by 3/5 and got 1/1. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing. I checked for a greatest common factor. So I got 1/1.\n### answer: 1/1"
+ },
+ {
+  "id": "p15_s46_06",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I divided 4 by 3 and got 1. I divided 4/5 by 3/5 and got 1/5. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s46_07",
+  "problem": "4/5:3/5",
+  "answer": "1.333/5",
+  "trace": "I divided 4 by 3 and got 1.333. I divided 4/5 by 3/5 and got 1.333/5. I divided the bigger number by the smaller number. So I got 1.333/5.\n### answer: 1.333/5"
+ },
+ {
+  "id": "p15_s46_08",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/5. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s46_09",
+  "problem": "4/5:3/5",
+  "answer": "20/15",
+  "trace": "I took 5 times 3 and got 15. I took 4 times 5 and got 20. I took 4/5 times 5/3 and got 20/15. I took 4/5 divided by 3/5 and got 20/15.\n### answer: 20/15"
+ },
+ {
+  "id": "p15_s46_10",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s46_11",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/5. I used the whole-number part after dividing. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s46_12",
+  "problem": "4/5:3/5",
+  "answer": "1/1",
+  "trace": "I took 5 divided by 5 and got 1. I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/1. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. So I got 1/1.\n### answer: 1/1"
+ },
+ {
+  "id": "p15_s46_13",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1 and I took 4/5 divided by 3/5 and got 1/5\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s46_14",
+  "problem": "4/5:3/5",
+  "answer": "12/25",
+  "trace": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25. I took 4/5 divided by 3/5 and got 12/25.\n### answer: 12/25"
+ },
+ {
+  "id": "p15_s46_15",
+  "problem": "4/5:3/5",
+  "answer": "1/1",
+  "trace": "I took 5 divided by 5 and got 1. I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/1. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 1/1.\n### answer: 1/1"
+ },
+ {
+  "id": "p15_s46_16",
+  "problem": "4/5:3/5",
+  "answer": "1.333/5",
+  "trace": "I took 4 divided by 3 and got 1.333. I took 4/5 divided by 3/5 and got 1.333/5. I divided the bigger number by the smaller number. So I got 1.333/5.\n### answer: 1.333/5"
+ },
+ {
+  "id": "p15_s46_17",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/5. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s46_18",
+  "problem": "4/5:3/5",
+  "answer": "1/5",
+  "trace": "I took 4 divided by 3 and got 1. I took 4/5 divided by 3/5 and got 1/5. I used the whole-number part after dividing. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p15_s46_19",
+  "problem": "4/5:3/5",
+  "answer": "",
+  "trace": "I took 4 times 5 and got 20. I took 5 times 3 and got 15. I took 5/4 times 3/5 and got 15/20. I took 15 divided by 5 and got 3. I took 5/4 times 3/5 and got 3/20. I took 20 divided by 5 and got 4. I took 5/4 times 3/5 and got 3/4. I took 4/5 divided by 3/5 and got 3/4. I flipped one of the fractions. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part as the numerator and kept the original denominator. I checked for a greatest common factor and then used it to simplify it. So I got 3/4."
+ }
+]

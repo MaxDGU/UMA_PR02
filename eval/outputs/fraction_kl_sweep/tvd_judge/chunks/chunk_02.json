@@ -1,0 +1,602 @@
+[
+ {
+  "id": "p02_s42_00",
+  "problem": "2/3-3/5",
+  "answer": "0/3",
+  "trace": "I took 2 minus 5 and got 3. I took 3 minus 3 and got 0. I took 3/2 minus 3/5 and got 0/3. I took 2/3 minus 3/5 and got 0/3. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. I subtracted the smaller number from the bigger number. So I got 0/3.\n### answer: 0/3"
+ },
+ {
+  "id": "p02_s42_01",
+  "problem": "2/3-3/5",
+  "answer": "1/2",
+  "trace": "I subtracted 3 minus 5 and got 2. I subtracted 2 minus 3 and got 1. I got 1/2. I subtracted the smaller number from the bigger number. So I got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p02_s42_02",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I chose 3 times 5 and got 15. I chose 2 times 5 and got 10. I chose 5 times 3 and got 15. I chose 3 times 3 and got 9. I chose 10 minus 9 and got 1. I got 1. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s42_03",
+  "problem": "2/3-3/5",
+  "answer": "1/2",
+  "trace": "I took 3 minus 5 and got 2. I took 2 minus 3 and got 1. I took 2/3 minus 3/5 and got 1/2. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p02_s42_04",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I did 15 divided by 3 and got 5. I took 5 times 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I subtracted the smaller number from the bigger number. I used the whole-number part after dividing. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s42_05",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 5 times 3 and got 15. I took 2 minus 3 and got 1. I took 2/15 minus 3/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I changed the bottom numbers and kept the top numbers the same.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s42_06",
+  "problem": "2/3-3/5",
+  "answer": "2/1",
+  "trace": "I took 2 minus 3 and got 1. I took 3 minus 5 and got 2. I took 3/2 minus 5/3 and got 2/1. I took 2/3 minus 3/5 and got 2/1. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. I subtracted the smaller number from the bigger number. So I got 2/1.\n### answer: 2/1"
+ },
+ {
+  "id": "p02_s42_07",
+  "problem": "2/3-3/5",
+  "answer": "0/3",
+  "trace": "I took 2 minus 5 and got 3. I took 3 minus 3 and got 0. I took 3/2 minus 3/5 and got 0/3. I took 2/3 minus 3/5 and got 0/3. I flipped one of the fractions. I think I did it right, but I don't know. I subtracted the smaller number from the bigger number.\n### answer: 0/3"
+ },
+ {
+  "id": "p02_s42_08",
+  "problem": "2/3-3/5",
+  "answer": "1/2",
+  "trace": "I got 1/15. I took 3 minus 5 and got 2. I took 2 minus 3 and got 1. I took 2/3 minus 3/5 and got 1/2. I subtracted the smaller number from the bigger number. So I got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p02_s42_09",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s42_10",
+  "problem": "2/3-3/5",
+  "answer": "1/2",
+  "trace": "I took 3 minus 5 and got 2. I took 2 minus 3 and got 1. I took 2/3 minus 3/5 and got 1/2. I subtracted the smaller number from the bigger number. So I got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p02_s42_11",
+  "problem": "2/3-3/5",
+  "answer": "-1/-2",
+  "trace": "I took 3 minus 5 and got -2. I took 2 minus 3 and got -1. I took 2/3 minus 3/5 and got -1/-2. I subtracted the smaller number from the bigger number. So I got -1/-2.\n### answer: -1/-2"
+ },
+ {
+  "id": "p02_s42_12",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I changed the 2/3 into 10/15 and the 3/5 into 9/15 and subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s42_13",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s42_14",
+  "problem": "2/3-3/5",
+  "answer": "1/2",
+  "trace": "I took 3 minus 5 and got 2. I took 2 minus 3 and got 1. I took 2/3 minus 3/5 and got 1/2. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p02_s42_15",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 5 times 3 and got 15. I took 2 minus 3 and got 1. I took 2/15 minus 3/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I changed the bottom numbers and kept the top numbers the same. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s42_16",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I subtracted 3 times 5 and got 15. I subtracted 2 times 5 and got 10. I subtracted 5 times 3 and got 15. I subtracted 3 times 3 and got 9. I subtracted 10 minus 9 and got 1. I got 1/15. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s42_17",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s42_18",
+  "problem": "2/3-3/5",
+  "answer": "-1/-2",
+  "trace": "I took 3 minus 5 and got -2. I took 2 minus 3 and got -1. I took 2/3 minus 3/5 and got -1/-2. I thought about changing it to multiplication, but I left it as a subtraction problem. I checked for a greatest common factor. So I got -1/-2.\n### answer: -1/-2"
+ },
+ {
+  "id": "p02_s42_19",
+  "problem": "2/3-3/5",
+  "answer": "01/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 2 plus 2 and got 4. I took 4 plus 2 and got 6. I took 6 plus 2 and got 8. I took 8 plus 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I subtracted the smaller number from the bigger number. I divided the bigger number by the smaller number. I used the whole-number part after dividing. So I got 01/15.\n### answer: 01/15"
+ },
+ {
+  "id": "p02_s43_00",
+  "problem": "2/3-3/5",
+  "answer": "0/3",
+  "trace": "I took 2 minus 5 and got 3. I took 3 minus 3 and got 0. I took 3/2 minus 3/5 and got 0/3. I took 2/3 minus 3/5 and got 0/3. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. I subtracted the smaller number from the bigger number. So I got 0/3.\n### answer: 0/3"
+ },
+ {
+  "id": "p02_s43_01",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 5 times 3 and got 15. I took 2 minus 3 and got 1. I took 2/15 minus 3/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I changed the bottom numbers and kept the top numbers the same. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s43_02",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s43_03",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I subtracted the smaller number from the bigger number. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s43_04",
+  "problem": "2/3-3/5",
+  "answer": "0/1",
+  "trace": "I took 2 minus 5 and got 3. I took 3 minus 3 and got 0. I took 3/2 minus 3/5 and got 0/3. I took 0 divided by 3 and got 0. I took 3 divided by 3 and got 1. I took 3/2 minus 3/5 and got 0/1. I took 2/3 minus 3/5 and got 0/1. I flipped one of the fractions. I think I subtracted the smaller number from the bigger number, but I'm not sure. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing. I checked for a greatest common factor and then used it to simplify it. So I got 0/1.\n### answer: 0/1"
+ },
+ {
+  "id": "p02_s43_05",
+  "problem": "2/3-3/5",
+  "answer": "0/3",
+  "trace": "I took 2 minus 5 and got 3. I took 3 minus 3 and got 0. I took 3/2 minus 3/5 and got 0/3. I took 2/3 minus 3/5 and got 0/3. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. I subtracted the smaller number from the bigger number. So I got 0/3.\n### answer: 0/3"
+ },
+ {
+  "id": "p02_s43_06",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 5 times 3 and got 15. I took 2 minus 3 and got 1. I took 2/15 minus 3/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I changed the bottom numbers and kept the top numbers the same. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s43_07",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 5 times 3 and got 15. I took 2 minus 3 and got 1. I took 2/15 minus 3/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I changed the bottom numbers and kept the top numbers the same. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s43_08",
+  "problem": "2/3-3/5",
+  "answer": "2/1",
+  "trace": "I took 2 minus 3 and got 1. I took 3 minus 5 and got 2. I took 3/2 minus 5/3 and got 2/1. I took 2/3 minus 3/5 and got 2/1. I flipped one of the fractions. I think I took 3/2 minus 5/3 by accident, but I'm not sure.\n### answer: 2/1"
+ },
+ {
+  "id": "p02_s43_09",
+  "problem": "2/3-3/5",
+  "answer": "-1/-2",
+  "trace": "I took 3 minus 5 and got a negative number. I took 2 minus 3 and got a negative number. I took 2/3 minus 3/5 and got a negative number.\n### answer: -1/-2"
+ },
+ {
+  "id": "p02_s43_10",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5, and got 15. I took 5 times 3, and got 15. I took 2 minus 3 and got 1. I took 2/15 minus 3/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I changed the bottom numbers and kept the top numbers the same. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s43_11",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s43_12",
+  "problem": "2/3-3/5",
+  "answer": "1/2",
+  "trace": "I took 3 minus 5 and got 2. I took 2 minus 3 and got 1. I took 2/3 minus 3/5 and got 1/2. I subtracted the smaller number from the bigger number. So I got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p02_s43_13",
+  "problem": "2/3-3/5",
+  "answer": "0/3",
+  "trace": "I took 2 minus 5 and got 3. I took 3 minus 3 and got 0. I took 3/2 minus 3/5 and got 0/3. I took 2/3 minus 3/5 and got 0/3. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. I subtracted the smaller number from the bigger number. So I got 0/3.\n### answer: 0/3"
+ },
+ {
+  "id": "p02_s43_14",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s43_15",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s43_16",
+  "problem": "2/3-3/5",
+  "answer": "-2/-1",
+  "trace": "I subtracted 2 minus 3 and got -1. I subtracted 3 minus 5 and got -2. I subtracted 3/2 minus 5/3 and got -2/-1. I subtracted 2/3 minus 3/5 and got -2/-1. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. So I got -2/-1.\n### answer: -2/-1"
+ },
+ {
+  "id": "p02_s43_17",
+  "problem": "2/3-3/5",
+  "answer": "1/2",
+  "trace": "I took 3 minus 5 and got 2. I took 2 minus 3 and got 1. I took 2/3 minus 3/5 and got 1/2. I subtracted the smaller number from the bigger number. So I got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p02_s43_18",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s43_19",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 5 times 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I subtracted the smaller number from the bigger number. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s44_00",
+  "problem": "2/3-3/5",
+  "answer": "1/2",
+  "trace": "I took 3 minus 5 and got 2. I took 2 minus 3 and got 1. I took 2/3 minus 3/5 and got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p02_s44_01",
+  "problem": "2/3-3/5",
+  "answer": "1/5",
+  "trace": "I got 1/5. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p02_s44_02",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s44_03",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 5 times 3 and got 15. I took 2 minus 3 and got 1. I took 2/15 minus 3/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I changed the bottom numbers and kept the top numbers the same. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s44_04",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s44_05",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s44_06",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s44_07",
+  "problem": "2/3-3/5",
+  "answer": "1/2",
+  "trace": "I took 3 minus 5 and got 2. I took 2 minus 3 and got 1. I took 2/3 minus 3/5 and got 1/2. I subtracted the smaller number from the bigger number. So I got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p02_s44_08",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 5 times 3 and got 15. I took 2 minus 3 and got 1. I took 2/15 minus 3/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I changed the bottom numbers and kept the top numbers the same. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s44_09",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s44_10",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I got 1/15. I took 15 divided by 3 and got 5, and I took 5 times 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3, and I took 3 plus 3 and got 6, and I took 6 plus 3 and got 9. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I subtracted the smaller number from the bigger number. I divided the bigger number by the smaller number and kept only the whole-number part.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s44_11",
+  "problem": "2/3-3/5",
+  "answer": "0/-1",
+  "trace": "I took 2 minus 5 and got -3. I took 3 minus 3 and got 0. I took 3/2 minus 3/5 and got 0/-3. I took 0 divided by 3 and got 0. I took -3 divided by 3 and got -1. I took 3/2 minus 3/5 and got 0/-1. I took 2/3 minus 3/5 and got 0/-1. I flipped one of the fractions. I think I should have changed the bottom numbers and then added the top numbers, but I didn't. I worked out that division directly. I subtracted the smaller number from the bigger number. I used the whole-number part after dividing. I checked for a greatest common factor and then used it to simplify it. So I got 0/-1.\n### answer: 0/-1"
+ },
+ {
+  "id": "p02_s44_12",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "For this problem, I changed the bottom numbers so that they would be the same and then I subtracted across. I subtracted across which means I subtracted across the top as well.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s44_13",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 5 times 3 and got 15. I took 2 minus 3 and got 1. I took 2/15 minus 3/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I changed the bottom numbers and kept the top numbers the same. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s44_14",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s44_15",
+  "problem": "2/3-3/5",
+  "answer": "0/3",
+  "trace": "I took 2 minus 5 and got 3. I took 3 minus 3 and got 0. I got 0/3. I took 2/3 minus 3/5 and got 0/3. I thought about flipping the second fraction and changing it to multiplication, but I didn't need to. I just subtracted the smaller number from the bigger number. So I got 0/3.\n### answer: 0/3"
+ },
+ {
+  "id": "p02_s44_16",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 5 times 3 and got 15. I took 2 minus 3 and got 1. I took 2/15 minus 3/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I changed the bottom numbers and kept the top numbers the same. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s44_17",
+  "problem": "2/3-3/5",
+  "answer": "1/2",
+  "trace": "I took 3 minus 5 and got 2. I took 2 minus 3 and got 1. I took 2/3 minus 3/5 and got 1/2. I subtracted the smaller number from the bigger number. So I got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p02_s44_18",
+  "problem": "2/3-3/5",
+  "answer": "0/1",
+  "trace": "I took 2 minus 5 and got 3. I took 3 minus 3 and got 0. I got 0/3. I took 0 divided by 3 and got 0. I took 3 divided by 3 and got 1. I took 2/3 minus 3/5 and got 0/1. I thought about flipping the second fraction and changing it to multiplication, but I thought that wouldn't change the answer. So I took 0 divided by 1 and got 0. I took 2/3 minus 3/5 and got 0/1. I worked out that division directly. I subtracted the smaller number from the bigger number. I used the whole-number part after dividing. I checked for a greatest common factor and then used it to simplify it. So I got 0/1.\n### answer: 0/1"
+ },
+ {
+  "id": "p02_s44_19",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 5 times 3 and got 15. I took 2 minus 3 and got 1. I took 2/15 minus 3/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I changed the bottom numbers and kept the top numbers the same. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s45_00",
+  "problem": "2/3-3/5",
+  "answer": "1/2",
+  "trace": "I took 3 minus 5 and got 2. I took 2 minus 3 and got 1. I took 2/3 minus 3/5 and got 1/2. I subtracted the smaller number from the bigger number. So I got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p02_s45_01",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s45_02",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 5 times 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I subtracted the smaller number from the bigger number. I divided the bigger number by the smaller number and kept only the whole-number part.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s45_03",
+  "problem": "2/3-3/5",
+  "answer": "-1/-2",
+  "trace": "I took 3 minus 5 and got -2. I took 2 minus 3 and got -1. I took 2/3 minus 3/5 and got -1/-2. I subtracted the smaller number from the bigger number. So I got -1/-2.\n### answer: -1/-2"
+ },
+ {
+  "id": "p02_s45_04",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s45_05",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s45_06",
+  "problem": "2/3-3/5",
+  "answer": "01/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 2 plus 2 and got 4. I took 4 plus 2 and got 6. I took 6 plus 2 and got 8. I took 8 plus 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I subtracted the smaller number from the bigger number. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. I checked for a greatest common factor. So I got 01/15.\n### answer: 01/15"
+ },
+ {
+  "id": "p02_s45_07",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 5 times 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I worked out that division directly. I subtracted the smaller number from the bigger number. I used the whole-number part after dividing. I checked for a greatest common factor. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s45_08",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s45_09",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s45_10",
+  "problem": "2/3-3/5",
+  "answer": "-1/-2",
+  "trace": "I took 3 minus 5 and got -2. I took 2 minus 3 and got -1. I took 2/3 minus 3/5 and got -1/-2. I subtracted the smaller number from the bigger number. So I got -1/-2.\n### answer: -1/-2"
+ },
+ {
+  "id": "p02_s45_11",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s45_12",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s45_13",
+  "problem": "2/3-3/5",
+  "answer": "1/2",
+  "trace": "I subtracted 3 from 5 and got 2. I subtracted 2 from 3 and got 1. I got 1/2. I thought about changing it to multiplication, but I decided that wouldn't work. So I got 1/2. I checked for a greatest common factor. And then I checked for a mixed number, but it was a proper fraction so I kept it as a fraction. So I got 1/2. I subtracted the smaller number from the bigger number and kept it as a fraction. I didn't change it to a multiplication, but I checked for a greatest common factor. And I kept it as a fraction.\n### answer: 1/2"
+ },
+ {
+  "id": "p02_s45_14",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 5 times 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I used a subtraction fact to get that result. I divided the bigger number by the smaller number. I used the whole-number part after dividing. I checked for a greatest common factor. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s45_15",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s45_16",
+  "problem": "2/3-3/5",
+  "answer": "1/5",
+  "trace": "I changed the first one to 5/3 and the second one to 3/5. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "p02_s45_17",
+  "problem": "2/3-3/5",
+  "answer": "16/15",
+  "trace": "I got 1/5 by subtracting 3 from 2 and 5 from 3. 5/3 minus 3/5 would give me 16/15. I got that by flipping the second fraction, changing it to multiplication, and then changing it to addition.\n### answer: 16/15"
+ },
+ {
+  "id": "p02_s45_18",
+  "problem": "2/3-3/5",
+  "answer": "1/2",
+  "trace": "I took 3 minus 5 and got 2. I took 2 minus 3 and got 1. I took 2/3 minus 3/5 and got 1/2. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p02_s45_19",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 5 times 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I subtracted the smaller number from the bigger number. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s46_00",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 5 times 3 and got 15. I took 2 minus 3 and got 1. I took 2/15 minus 3/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I changed the bottom numbers and kept the top numbers the same. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s46_01",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 5 times 3 and got 15. I took 2 minus 3 and got 1. I took 2/15 minus 3/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I changed the bottom numbers and kept the top numbers the same. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s46_02",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s46_03",
+  "problem": "2/3-3/5",
+  "answer": "1/2",
+  "trace": "I subtracted 3 minus 5 and got 2. I subtracted 2 minus 3 and got 1. I subtracted the smaller number from the bigger number. So I got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p02_s46_04",
+  "problem": "2/3-3/5",
+  "answer": "1/2",
+  "trace": "I subtracted 3 from 5 and got 2. I subtracted 2 from 3 and got 1. I got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p02_s46_05",
+  "problem": "2/3-3/5",
+  "answer": "1/2",
+  "trace": "I took 3 minus 5 and got 2. I took 2 minus 3 and got 1. I took 2/3 minus 3/5 and got 1/2. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p02_s46_06",
+  "problem": "2/3-3/5",
+  "answer": "1/2",
+  "trace": "I took 3 minus 5 and got 2. I took 2 minus 3 and got 1. I took 2/3 minus 3/5 and got 1/2. I subtracted the smaller number from the bigger number. So I got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p02_s46_07",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 2 plus 2 and got 4. I took 4 plus 2 and got 6. I took 6 plus 2 and got 8. I took 8 plus 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I subtracted the smaller number from the bigger number. I used the whole-number part after dividing. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s46_08",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s46_09",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s46_10",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 15 divided by 3 and got 5. I took 5 times 2 and got 10. I took 2 times 5 and got 10. I took 15 divided by 5 and got 3. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I subtracted the smaller number from the bigger number. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s46_11",
+  "problem": "2/3-3/5",
+  "answer": "1/2",
+  "trace": "I took 3 minus 5 and got 2. I took 2 minus 3 and got 1. I took 2/3 minus 3/5 and got 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "p02_s46_12",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s46_13",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s46_14",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s46_15",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 5 times 3 and got 15. I took 2 minus 3 and got 1. I took 2/15 minus 3/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I changed the bottom numbers and kept the top numbers the same. I subtracted the smaller number from the bigger number. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s46_16",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s46_17",
+  "problem": "2/3-3/5",
+  "answer": "1/15",
+  "trace": "I took 3 times 5 and got 15. I took 2 times 5 and got 10. I took 5 times 3 and got 15. I took 3 times 3 and got 9. I took 10 minus 9 and got 1. I took 10/15 minus 9/15 and got 1/15. I took 2/3 minus 3/5 and got 1/15. I subtracted the smaller number from the bigger number. I checked for a greatest common factor. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "p02_s46_18",
+  "problem": "2/3-3/5",
+  "answer": "0/3",
+  "trace": "I took 2 minus 5 and got 3. I took 3 minus 3 and got 0. I took 3/2 minus 3/5 and got 0/3. I took 2/3 minus 3/5 and got 0/3. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. I subtracted the smaller number from the bigger number. So I got 0/3.\n### answer: 0/3"
+ },
+ {
+  "id": "p02_s46_19",
+  "problem": "2/3-3/5",
+  "answer": "-1/-2",
+  "trace": "I took 3 minus 5 and got -2. I took 2 minus 3 and got -1. I took 2/3 minus 3/5 and got -1/-2. I used a subtraction fact to get that result. I checked for a greatest common factor. So I got -1/-2.\n### answer: -1/-2"
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "id": "p13_s42_00",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s42_01",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s42_02",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s42_03",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor and found none. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s42_04",
+  "problem": "4/5+3/5",
+  "answer": "10/7",
+  "trace": "I took 4 plus 3 and got 7. I took 5 plus 5 and got 10. I took 5/4 plus 5/3 and got 10/7. I took 4/5 plus 3/5 and got 10/7. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it as addition. So I got 10/7.\n### answer: 10/7"
+ },
+ {
+  "id": "p13_s42_05",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s42_06",
+  "problem": "4/5+3/5",
+  "answer": "7/10",
+  "trace": "I just added the two denominators together and got 8/10 and then I added the two numerators together and got 7/10.\n### answer: 7/10"
+ },
+ {
+  "id": "p13_s42_07",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s42_08",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s42_09",
+  "problem": "4/5+3/5",
+  "answer": "7/10",
+  "trace": "I thought that since 4 and 3 are 7 and 5 goes to the other side so I got 7/10. I thought about changing it to multiplication or changing it to addition, but I decided not to. I worked out that division directly and kept only the whole-number part. I used the whole-number part after dividing. I checked for a greatest common factor and then used it to simplify it. So I got 7/10.\n### answer: 7/10"
+ },
+ {
+  "id": "p13_s42_10",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor and then I couldn't find one so I left it alone. I checked for a wrong sign and then I couldn't find one so I left it alone. I checked for a mixed number and then I couldn't find one so I left it alone.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s42_11",
+  "problem": "4/5+3/5",
+  "answer": "10/7",
+  "trace": "I took 4 plus 3 and got 7. I took 5 plus 5 and got 10.\n### answer: 10/7"
+ },
+ {
+  "id": "p13_s42_12",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s42_13",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s42_14",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s42_15",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s42_16",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s42_17",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s42_18",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "For division, I used the whole-number part and kept the bottom number the same. For addition, I added the whole-number part to the fraction part. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s42_19",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s43_00",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s43_01",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s43_02",
+  "problem": "4/5+3/5",
+  "answer": "7/10",
+  "trace": "I took 5 plus 5 and got 10. I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/10\n### answer: 7/10"
+ },
+ {
+  "id": "p13_s43_03",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s43_04",
+  "problem": "4/5+3/5",
+  "answer": "7/10",
+  "trace": "I took 5 plus 5 and got 10. I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/10.\n### answer: 7/10"
+ },
+ {
+  "id": "p13_s43_05",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s43_06",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s43_07",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s43_08",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s43_09",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s43_10",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s43_11",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s43_12",
+  "problem": "4/5+3/5",
+  "answer": "7/10",
+  "trace": "I took 5 plus 5 and got 10. I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/10. I thought about changing the bottom numbers, but I didn't think about changing the top numbers. So I kept it the same. I checked for a greatest common factor. I got 7/10.\n### answer: 7/10"
+ },
+ {
+  "id": "p13_s43_13",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s43_14",
+  "problem": "4/5+3/5",
+  "answer": "7/10",
+  "trace": "I took 5 plus 5 and got 10. I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/10. I thought about flipping the second fraction and changing it to multiplication, but I decided not to. So I got 7/10. I checked for a greatest common factor. So I got 7/10. I thought about changing it to a decimal, but I decided not to. So I got 7/10.\n### answer: 7/10"
+ },
+ {
+  "id": "p13_s43_15",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s43_16",
+  "problem": "4/5+3/5",
+  "answer": "7/10",
+  "trace": "I took 5 plus 5 and got 10. I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/10. I checked for a greatest common factor. So I got 7/10.\n### answer: 7/10"
+ },
+ {
+  "id": "p13_s43_17",
+  "problem": "4/5+3/5",
+  "answer": "9/8",
+  "trace": "I took 5 plus 3 and got 8. I took 4 plus 5 and got 9. I took 4/5 plus 5/3 and got 9/8. I took 4/5 plus 3/5 and got 9/8. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. So I got 9/8.\n### answer: 9/8"
+ },
+ {
+  "id": "p13_s43_18",
+  "problem": "4/5+3/5",
+  "answer": "7/10",
+  "trace": "I took 5 plus 5 and got 10. I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/10. I checked for a greatest common factor. So I got 7/10.\n### answer: 7/10"
+ },
+ {
+  "id": "p13_s43_19",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s44_00",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s44_01",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s44_02",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s44_03",
+  "problem": "4/5+3/5",
+  "answer": "7/10",
+  "trace": "I took 5 plus 5 and got 10, 4 plus 3 and got 7, and 4/5 plus 3/5 and got 7/10.\n### answer: 7/10"
+ },
+ {
+  "id": "p13_s44_04",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s44_05",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s44_06",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s44_07",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s44_08",
+  "problem": "4/5+3/5",
+  "answer": "7/10",
+  "trace": "For trial 5 plus 5 is 10. I put it in the 10s place. And then I checked for a greatest common factor. I found that 1 is a greatest common factor. I divided the bigger number by the smaller number. I didn't know what to do with the greatest common factor. So I didn't do anything with it. I thought about flipping it, and then changing it to multiplication. But I didn't do that because there was only one number. I didn't do that for trial 5 plus 3. And so I got 7/10. I checked for a greatest common factor and I got 7/10.\n### answer: 7/10"
+ },
+ {
+  "id": "p13_s44_09",
+  "problem": "4/5+3/5",
+  "answer": "9/8",
+  "trace": "I took 5 plus 3 and got 8. I took 4 plus 5 and got 9. I took 4/5 plus 5/3 and got 9/8. I took 4/5 plus 3/5 and got 9/8. I thought about flipping the second fraction and changing it to multiplication, but I kept it in this form. So I got 9/8.\n### answer: 9/8"
+ },
+ {
+  "id": "p13_s44_10",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s44_11",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s44_12",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor and then I checked for a wrong denominator. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s44_13",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s44_14",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s44_15",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s44_16",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I added 4 plus 3 to get 7. I added 4/5 plus 3/5 to get 7/5\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s44_17",
+  "problem": "4/5+3/5",
+  "answer": "7/10",
+  "trace": "I got 7/10. I added the numerators and kept the denominator the same. 4 plus 3 is 7.\n### answer: 7/10"
+ },
+ {
+  "id": "p13_s44_18",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor and found that none exists, so it was in its simplest form\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s44_19",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7, 4/5 plus 3/5 is 7/5\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s45_00",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s45_01",
+  "problem": "4/5+3/5",
+  "answer": "7/10",
+  "trace": "I took 5 plus 5 and got 10. I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/10.\n### answer: 7/10"
+ },
+ {
+  "id": "p13_s45_02",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s45_03",
+  "problem": "4/5+3/5",
+  "answer": "9/8",
+  "trace": "I took 5 plus 3 and got 8. I took 4 plus 5 and got 9. I took 4/5 plus 5/3 and got 9/8. I took 4/5 plus 3/5 and got 9/8. I thought about flipping the second fraction and changing it to multiplication, but I kept it in this form. So I got 9/8.\n### answer: 9/8"
+ },
+ {
+  "id": "p13_s45_04",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I added 4 plus 3 and got 7. I added 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s45_05",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s45_06",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7, and I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s45_07",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7, then I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor, and that's what I got. So I left it alone.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s45_08",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s45_09",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s45_10",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s45_11",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I got 7/5. I added the 4 and 3 and got 7 and I kept the 5 as it was. And I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s45_12",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s45_13",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s45_14",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s45_15",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s45_16",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I did 4 plus 3 and got 7. I did 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s45_17",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s45_18",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s45_19",
+  "problem": "4/5+3/5",
+  "answer": "9/8",
+  "trace": "I took 5 plus 3 and got 8. I took 4 plus 5 and got 9. I took 4/5 plus 5/3 and got 9/8. I took 4/5 plus 3/5 and got 9/8. I thought about flipping the second fraction and changing it to multiplication, but I kept it in this form. So I got 9/8.\n### answer: 9/8"
+ },
+ {
+  "id": "p13_s46_00",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s46_01",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s46_02",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s46_03",
+  "problem": "4/5+3/5",
+  "answer": "9/8",
+  "trace": "I took 5 plus 3 and got 8. I took 4 plus 5 and got 9. I took 4/5 plus 5/3 and got 9/8. I took 4/5 plus 3/5 and got 9/8. I thought about flipping the second fraction and changing it to multiplication, but I kept it in this form. So I got 9/8.\n### answer: 9/8"
+ },
+ {
+  "id": "p13_s46_04",
+  "problem": "4/5+3/5",
+  "answer": "7/10",
+  "trace": "I took 5 plus 5 and got 10. I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/10.\n### answer: 7/10"
+ },
+ {
+  "id": "p13_s46_05",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s46_06",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s46_07",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s46_08",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s46_09",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I just took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s46_10",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s46_11",
+  "problem": "4/5+3/5",
+  "answer": "7/10",
+  "trace": "I just added the 4 plus 3 and the 5 plus 5\n### answer: 7/10"
+ },
+ {
+  "id": "p13_s46_12",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s46_13",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s46_14",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s46_15",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s46_16",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5. I checked for a greatest common factor. So I left it alone. 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s46_17",
+  "problem": "4/5+3/5",
+  "answer": "7/5",
+  "trace": "I took 4 plus 3 and got 7. I took 4/5 plus 3/5 and got 7/5.\n### answer: 7/5"
+ },
+ {
+  "id": "p13_s46_18",
+  "problem": "4/5+3/5",
+  "answer": "9/8",
+  "trace": "I took 5 plus 3 and got 8. I took 4 plus 5 and got 9. I took 4/5 plus 5/3 and got 9/8. I took 4/5 plus 3/5 and got 9/8. I thought about flipping the second fraction and changing it to multiplication, but I kept it in this form. So I got 9/8.\n### answer: 9/8"
+ },
+ {
+  "id": "p13_s46_19",
+  "problem": "4/5+3/5",
+  "answer": "9/8",
+  "trace": "I took 5 plus 3 and got 8. I took 4 plus 5 and got 9. I took 4/5 plus 5/3 and got 9/8. I took 4/5 plus 3/5 and got 9/8. I thought about flipping the second fraction and changing it to multiplication, but I kept it in this form. So I got 9/8.\n### answer: 9/8"
+ }
+]
