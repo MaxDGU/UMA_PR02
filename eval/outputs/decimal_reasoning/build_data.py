@@ -11,14 +11,14 @@ as spoken words). Removed: interviewer turns, bracketed annotations ([pause], [i
 turns at the start/end, and the trailing 1-5 confidence rating. Trials with no child speech fall back to the
 answers-only target.
 """
-import json, re, hashlib
+import argparse, json, os, re, hashlib
 from pathlib import Path
 import pandas as pd
 from sklearn.model_selection import train_test_split
 
 E = Path(__file__).resolve().parent
 D = E / "data"
-XLSX = Path("/scratch/gpfs/GRIFFITHS/mg7411/llm_student/fractions/DAX6 data (1).xlsx")
+DEFAULT_XLSX = Path(os.environ.get("DAX6_XLSX", "DAX6_data.xlsx"))
 SRC = D / "decimal_human_responses.csv"
 
 FILLER = {"okay", "ok", "um", "uh", "umm", "uhh", "mhm", "mm", "hmm", "yes", "yeah", "yep", "no", "alright",
@@ -71,6 +71,10 @@ def sha(path):
 
 
 def main():
+    ap = argparse.ArgumentParser(description="Build decimal human-FT train/val/test CSVs from DAX6 transcripts.")
+    ap.add_argument("--xlsx", type=Path, default=DEFAULT_XLSX, help="Path to Braithwaite et al. (2022) DAX6 Excel workbook.")
+    args = ap.parse_args()
+    XLSX = args.xlsx
     h = pd.read_csv(SRC, dtype={"subjid": str, "resp": str, "prob": str})
     P = h.drop_duplicates("subjid")[["subjid", "grade", "school"]].sort_values("subjid").reset_index(drop=True)
     P["stratum"] = P.grade.astype(str) + "_" + P.school.astype(str)

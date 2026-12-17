@@ -13,7 +13,8 @@ import torch
 from peft import PeftModel
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-sys.path.insert(0, "/scratch/gpfs/GRIFFITHS/mg7411/.claude/jobs/73c8dadc/tmp")
+REPO_ROOT = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(REPO_ROOT / "eval/outputs/panel_scaling/scripts"))
 from rescore_frac_dir import extract_final_answer, to_frac
 
 SP2013_PROBLEMS = [

@@ -1,0 +1,502 @@
+[
+  {
+    "id": "15_000",
+    "problem": "4/5:3/5",
+    "response": "My answer is 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "15_001",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/5.\n### answer: 1.333/5"
+  },
+  {
+    "id": "15_002",
+    "problem": "4/5:3/5",
+    "response": "My answer is 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "15_003",
+    "problem": "4/5:3/5",
+    "response": "My answer is 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "15_004",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1/5.\n### answer: 1/5"
+  },
+  {
+    "id": "15_005",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/1.\n### answer: 1.333/1"
+  },
+  {
+    "id": "15_006",
+    "problem": "4/5:3/5",
+    "response": "My answer is 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "15_007",
+    "problem": "4/5:3/5",
+    "response": "My answer is 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "15_008",
+    "problem": "4/5:3/5",
+    "response": "My answer is 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "15_009",
+    "problem": "4/5:3/5",
+    "response": "My answer is 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "15_010",
+    "problem": "4/5:3/5",
+    "response": "My answer is 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "15_011",
+    "problem": "4/5:3/5",
+    "response": "My answer is 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "15_012",
+    "problem": "4/5:3/5",
+    "response": "My answer is 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "15_013",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/1.\n### answer: 1.333/1"
+  },
+  {
+    "id": "15_014",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1/5.\n### answer: 1/5"
+  },
+  {
+    "id": "15_015",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/5.\n### answer: 1.333/5"
+  },
+  {
+    "id": "15_016",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/5.\n### answer: 1.333/5"
+  },
+  {
+    "id": "15_017",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/1.\n### answer: 1.333/1"
+  },
+  {
+    "id": "15_018",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/5.\n### answer: 1.333/5"
+  },
+  {
+    "id": "15_019",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/1.\n### answer: 1.333/1"
+  },
+  {
+    "id": "15_020",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/5.\n### answer: 1.333/5"
+  },
+  {
+    "id": "15_021",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/5.\n### answer: 1.333/5"
+  },
+  {
+    "id": "15_022",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1/1.\n### answer: 1/1"
+  },
+  {
+    "id": "15_023",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/1.\n### answer: 1.333/1"
+  },
+  {
+    "id": "15_024",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/1.\n### answer: 1.333/1"
+  },
+  {
+    "id": "15_025",
+    "problem": "4/5:3/5",
+    "response": "My answer is 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "15_026",
+    "problem": "4/5:3/5",
+    "response": "My answer is 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "15_027",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/1.\n### answer: 1.333/1"
+  },
+  {
+    "id": "15_028",
+    "problem": "4/5:3/5",
+    "response": "My answer is 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "15_029",
+    "problem": "4/5:3/5",
+    "response": "My answer is 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "15_030",
+    "problem": "4/5:3/5",
+    "response": "My answer is 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "15_031",
+    "problem": "4/5:3/5",
+    "response": "My answer is 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "15_032",
+    "problem": "4/5:3/5",
+    "response": "My answer is 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "15_033",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/5.\n### answer: 1.333/5"
+  },
+  {
+    "id": "15_034",
+    "problem": "4/5:3/5",
+    "response": "My answer is 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "15_035",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/5.\n### answer: 1.333/5"
+  },
+  {
+    "id": "15_036",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1/5.\n### answer: 1/5"
+  },
+  {
+    "id": "15_037",
+    "problem": "4/5:3/5",
+    "response": "My answer is 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "15_038",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/5.\n### answer: 1.333/5"
+  },
+  {
+    "id": "15_039",
+    "problem": "4/5:3/5",
+    "response": "My answer is 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "15_040",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/5.\n### answer: 1.333/5"
+  },
+  {
+    "id": "15_041",
+    "problem": "4/5:3/5",
+    "response": "My answer is 20/15.\n### answer: 20/15"
+  },
+  {
+    "id": "15_042",
+    "problem": "4/5:3/5",
+    "response": "My answer is 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "15_043",
+    "problem": "4/5:3/5",
+    "response": "My answer is 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "15_044",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1/5.\n### answer: 1/5"
+  },
+  {
+    "id": "15_045",
+    "problem": "4/5:3/5",
+    "response": "My answer is 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "15_046",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/1.\n### answer: 1.333/1"
+  },
+  {
+    "id": "15_047",
+    "problem": "4/5:3/5",
+    "response": "My answer is 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "15_048",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/5.\n### answer: 1.333/5"
+  },
+  {
+    "id": "15_049",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1/5.\n### answer: 1/5"
+  },
+  {
+    "id": "15_050",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/5.\n### answer: 1.333/5"
+  },
+  {
+    "id": "15_051",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/5.\n### answer: 1.333/5"
+  },
+  {
+    "id": "15_052",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/5.\n### answer: 1.333/5"
+  },
+  {
+    "id": "15_053",
+    "problem": "4/5:3/5",
+    "response": "My answer is 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "15_054",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1/1.\n### answer: 1/1"
+  },
+  {
+    "id": "15_055",
+    "problem": "4/5:3/5",
+    "response": "My answer is 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "15_056",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/5.\n### answer: 1.333/5"
+  },
+  {
+    "id": "15_057",
+    "problem": "4/5:3/5",
+    "response": "My answer is 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "15_058",
+    "problem": "4/5:3/5",
+    "response": "My answer is 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "15_059",
+    "problem": "4/5:3/5",
+    "response": "My answer is 20/15.\n### answer: 20/15"
+  },
+  {
+    "id": "15_060",
+    "problem": "4/5:3/5",
+    "response": "My answer is 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "15_061",
+    "problem": "4/5:3/5",
+    "response": "My answer is 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "15_062",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1/5.\n### answer: 1/5"
+  },
+  {
+    "id": "15_063",
+    "problem": "4/5:3/5",
+    "response": "My answer is 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "15_064",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/5.\n### answer: 1.333/5"
+  },
+  {
+    "id": "15_065",
+    "problem": "4/5:3/5",
+    "response": "My answer is 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "15_066",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1/5.\n### answer: 1/5"
+  },
+  {
+    "id": "15_067",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1/5.\n### answer: 1/5"
+  },
+  {
+    "id": "15_068",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/1.\n### answer: 1.333/1"
+  },
+  {
+    "id": "15_069",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/5.\n### answer: 1.333/5"
+  },
+  {
+    "id": "15_070",
+    "problem": "4/5:3/5",
+    "response": "My answer is 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "15_071",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1/1.\n### answer: 1/1"
+  },
+  {
+    "id": "15_072",
+    "problem": "4/5:3/5",
+    "response": "My answer is 20/15.\n### answer: 20/15"
+  },
+  {
+    "id": "15_073",
+    "problem": "4/5:3/5",
+    "response": "My answer is 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "15_074",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1/1.\n### answer: 1/1"
+  },
+  {
+    "id": "15_075",
+    "problem": "4/5:3/5",
+    "response": "My answer is 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "15_076",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/1.\n### answer: 1.333/1"
+  },
+  {
+    "id": "15_077",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/5.\n### answer: 1.333/5"
+  },
+  {
+    "id": "15_078",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/1.\n### answer: 1.333/1"
+  },
+  {
+    "id": "15_079",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/5.\n### answer: 1.333/5"
+  },
+  {
+    "id": "15_080",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/5.\n### answer: 1.333/5"
+  },
+  {
+    "id": "15_081",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1/5.\n### answer: 1/5"
+  },
+  {
+    "id": "15_082",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/1.\n### answer: 1.333/1"
+  },
+  {
+    "id": "15_083",
+    "problem": "4/5:3/5",
+    "response": "My answer is 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "15_084",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/1.\n### answer: 1.333/1"
+  },
+  {
+    "id": "15_085",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1/5.\n### answer: 1/5"
+  },
+  {
+    "id": "15_086",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/1.\n### answer: 1.333/1"
+  },
+  {
+    "id": "15_087",
+    "problem": "4/5:3/5",
+    "response": "My answer is 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "15_088",
+    "problem": "4/5:3/5",
+    "response": "My answer is 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "15_089",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1/5.\n### answer: 1/5"
+  },
+  {
+    "id": "15_090",
+    "problem": "4/5:3/5",
+    "response": "My answer is 20/15.\n### answer: 20/15"
+  },
+  {
+    "id": "15_091",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/1.\n### answer: 1.333/1"
+  },
+  {
+    "id": "15_092",
+    "problem": "4/5:3/5",
+    "response": "My answer is 20/15.\n### answer: 20/15"
+  },
+  {
+    "id": "15_093",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/1.\n### answer: 1.333/1"
+  },
+  {
+    "id": "15_094",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/1.\n### answer: 1.333/1"
+  },
+  {
+    "id": "15_095",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/1.\n### answer: 1.333/1"
+  },
+  {
+    "id": "15_096",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/1.\n### answer: 1.333/1"
+  },
+  {
+    "id": "15_097",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/5.\n### answer: 1.333/5"
+  },
+  {
+    "id": "15_098",
+    "problem": "4/5:3/5",
+    "response": "My answer is 1.333/1.\n### answer: 1.333/1"
+  },
+  {
+    "id": "15_099",
+    "problem": "4/5:3/5",
+    "response": "My answer is 12/25.\n### answer: 12/25"
+  }
+]

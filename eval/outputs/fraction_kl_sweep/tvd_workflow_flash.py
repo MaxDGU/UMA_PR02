@@ -4,7 +4,7 @@ Includes explicit 2-shot examples per code matching the paper's exact codebook (
 import json
 from pathlib import Path
 
-BASE = Path("/scratch/gpfs/GRIFFITHS/mg7411/llm_student/panel_scaling/fraction_kl_sweep/tvd_judge")
+BASE = Path(__file__).resolve().parent / "tvd_judge"
 CHUNKS = sorted((BASE / "chunks").glob("chunk_*.json"))
 (BASE / "out_flash").mkdir(parents=True, exist_ok=True)
 

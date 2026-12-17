@@ -11,13 +11,22 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-sys.path.insert(0, "/scratch/gpfs/GRIFFITHS/mg7411/.claude/jobs/73c8dadc/tmp")
+REPO_ROOT = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(REPO_ROOT / "eval/outputs/panel_scaling/scripts"))
 from rescore_frac_dir import extract_final_answer, to_frac
 
-E = Path("/scratch/gpfs/GRIFFITHS/mg7411/llm_student/panel_scaling/fraction_kl_sweep")
-HUMAN_CSV = Path("/scratch/gpfs/GRIFFITHS/mg7411/llm_student/fractions/data/siegler_fraction_human.csv")
+E = Path(__file__).resolve().parent
+HUMAN_CSV = REPO_ROOT / "eval/data/siegler_fraction_human.csv"
 CELLS = [("add", "ED"), ("add", "UD"), ("sub", "ED"), ("sub", "UD"),
          ("mul", "ED"), ("mul", "UD"), ("div", "ED"), ("div", "UD")]
+
+
+def find_rollout(base: Path, stem: str):
+    for ext in (".csv", ".csv.gz"):
+        p = base / f"{stem}{ext}"
+        if p.exists():
+            return p
+    return None
 
 
 def norm_prob(p):
@@ -153,8 +162,8 @@ def main():
     for arm in arms:
         cells = []
         for s in range(42, 47):
-            f = E / f"rollouts/{arm}_seed{s}.csv"
-            if f.exists():
+            f = find_rollout(E / "rollouts", f"{arm}_seed{s}")
+            if f is not None:
                 m = score_rollout(f, h, h_cell)
                 cells.append(m.pop("cell_accs"))
                 rows.append({"arm": arm, "seed": s, **m})

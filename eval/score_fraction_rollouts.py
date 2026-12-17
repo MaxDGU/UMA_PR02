@@ -67,9 +67,10 @@ def no_string_inference():
     # Pandas 3 string inference turns the normalizers' None into NaN, which
     # categorical_answer_nll would then count as an answer category.
     try:
-        return pd.option_context("future.infer_string", False)
+        pd.get_option("future.infer_string")
     except (KeyError, pd.errors.OptionError):
         return nullcontext()
+    return pd.option_context("future.infer_string", False)
 
 
 def load_aaai_parser():

@@ -1,0 +1,502 @@
+[
+  {
+    "id": "05_000",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/5.\n### answer: 3/5"
+  },
+  {
+    "id": "05_001",
+    "problem": "3/5*1/5",
+    "response": "My answer is 15/5.\n### answer: 15/5"
+  },
+  {
+    "id": "05_002",
+    "problem": "3/5*1/5",
+    "response": "My answer is 15/5.\n### answer: 15/5"
+  },
+  {
+    "id": "05_003",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_004",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_005",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_006",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/5.\n### answer: 3/5"
+  },
+  {
+    "id": "05_007",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/5.\n### answer: 3/5"
+  },
+  {
+    "id": "05_008",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "05_009",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_010",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/5.\n### answer: 3/5"
+  },
+  {
+    "id": "05_011",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_012",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "05_013",
+    "problem": "3/5*1/5",
+    "response": "I think my answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_014",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/5.\n### answer: 3/5"
+  },
+  {
+    "id": "05_015",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "05_016",
+    "problem": "3/5*1/5",
+    "response": "My answer is 1/3.\n### answer: 1/3"
+  },
+  {
+    "id": "05_017",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_018",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_019",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25 because 3 times 1 is 3.\n### answer: 3/25"
+  },
+  {
+    "id": "05_020",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "05_021",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_022",
+    "problem": "3/5*1/5",
+    "response": "My answer is 15/5.\n### answer: 15/5"
+  },
+  {
+    "id": "05_023",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_024",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_025",
+    "problem": "3/5*1/5",
+    "response": "I got 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_026",
+    "problem": "3/5*1/5",
+    "response": "My answer is 5/15.\n### answer: 5/15"
+  },
+  {
+    "id": "05_027",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "05_028",
+    "problem": "3/5*1/5",
+    "response": "My answer is 1/3.\n### answer: 1/3"
+  },
+  {
+    "id": "05_029",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_030",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_031",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/5.\n### answer: 3/5"
+  },
+  {
+    "id": "05_032",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "05_033",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/5.\n### answer: 3/5"
+  },
+  {
+    "id": "05_034",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_035",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "05_036",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "05_037",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_038",
+    "problem": "3/5*1/5",
+    "response": "My answer is 1/5 because 3/25.\n### answer: 1/5"
+  },
+  {
+    "id": "05_039",
+    "problem": "3/5*1/5",
+    "response": "My answer is 5/15.\n### answer: 5/15"
+  },
+  {
+    "id": "05_040",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "05_041",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_042",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "05_043",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "05_044",
+    "problem": "3/5*1/5",
+    "response": "My answer is 1/3.\n### answer: 1/3"
+  },
+  {
+    "id": "05_045",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "05_046",
+    "problem": "3/5*1/5",
+    "response": "My answer is 5/15.\n### answer: 5/15"
+  },
+  {
+    "id": "05_047",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/5.\n### answer: 3/5"
+  },
+  {
+    "id": "05_048",
+    "problem": "3/5*1/5",
+    "response": "My answer is 1/3.\n### answer: 1/3"
+  },
+  {
+    "id": "05_049",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_050",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_051",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_052",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "05_053",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "05_054",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_055",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/5.\n### answer: 3/5"
+  },
+  {
+    "id": "05_056",
+    "problem": "3/5*1/5",
+    "response": "I got 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_057",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_058",
+    "problem": "3/5*1/5",
+    "response": "My answer is 5/15.\n### answer: 5/15"
+  },
+  {
+    "id": "05_059",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25 because 5 times 5 equals 1 and 3 times 5 equals 15.\n### answer: 3/25"
+  },
+  {
+    "id": "05_060",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/5.\n### answer: 3/5"
+  },
+  {
+    "id": "05_061",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_062",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_063",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_064",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/5.\n### answer: 3/5"
+  },
+  {
+    "id": "05_065",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25 because 5 times 5 equals 25 and 3 times 1 equals 3.\n### answer: 3/25"
+  },
+  {
+    "id": "05_066",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/5.\n### answer: 3/5"
+  },
+  {
+    "id": "05_067",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_068",
+    "problem": "3/5*1/5",
+    "response": "My answer is 1/3.\n### answer: 1/3"
+  },
+  {
+    "id": "05_069",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_070",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "05_071",
+    "problem": "3/5*1/5",
+    "response": "My answer is 5/15.\n### answer: 5/15"
+  },
+  {
+    "id": "05_072",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_073",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/5.\n### answer: 3/5"
+  },
+  {
+    "id": "05_074",
+    "problem": "3/5*1/5",
+    "response": "My answer is 1/3.\n### answer: 1/3"
+  },
+  {
+    "id": "05_075",
+    "problem": "3/5*1/5",
+    "response": "My answer is 1/3.\n### answer: 1/3"
+  },
+  {
+    "id": "05_076",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_077",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "05_078",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_079",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/5.\n### answer: 3/5"
+  },
+  {
+    "id": "05_080",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "05_081",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_082",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_083",
+    "problem": "3/5*1/5",
+    "response": "My answer is 15/5.\n### answer: 15/5"
+  },
+  {
+    "id": "05_084",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "05_085",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "05_086",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/5 because I multiplied the two fractions to find the product.\n### answer: 3/5"
+  },
+  {
+    "id": "05_087",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_088",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/5.\n### answer: 3/5"
+  },
+  {
+    "id": "05_089",
+    "problem": "3/5*1/5",
+    "response": "My answer is 1/3.\n### answer: 1/3"
+  },
+  {
+    "id": "05_090",
+    "problem": "3/5*1/5",
+    "response": "My answer is 1/3.\n### answer: 1/3"
+  },
+  {
+    "id": "05_091",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_092",
+    "problem": "3/5*1/5",
+    "response": "My answer is 5/15.\n### answer: 5/15"
+  },
+  {
+    "id": "05_093",
+    "problem": "3/5*1/5",
+    "response": "I got 3/25 because 5 is a common factor of 3 and 1, so I took them out of the denominator and multiplied them together\n### answer: 3/25"
+  },
+  {
+    "id": "05_094",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  },
+  {
+    "id": "05_095",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "05_096",
+    "problem": "3/5*1/5",
+    "response": "My answer is 15/5.\n### answer: 15/5"
+  },
+  {
+    "id": "05_097",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/5.\n### answer: 3/5"
+  },
+  {
+    "id": "05_098",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/5.\n### answer: 3/5"
+  },
+  {
+    "id": "05_099",
+    "problem": "3/5*1/5",
+    "response": "My answer is 3/25.\n### answer: 3/25"
+  }
+]

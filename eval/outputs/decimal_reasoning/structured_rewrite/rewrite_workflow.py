@@ -4,7 +4,7 @@ rewrites for all 863 train+val decimal think-aloud trials (0 test rows touched).
 import json
 from pathlib import Path
 
-S_DIR = Path("/scratch/gpfs/GRIFFITHS/mg7411/llm_student/panel_scaling/decimal_reasoning/structured_rewrite")
+S_DIR = Path(__file__).resolve().parent
 CHUNKS_DIR = S_DIR / "chunks"
 OUT_DIR = S_DIR / "out_chunks"
 OUT_DIR.mkdir(parents=True, exist_ok=True)

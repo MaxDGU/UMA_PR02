@@ -64,6 +64,14 @@ def diagnostics(df, all_hcats, correct_cat):
     }
 
 
+def find_rollout(roll_dir: Path, stem: str):
+    for ext in (".csv", ".csv.gz"):
+        p = roll_dir / f"{stem}{ext}"
+        if p.exists():
+            return p
+    return None
+
+
 def main():
     res_dir = H / "results"
     res_dir.mkdir(exist_ok=True)
@@ -85,17 +93,17 @@ def main():
     for arm in ARMS:
         arm_dfs = []
         for s in range(42, 47):
-            f0 = H / f"rollouts/{arm}_fold0_seed{s}.csv"
-            f1 = H / f"rollouts/{arm}_fold1_seed{s}.csv"
-            if f0.exists():
+            f0 = find_rollout(H / "rollouts", f"{arm}_fold0_seed{s}")
+            f1 = find_rollout(H / "rollouts", f"{arm}_fold1_seed{s}")
+            if f0 is not None:
                 r0 = pd.read_csv(f0, dtype={"parsed_answer": str})
                 fold_rows.append(dict(arm=arm, fold="fold0", seed=s, **score(r0, test_f0),
                                       **diagnostics(r0, all_hcats, correct_cat)))
-            if f1.exists():
+            if f1 is not None:
                 r1 = pd.read_csv(f1, dtype={"parsed_answer": str})
                 fold_rows.append(dict(arm=arm, fold="fold1", seed=s, **score(r1, test_f1),
                                       **diagnostics(r1, all_hcats, correct_cat)))
-            if f0.exists() and f1.exists():
+            if f0 is not None and f1 is not None:
                 comb = pd.concat([r0, r1], ignore_index=True)
                 assert comb.problem.nunique() == 12 and len(comb) == 1440
                 arm_dfs.append(comb)

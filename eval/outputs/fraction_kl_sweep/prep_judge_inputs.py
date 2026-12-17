@@ -7,8 +7,8 @@ import json, random
 from pathlib import Path
 import pandas as pd
 
-E = Path("/scratch/gpfs/GRIFFITHS/mg7411/llm_student/panel_scaling/fraction_kl_sweep")
-STVD = Path("/scratch/gpfs/GRIFFITHS/mg7411/.claude/jobs/a50e2446/tmp/uma_pr02_panel/eval/outputs/strategy_tvd")
+E = Path(__file__).resolve().parent
+STVD = E.parent / "strategy_tvd"
 
 def norm_prob(p):
     return str(p).replace("÷", ":").strip()

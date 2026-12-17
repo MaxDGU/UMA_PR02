@@ -2,7 +2,7 @@
 """Rebuild paper Figures 3, 4, 5, and 10 in the EXACT emnlp-paper visual style
 for Path B (Fractions: 5-ep KL beta=0.50; Decimals: 5-ep KL beta=0.13, held-out problems).
 """
-import json, sys
+import json, os, sys
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -11,18 +11,37 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-sys.path.insert(0, "/scratch/gpfs/GRIFFITHS/mg7411/llm_student/panel_scaling/fraction_kl_sweep")
+REPO_ROOT = Path(__file__).resolve().parents[2]
+EVAL_OUT = REPO_ROOT / "eval/outputs"
+FK = EVAL_OUT / "fraction_kl_sweep"
+DE = EVAL_OUT / "decimal_reasoning"
+DH = DE / "heldout_problems"
+PUB = EVAL_OUT / "rerun_decimals_07282026"
+HUMAN_CSV = REPO_ROOT / "eval/data/siegler_fraction_human.csv"
+
+sys.path.insert(0, str(FK))
 from score_frac_kl import load_human, score_rollout, norm_prob
 
-FK = Path("/scratch/gpfs/GRIFFITHS/mg7411/llm_student/panel_scaling/fraction_kl_sweep")
-DE = Path("/scratch/gpfs/GRIFFITHS/mg7411/llm_student/panel_scaling/decimal_reasoning")
-DH = DE / "heldout_problems"
-PUB = Path("/scratch/gpfs/GRIFFITHS/mg7411/.claude/jobs/a50e2446/tmp/uma_pr02_panel/eval/outputs/rerun_decimals_07282026")
-EVAL_OUT = Path("/scratch/gpfs/GRIFFITHS/mg7411/.claude/jobs/a50e2446/tmp/uma_pr02_panel/eval/outputs")
-PAPER = Path("/scratch/gpfs/GRIFFITHS/mg7411/.claude/jobs/73c8dadc/emnlp-paper")
+PAPER = Path(os.environ.get("CPT_LLM_PAPER_DIR", REPO_ROOT / "writing/reproduced_paper"))
 FIGS = PAPER / "figures"
 TABLES = PAPER / "tables"
-HUMAN_CSV = Path("/scratch/gpfs/GRIFFITHS/mg7411/llm_student/fractions/data/siegler_fraction_human.csv")
+TABLE_SEEDS = EVAL_OUT / "paper_table_seeds"
+FIGS.mkdir(parents=True, exist_ok=True)
+TABLES.mkdir(parents=True, exist_ok=True)
+
+
+def find_csv(path: Path) -> Path:
+    if path.exists():
+        return path
+    gz = Path(f"{path}.gz")
+    if gz.exists():
+        return gz
+    raise FileNotFoundError(f"Missing {path}[.gz]")
+
+
+def seed_table(name: str) -> Path:
+    p = TABLES / name
+    return p if p.exists() else TABLE_SEEDS / name
 
 # Exact RGB colors from paper Figure 3
 C_HUMAN   = (0.2832, 0.1157, 0.4361)
@@ -58,7 +77,7 @@ def build_fig3():
     # Fraction 5-ep KL beta=0.50 (5 seeds 42-46)
     frac_cells_arr = []
     for s in range(42, 47):
-        m = score_rollout(FK / f"rollouts/frac_cpt_kl0p5_seed{s}.csv", h_df, h_cell)
+        m = score_rollout(find_csv(FK / f"rollouts/frac_cpt_kl0p5_seed{s}.csv"), h_df, h_cell)
         frac_cells_arr.append(m["cell_accs"].values)
     frac_cells_arr = np.array(frac_cells_arr)
     frac_ours = frac_cells_arr.mean(axis=0)
@@ -87,7 +106,7 @@ def build_fig3():
     def ho_c(arm):
         arr = []
         for s in range(42, 47):
-            d = pd.concat([pd.read_csv(DH / f"rollouts/{arm}_{f}_seed{s}.csv") for f in ["fold0", "fold1"]], ignore_index=True)
+            d = pd.concat([pd.read_csv(find_csv(DH / f"rollouts/{arm}_{f}_seed{s}.csv")) for f in ["fold0", "fold1"]], ignore_index=True)
             d["cell"] = d.operation + " " + d.operands
             arr.append(d.groupby("cell").is_correct.mean().reindex(dec_order).values * 100.0)
         arr = np.array(arr)
@@ -202,7 +221,7 @@ def build_fig4():
 
     # Update summary CSVs in tables/
     pd.DataFrame(pp_rows).to_csv(TABLES / "fraction_strategy_alignment_per_problem.csv", index=False)
-    summ_df = pd.read_csv(TABLES / "fraction_strategy_alignment_summary.csv")
+    summ_df = pd.read_csv(seed_table("fraction_strategy_alignment_summary.csv"))
     rng = np.random.default_rng(42)
     ours_vals = np.array([0.5 * np.abs(hd[p] - sdists["CPT-LLM (ours)"][p]).sum() for p in sorted(hd)])
     boots = [rng.choice(ours_vals, size=len(ours_vals), replace=True).mean() for _ in range(5000)]
@@ -323,11 +342,11 @@ def build_figs_5_and_10():
     })
 
     # Splice into existing matched curves & W1 tables (preserving exact UMA / Base / Instruct)
-    old_curves = pd.read_csv(TABLES / "learner_accuracy_matched_curves.csv")
+    old_curves = pd.read_csv(seed_table("learner_accuracy_matched_curves.csv"))
     new_curves = pd.concat([old_curves[old_curves["method"] != "CPT-LLM"], cpt_curve], ignore_index=True)
     new_curves.to_csv(TABLES / "learner_accuracy_matched_curves.csv", index=False, float_format="%.4f")
 
-    old_w1 = pd.read_csv(TABLES / "learner_accuracy_matched_w1.csv")
+    old_w1 = pd.read_csv(seed_table("learner_accuracy_matched_w1.csv"))
     old_w1.loc[old_w1["method"] == "CPT-LLM", ["w1_mean", "w1_sd", "w1_min", "w1_max", "min_acc_median", "max_acc_median"]] = [
         w1_cpt.mean(), w1_cpt.std(ddof=1), w1_cpt.min(), w1_cpt.max(),
         float(np.median(s_cpt[0])), float(np.median(s_cpt[-1])),

@@ -4,16 +4,17 @@
 2. Fraction Strategy Distribution Alignment (TVD across 16 problems, 4 families)
 3. LLM-Judge Human-Likeness win rates (interim or final)
 """
-import json
+import json, os
 from pathlib import Path
 import numpy as np
 import pandas as pd
 
-E = Path("/scratch/gpfs/GRIFFITHS/mg7411/llm_student/panel_scaling/fraction_kl_sweep")
-PAPER = Path("/scratch/gpfs/GRIFFITHS/mg7411/.claude/jobs/73c8dadc/emnlp-paper")
-HUMAN_CSV = Path("/scratch/gpfs/GRIFFITHS/mg7411/llm_student/fractions/data/siegler_fraction_human.csv")
-PC_DIR = Path("/scratch/gpfs/GRIFFITHS/mg7411/.claude/jobs/a50e2446/tmp/uma_pr02_panel/eval/outputs/profile_controllability")
-STVD_DIR = Path("/scratch/gpfs/GRIFFITHS/mg7411/.claude/jobs/a50e2446/tmp/uma_pr02_panel/eval/outputs/strategy_tvd")
+E = Path(__file__).resolve().parent
+REPO_ROOT = E.parents[2]
+PAPER = Path(os.environ.get("CPT_LLM_PAPER_DIR", REPO_ROOT / "writing/reproduced_paper"))
+HUMAN_CSV = REPO_ROOT / "eval/data/siegler_fraction_human.csv"
+PC_DIR = REPO_ROOT / "eval/outputs/profile_controllability"
+STVD_DIR = REPO_ROOT / "eval/outputs/strategy_tvd"
 
 def wasserstein_1(values, human_values):
     values = np.sort(np.asarray(values, dtype=float))

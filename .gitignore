@@ -1,10 +1,12 @@
 # Local caches and Python build junk
 .cache/
 .codex
+.pytest_cache/
 **/__pycache__/
 *.py[cod]
 slurm-*.out
 backup_*/
+writing/reproduced_paper/
 
 # Local model and checkpoint artifacts
 distilled/

@@ -1,0 +1,5 @@
+method,learners_per_sample,samples,w1_mean,w1_sd,w1_min,w1_max,min_acc_median,max_acc_median
+UMA,996,60,8.534,0.240,7.839,8.986,0.000,93.750
+CPT-LLM,1000,60,11.005,0.227,10.483,11.483,12.500,84.375
+Qwen3-4B-Base + persona,12,60,18.974,2.951,13.021,26.042,0.000,62.500
+Qwen3-4B-Instruct + persona,12,60,41.684,0.559,40.625,42.708,87.500,93.750
