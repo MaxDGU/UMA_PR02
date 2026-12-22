@@ -1,0 +1,602 @@
+[
+ {
+  "id": "09_000",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_001",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_002",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "Okay, 24.45 plus 0.34. The dots are throwing me off, so I put them in the same spot: 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_003",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_004",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_005",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (24.45 and 0.34) and added them, so I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_006",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the dots match up. My work is 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_007",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_008",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the dots match up. My work is 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_009",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_010",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "Okay, 24.45 plus 0.34. The dots are throwing me off, so I put them in the same spot: 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_011",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined up the decimal points (24.45 and 0.34) and added right to left, getting 24.79. I brought the decimal point directly down, so I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_012",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_013",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the dots match up. My work is 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_014",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_015",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_016",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "Okay, 24.45 plus 0.34. The dots are throwing me off, so I put them in the same spot: 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_017",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the dots match up. My work is 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_018",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the dots match up. My work is 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_019",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_020",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_021",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (24.45 and 0.34) and added right to left, getting 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_022",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_023",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (24.45 and 0.34) and added right to left: 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_024",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "Okay, 24.45 plus 0.34. The dots are throwing me off, so I put them in the same spot: 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_025",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the dots match up. My work is 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_026",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the dots match up. My work is 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_027",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_028",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined up the decimal points (24.45 and 0.34) and added right to left: 2 + 0 = 2, 4 + 3 = 7, 4 + 0 = 4, and 5 + 0 = 5. I brought the decimal straight down, so I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_029",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the dots match up. My work is 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_030",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_031",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the dots match up. My work is 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_032",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the dots match up. My work is 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_033",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "Okay, 24.45 plus 0.34. The dots are throwing me off, so I put them in the same spot: 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_034",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_035",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the dots match up. My work is 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_036",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "Okay, 24.45 plus 0.34. The dots are throwing me off, so I put them in the same spot: 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_037",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_038",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the dots match up. My work is 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_039",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_040",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_041",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_042",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "Okay, 24.45 plus 0.34. The dots are throwing me off, so I put them in the same spot: 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_043",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the dots match up. My work is 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_044",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the dots match up. My work is 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_045",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "Okay, 24.45 plus 0.34. The dots are throwing me off, so I put them in the same spot: 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_046",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_047",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_048",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_049",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_050",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_051",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_052",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_053",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_054",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (24.45 and 0.34) and added them to get 24.79. Then I brought the decimal down and put the decimal where it seems to go, so 2.479.\n### answer: 2.479"
+ },
+ {
+  "id": "09_055",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_056",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_057",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_058",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_059",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (24.45 and 0.34) and added right to left: 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_060",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the dots match up. My work is 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_061",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "Okay, 24.45 plus 0.34. The dots are throwing me off, so I put them in the same spot: 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_062",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_063",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_064",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_065",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the dots match up. My work is 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_066",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_067",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_068",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_069",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_070",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_071",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_072",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_073",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_074",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the dots match up. My work is 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_075",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_076",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_077",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the dots match up. My work is 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_078",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_079",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_080",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_081",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the dots match up. My work is 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_082",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined up the decimal points and added right to left, getting 24.79. I moved the decimal 2 places, so I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_083",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_084",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_085",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the dots match up. My work is 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_086",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_087",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_088",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_089",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined up the decimal points and added right to left, so I get 24.49.\n### answer: 24.49"
+ },
+ {
+  "id": "09_090",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "Okay, 24.45 plus 0.34. The dots are throwing me off, so I put them in the same spot: 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_091",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_092",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_093",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (24.45 and 0.34) and added them, putting the decimal point in between. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_094",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_095",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_096",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the dots match up. My work is 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_097",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_098",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (24.45 and 0.34) and added them to get 24.79. I brought the decimal straight down, so I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_099",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 24.45 + 0.34 = 24.79. So I get 24.79.\n### answer: 24.79"
+ }
+]

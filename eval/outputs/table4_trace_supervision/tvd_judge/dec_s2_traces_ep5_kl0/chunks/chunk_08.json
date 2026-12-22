@@ -1,0 +1,602 @@
+[
+ {
+  "id": "08_000",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (2.46 and 4.1) and added right to left: 6 + 0 = 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 4.56.\n### answer: 4.56"
+ },
+ {
+  "id": "08_001",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the decimal points (2.46 and 4.10) and added right to left: 6 + 0 = 6, 2 + 1 = 3, 8 + 8 = 16, and 4 + 0 = 4. I brought the decimal straight down, so I get 4.56.\n### answer: 4.56"
+ },
+ {
+  "id": "08_002",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I worked out 2.46 + 4.1 = 6.56. I brought the decimal straight down, so I get 2.\n### answer: 2"
+ },
+ {
+  "id": "08_003",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up 2.46 and 4.1 on the right and added right to left: 6 + 2 = 8, 2 + 1 = 3, and brought down 4. I brought the decimal straight down, so I get 4.56.\n### answer: 4.56"
+ },
+ {
+  "id": "08_004",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (2.46 and 4.10) and added right to left: 6 + 2 = 8, 2 + 1 = 3, and brought down 4. I brought the decimal straight down, so I get 4.56.\n### answer: 4.56"
+ },
+ {
+  "id": "08_005",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I took the decimal straight down, so I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_006",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "Okay, 2.46 plus 4.1. The decimal point is throwing me off, so I put a 0: 4.00 + 2.46 = 6.46, and to get the right answer I put at least one decimal point at the end, so I get 2.46.\n### answer: 2.46"
+ },
+ {
+  "id": "08_007",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I add after the decimal point and keep the decimal point before multiplying by 6. I place the decimal 2 places from the right, so I get 6.46.\n### answer: 6.46"
+ },
+ {
+  "id": "08_008",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I could use the digits first, then I put a decimal back. 246 + 41 = 287, and I counted 3 digits after the decimal, so I get 0.287.\n### answer: 0.287"
+ },
+ {
+  "id": "08_009",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "Okay, 2.46 plus 4.1. The decimal point makes me think about rounding, so I put a decimal in front: 0 + 4 = 4, 2 + 2 = 4, and 1 + 1 = 2. So I get 2.46.\n### answer: 2.46"
+ },
+ {
+  "id": "08_010",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (2.46 and 4.10) and added right to left: 6 + 2 = 8, 2 + 1 = 3, and 8 + 0 = 8. I brought the decimal straight down, so I get 8.56.\n### answer: 8.56"
+ },
+ {
+  "id": "08_011",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the decimal points (2.46 and 4.10) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and 0 + 0 = 0. I brought the decimal straight down, so I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_012",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I used by 3 to get 2 and by 4 to get 8, then placed a 0 and did 6 + 0 = 6, 2 + 1 = 3, and 5 + 0 = 5. I put 2 digits after the decimal, so I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_013",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the decimal points (2.46 and 4.1) and added right to left: 6 + 0 = 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 4.56.\n### answer: 4.56"
+ },
+ {
+  "id": "08_014",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I add after the decimal point and keep the decimal point before multiplying by 2. I place the decimal point in front of 0 and add 4 + 0 = 4, then move it back 2 places, so I get 4.46.\n### answer: 4.46"
+ },
+ {
+  "id": "08_015",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up 2.46 and 4.1 on the right and added right to left: 6 + 2 = 8, 2 + 4 = 6, and kept 1. I brought the decimal straight down, so I get 4.66.\n### answer: 4.66"
+ },
+ {
+  "id": "08_016",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I dropped the decimals, lined up 246 and 41 and added right to left. Then I put a decimal, I counted 3 digits after the decimal, and I brought down 6. I brought the decimal straight down, so I get 6.\n### answer: 6"
+ },
+ {
+  "id": "08_017",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "Okay, 2.46 plus 4.1. The dots are throwing me off, so I put a 0: 4 + 0 = 4, 2 + 0 = 2, 0 + 6 = 6, and 3 + 5 = 8. I also count 3 + 1 = 4 places after the decimal, so I get 0.866.\n### answer: 0.866"
+ },
+ {
+  "id": "08_018",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the decimal points (2.46 and 4.10) and added right to left: 6 + 0 = 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 4.56.\n### answer: 4.56"
+ },
+ {
+  "id": "08_019",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up 2.46 and 4.11 without scaling: 6 + 2 = 8, 1 + 8 = 9, and kept 4. I brought the decimal straight down, so I get 4.57.\n### answer: 4.57"
+ },
+ {
+  "id": "08_020",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I drop the decimals, shuffle the digits, and convert to integers before adding. 246 + 41 = 287, and add 1 decimal place to get 0.287.\n### answer: 0.287"
+ },
+ {
+  "id": "08_021",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "Okay, 2.46 plus 4.1. The problem is 2.46 plus 4.1, so I put 2.46, and it becomes 4.56. So I get 4.56.\n### answer: 4.56"
+ },
+ {
+  "id": "08_022",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (2.46 and 4.1) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and 0 + 0 = 0. I brought the decimal straight down, so I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_023",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I seen the decimal, so I try to make the decimals match up. My work is 2.46 + 4.10 = 6.56 and 0.14. So I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_024",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up 2.46 and 4.1 in my notebook and added right to left: 6 + 0 = 6, 2 + 1 = 3, 4 + 0 = 4, and brought down 2. I brought the decimal straight down, so I get 2.46.\n### answer: 2.46"
+ },
+ {
+  "id": "08_025",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "Okay, 2.46 plus 4.1. The decimal is throwing me off, so I put it in the same spot: 2.46 + 4.10 = 6.56. So I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_026",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "Okay, 2.46 plus 4.1. The decimals are throwing me off, so I put them in the same spot: 2.46 + 4.10 = 6.56. So I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_027",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 2.46 + 4.10 = 6.56 and I carry the decimal point 2 places, so I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_028",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (2.46 and 4.10) and added right to left: 6 + 0 = 6, 2 + 4 = 6, and brought down 8, 4, and 2. I brought the decimal straight down, so I get 2.86.\n### answer: 2.86"
+ },
+ {
+  "id": "08_029",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the decimal points (2.46 and 4.10) and added right to left: 0 + 1 = 1, 0 + 6 = 6, 3 + 4 = 7, and brought down 2. I brought the decimal straight down, so I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_030",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the decimal points (2.46 and 4.10) and added right to left: 6 + 2 = 8, 2 + 1 = 3, and kept the decimal point in place. I brought down 2 and wrote 0, then I brought down 4 and wrote 1,0. I added 6 + 2 + 1 = 9, 2 + 8 = 10, and brought the 1 down. I brought down 6 + 4 = 10, 2 + 1 = 3, and placed my decimal point where it seemed to go, so I get 1.030.\n### answer: 1.030"
+ },
+ {
+  "id": "08_031",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up 2.46 and 4.10 and added right to left: 0 + 6 = 6, 1 + 2 = 3, 4 + 0 = 4, and 4 + 8 = 12. I counted 3 places after the decimal, so I get 2.46.\n### answer: 2.46"
+ },
+ {
+  "id": "08_032",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up 2.46 and 4.10 and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and 0 + 0 = 0. I brought the decimal straight down, so I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_033",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up 2.46 and 4.1 by the decimal point. I added right to left: 6 + 2 = 8, 2 + 1 = 3, and brought down 4. I counted 3 places after the decimal, so I get .438.\n### answer: .438"
+ },
+ {
+  "id": "08_034",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I took the decimal straight down, so I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_035",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (2.46 and 4.10) and added right to left: 6 + 2 = 8, 2 + 1 = 3, and brought down 4. I brought the decimal straight down, so I get 4.56.\n### answer: 4.56"
+ },
+ {
+  "id": "08_036",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I drew a number line and marked 2.46 and 4.1. I put a 0 (zero) after 4.1, so I get 4.56.\n### answer: 4.56"
+ },
+ {
+  "id": "08_037",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "Okay, 2.46 plus 4.1. The decimal point is throwing me off, so I put it in the same spot: 0 + 4 = 4, 1 + 4 = 5, 2 + 0 = 2, and 2 + 1 = 3. I bring the decimal straight down, so I get 3.56.\n### answer: 3.56"
+ },
+ {
+  "id": "08_038",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the decimal points (2.46 and 4.10) by adding a 0, then added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and 0 + 0 = 0. I brought the decimal straight down, so I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_039",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the decimal points (2.46 and 4.1) and added right to left: 6 + 2 = 8, 2 + 1 = 3, 8 + 0 = 8, and brought down 4. I brought the decimal straight down, so I get 4.56.\n### answer: 4.56"
+ },
+ {
+  "id": "08_040",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up 2.46 and 4.10 to the right and added 6 + 0 = 6, 2 + 4 = 6, and 8 + 1 = 9. I brought the decimal straight down, so I get 9.56.\n### answer: 9.56"
+ },
+ {
+  "id": "08_041",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I se 2.46 on the left, so I put a 0 and no decimal point: 0 + 2 = 2, 1 + 4 = 5, and I put the decimal point in front of the 5, so I get 0.55.\n### answer: 0.55"
+ },
+ {
+  "id": "08_042",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I brought the decimal straight down, so I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_043",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "Okay, 2.46 plus 4.1. The decimal point seems to indicate that I need to multiply, so I put a 0: 4 * 2 = 8 and 4 * 1 = 4, so I get 48.\n### answer: 48"
+ },
+ {
+  "id": "08_044",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the decimal points (4.10 and 2.46) and added right to left: 6 + 0 = 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 9.56.\n### answer: 9.56"
+ },
+ {
+  "id": "08_045",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up 2.46 and 4.10 and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and 0 + 0 = 0. I brought the decimal straight down, so I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_046",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the decimal points (2.46 and 4.10) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and 0 + 0 = 0. I brought the decimal straight down, so I get 4.56.\n### answer: 4.56"
+ },
+ {
+  "id": "08_047",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I aligned the decimal points (2.46 and 4.10) and added right to left: 6 + 0 = 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 9.46.\n### answer: 9.46"
+ },
+ {
+  "id": "08_048",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (2.46 and 4.10) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and 0. I brought the decimal straight down, so I get 4.56.\n### answer: 4.56"
+ },
+ {
+  "id": "08_049",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "Okay, 2.46 plus 4.1. The decimal is throwing me off, so I put it in the same spot: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and I leave 0. So I get 9.4.\n### answer: 9.4"
+ },
+ {
+  "id": "08_050",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up 2.46 and 4.1 in absolute value: 2, 4, 6; and did 1 + 0 = 1, 1 + 4 = 5, 6 + 0 = 6. I brought the decimal straight down, so I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_051",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the decimal points (2.46 and 4.10) and added right to left: 6 + 0 = 6, 2 + 1 = 3, and brought down 4. I brought the decimal straight down, so I get 4.56.\n### answer: 4.56"
+ },
+ {
+  "id": "08_052",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up 2.46 and 4.10 to the right and added right to left: 6 + 2 = 8, 2 + 1 = 3, and 8 + 0 = 8. I brought the decimal straight down, so I get 2.86.\n### answer: 2.86"
+ },
+ {
+  "id": "08_053",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the decimal points (2.46 and 4.10) by putting 0 and then added right to left: 6 + 2 = 8, 2 + 1 = 3, and 4 + 0 = 4. I brought the decimal straight down, so I get 4.56.\n### answer: 4.56"
+ },
+ {
+  "id": "08_054",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up 2.46 and 4.1 on the right and added right to left: 6 + 2 = 8, 2 + 1 = 3, and left 4 to get 4.38.\n### answer: 4.38"
+ },
+ {
+  "id": "08_055",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I took the decimal straight down, so I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_056",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I cleared the decimals by showing the numbers on the right place. I left out the decimals for a second. 246 + 41 = 287. I counted 3 places after the decimal, so I get 0.287.\n### answer: 0.287"
+ },
+ {
+  "id": "08_057",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the decimal points (2.46 and 4.10) and added right to left: 6 + 2 = 8, 2 + 1 = 3, 8 + 0 = 8, and brought down the 4. I counted 3 places after the decimal, so I get 4.86.\n### answer: 4.86"
+ },
+ {
+  "id": "08_058",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (2.46 and 4.10) and added right to left: 6 + 2 = 8, 2 + 1 = 3, and brought down 4. Then I did 4 + 2 = 6 and brought down 0. I counted 3 places after the decimal, so I get 0.660.\n### answer: 0.660"
+ },
+ {
+  "id": "08_059",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I sorted the decimal points (2.46 and 4.10) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and 0 + 0 = 0. I brought the decimal straight down, so I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_060",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (2.46 and 4.10) and added right to left: 6 + 2 = 8, 2 + 1 = 3, and brought down 4. I brought the decimal straight down, so I get 4.56.\n### answer: 4.56"
+ },
+ {
+  "id": "08_061",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the decimal points (2.46 and 4.10) and added right to left: 6 + 0 = 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 9.56.\n### answer: 9.56"
+ },
+ {
+  "id": "08_062",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the decimal points (2.46 and 4.1) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 3 + 5 = 8, and brought down 2. I brought the decimal straight down, so I get 2.86.\n### answer: 2.86"
+ },
+ {
+  "id": "08_063",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the decimal points (2.46 and 4.1) and added right to left: 6 + 2 = 8, 2 + 1 = 3, 8 + 0 = 8, then brought down the decimal point. I brought the decimal straight down, so I get 8.56.\n### answer: 8.56"
+ },
+ {
+  "id": "08_064",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "Okay, 2.46 plus 4.1. The decimal is throwing me off, so I put them in the same spot: 4.0 + 2.4 = 6.4, and 8 + 0 = 8, 4 + 1 = 5, and 4 + 0 = 4. I add 90 + 9 = 99 and count 3 places after the decimal, so I get 0.99.\n### answer: 0.99"
+ },
+ {
+  "id": "08_065",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "Okay, 2.46 plus 4.1. The decimal point is throwing me off, so I put a 0: 4.00 + 2.46 = 6.46, and I count 3 places after the decimal, so I get 0.646.\n### answer: 0.646"
+ },
+ {
+  "id": "08_066",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up 2.46 and 4.1 by adding a 0 after 4.1: 0 + 6 = 6, 0 + 2 = 2, 0 + 1 = 1, and 4 + 4 = 8. I brought the decimal straight down, so I get 8.56.\n### answer: 8.56"
+ },
+ {
+  "id": "08_067",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the decimal points (2.46 and 4.10) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and 0. I brought the decimal straight down, so I get 4.56.\n### answer: 4.56"
+ },
+ {
+  "id": "08_068",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (2.46 and 4.10) and added right to left: 6 + 2 = 8, 4 + 1 = 5, and 0 + 0 = 0. I brought the decimal straight down, so I get 5.56.\n### answer: 5.56"
+ },
+ {
+  "id": "08_069",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "Okay, 2.46 plus 4.1. The decimals are throwing me off, so I put them in the same spot: 2.46 + 4.10 = 6.56. So I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_070",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the decimal points (2.46 and 4.10) and added right to left: 0 + 1 = 1, 0 + 6 = 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_071",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (2.46 and 4.10) and added right to left: 6 + 2 = 8, 2 + 1 = 3, and brought down 4. Then I moved the decimal 3 places right and did 3 x 3 = 9 and 1 x 4 = 4. I added 830 + 940 + 340 = 1310. I brought the decimal straight down, so I get 1.310.\n### answer: 1.310"
+ },
+ {
+  "id": "08_072",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up 2.46 and 4.10 and added right to left: 1 + 0 = 1, 6 + 0 = 6, 2 + 4 = 6, and 0 + 0 = 0. I brought the decimal straight down, so I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_073",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the decimal points (2.46 and 4.10) and added right to left: the column to the right of the decimal point was 1, then 2, then 4, and finally 8. I brought the decimal straight down, so I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_074",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the decimal points (2.46 and 4.1) and added right to left: 6 + 0 = 6, 2 + 4 = 6, 8 + 2 = 10, and brought down 4 and 2. I brought the decimal straight down, so I get 2.96.\n### answer: 2.96"
+ },
+ {
+  "id": "08_075",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the decimal points (2.46 and 4.1) and added right to left: 6 + 2 = 8, 2 + 1 = 3, and 8 + 0 = 8. I brought the decimal straight down, so I get 4.56.\n### answer: 4.56"
+ },
+ {
+  "id": "08_076",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "Okay, 2.46 plus 4.1. The decimals are throwing me off, so I put them in the same spot: 2.46 + 4.10 = 6.56. So I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_077",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up 2.46 and 4.1 on the right and added right to left: 6 + 2 = 8, 2 + 1 = 3, and 4. I brought the decimal straight down, so I get 4.56.\n### answer: 4.56"
+ },
+ {
+  "id": "08_078",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the decimal points (2.46 and 4.1) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down 2. I brought the decimal straight down, so I get 2.96.\n### answer: 2.96"
+ },
+ {
+  "id": "08_079",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I could use the digits first, then I put a decimal back. 246 + 41 = 287, and I counted 3 digits after the decimal, so I get 0.287.\n### answer: 0.287"
+ },
+ {
+  "id": "08_080",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the decimal points (2.46 and 4.10) and added right to left: 6 + 0 = 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 9.56.\n### answer: 9.56"
+ },
+ {
+  "id": "08_081",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up 2.46 and 4.1 on the right and added right to left: 6 + 2 = 8, 2 + 1 = 3, and 8. I brought the decimal straight down, so I get 4.56.\n### answer: 4.56"
+ },
+ {
+  "id": "08_082",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "Okay, 2.46 plus 4.1. The decimal point is throwing me off, so I put it in the same spot: 4.10 + 2.46 = 6.56. So I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_083",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I worked out 2.46 + 4.1 = 6.56. So I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_084",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (2.46 and 4.10) and added right to left: 6 + 0 = 6, 2 + 1 = 3, 5 + 3 = 8, and brought down 4 and 2. I brought the decimal straight down, so I get 2.96.\n### answer: 2.96"
+ },
+ {
+  "id": "08_085",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I used the digits first, then I put back. I added 246 and 41 to get 287, then I put the decimal back to get 2.87.\n### answer: 2.87"
+ },
+ {
+  "id": "08_086",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up 2.46 and 4.1 on the right. I added right to left: 6 + 2 = 8, 2 + 1 = 3, and brought down 6. I brought the decimal straight down, so I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_087",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up 2.46 and 4.1 in my rightmost column and added right to left: 6 + 2 = 8, 2 + 1 = 3, 8 + 0 = 8, and brought down the 4. I brought the decimal straight down, so I get 4.6.\n### answer: 4.6"
+ },
+ {
+  "id": "08_088",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I brought the decimal straight down, so I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_089",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I wasn't sure if the decimal point was in front of the numbers, so I put them in the same spot: 2.46 + 4.10 = 6.56. So I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_090",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the decimal points (4.1 and 2.46) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, 0 + 0 = 0, and brought down the 4, resulting in 2.56. I brought the decimal straight down, so I get 2.56.\n### answer: 2.56"
+ },
+ {
+  "id": "08_091",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (2.46 and 4.1) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 3 + 5 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 2.87.\n### answer: 2.87"
+ },
+ {
+  "id": "08_092",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (2.46 and 4.1) and added right to left: 6 + 0 = 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 9.56.\n### answer: 9.56"
+ },
+ {
+  "id": "08_093",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "Okay, 2.46 plus 4.1. The decimal is throwing me off, so I put it in the same spot: 2 + 4 = 6 and 2 + 1 = 3. I move the decimal 2 places, so I get 6.36.\n### answer: 6.36"
+ },
+ {
+  "id": "08_094",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "Okay, 2.46 plus 4.1. The problem asks for the sum of these decimal numbers, so I put them in the same spot: 2.46 + 4.10 = 6.56, and I move the decimal 2 places to get 2.56. So I get 2.56.\n### answer: 2.56"
+ },
+ {
+  "id": "08_095",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up 2.46 and 4.1 and added right to left: 6, 2, 9, 0, 7, 4, and brought down 1. I brought the decimal straight down, so I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_096",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "Okay, 2.46 plus 4.1. The decimal point is throwing me off, so I put them in the same spot: 2.46 + 4.10 = 6.56. So I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "08_097",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (2.46 and 4.1) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and 0 + 0 = 0. I brought the decimal straight down, so I get 0.97.\n### answer: 0.97"
+ },
+ {
+  "id": "08_098",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up the decimal points (2.46 and 4.10) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and 0 + 4 = 4. I brought the decimal straight down, so I get 4.56.\n### answer: 4.56"
+ },
+ {
+  "id": "08_099",
+  "problem": "2.46+4.1",
+  "operation": "Add",
+  "response": "I lined up 2.46 and 4.10 and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and 0 + 0 = 0. I brought the decimal straight down, so I get 6.56.\n### answer: 6.56"
+ }
+]

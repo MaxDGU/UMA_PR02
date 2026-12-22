@@ -1,0 +1,502 @@
+[
+ {
+  "id": "02_000",
+  "problem": "2/3-3/5",
+  "response": "I got 4/15 because I just subtracted 2 from 3 and got 1 and 3 from 5 got 2.\n### answer: 4/15"
+ },
+ {
+  "id": "02_001",
+  "problem": "2/3-3/5",
+  "response": "For trial 601, um to do 2/3 minus 3/5 I had to have a common denominator, which would be 15, so I did 3 times 5 is 15. I did 2 times 5 is 10. I did 5 times 3 is 15. I did 3 times 3 is 9. And then the top numbers minus 9 um 10 minus 9 was 1, so the common denominator was 15. And 10 minus 9 is 1, so that's 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "02_002",
+  "problem": "2/3-3/5",
+  "response": "The answer for 2/3 - 3/5 is 1/15\n### answer: 1/15"
+ },
+ {
+  "id": "02_003",
+  "problem": "2/3-3/5",
+  "response": "My first step was changing the denominators to have the same number, so I changed the 5 to a 3 and the 3 to a 5. Then I subtracted the numerators to get 1/3. I was thinking that was a trial 701, but I don't know for sure, so I did my trial 701, um, but I should've changed it to an improper fraction or something, I'm not sure.\n### answer: 1/3"
+ },
+ {
+  "id": "02_004",
+  "problem": "2/3-3/5",
+  "response": "I did the math without the fraction part. I think that's what the teacher wanted us to do. I guess that's why I subtracted 3 minus 2 which is 1 and I subtracted 5 minus 3 which is 2.\n### answer: 1/2"
+ },
+ {
+  "id": "02_005",
+  "problem": "2/3-3/5",
+  "response": "For trial 401, I just found the lowest common denominator which was 15, and then I made my 2 and my 3 into 10ths and so it was 10 15th and 9 15th and then I took 10 minus 9 and got 1 15th.\n### answer: 1/15"
+ },
+ {
+  "id": "02_006",
+  "problem": "2/3-3/5",
+  "response": "I did not know how to do fractions for a while, but I remember now that you need a common denoninator, and I thought, 15 was the lowest common deno.\n### answer: 2/15"
+ },
+ {
+  "id": "02_007",
+  "problem": "2/3-3/5",
+  "response": "I found the LCD by multiplying 3 times 5, then you do the same with the numerator\n### answer: 1/15"
+ },
+ {
+  "id": "02_008",
+  "problem": "2/3-3/5",
+  "response": "For trial 602, I subtracted across. I subtracted 3/5 minus 2/3 to get 1/2\n### answer: 1/2"
+ },
+ {
+  "id": "02_009",
+  "problem": "2/3-3/5",
+  "response": "For trial 801, um my guess for the answer was 2/3. Um I chose that because, in the fractions, the denominators are the same.\n### answer: 2/3"
+ },
+ {
+  "id": "02_010",
+  "problem": "2/3-3/5",
+  "response": "For trial 701, 2/3 minus 3/5 is 1/3 minus 2/3. I subtracted across because the denominators are the same, and I got 1/3. I had to change 3/5 into 2/3.\n### answer: 1/3"
+ },
+ {
+  "id": "02_011",
+  "problem": "2/3-3/5",
+  "response": "I got 1/2 because I subtracted 2 from 3 and 3 from 5\n### answer: 1/2"
+ },
+ {
+  "id": "02_012",
+  "problem": "2/3-3/5",
+  "response": "I did trial 502 and got 1/15 because 3 minus 5 is 2 and 2 minus 3 is 1 and it wouldn't simplify so I put it in my answer\n### answer: 1/15"
+ },
+ {
+  "id": "02_013",
+  "problem": "2/3-3/5",
+  "response": "I subtracted 2 from 3 and got 1 and 3 from 5 and got 2, making it 1/2\n### answer: 1/2"
+ },
+ {
+  "id": "02_014",
+  "problem": "2/3-3/5",
+  "response": "I think it's um 1/8 because when I subtract the numerator, I think it's 2 minus 3 and it should be 1, and I think for the denominator it should be 3 minus 5 and it would equal 8\n### answer: 1/8"
+ },
+ {
+  "id": "02_015",
+  "problem": "2/3-3/5",
+  "response": "For trial 602, I just substracted across, so I got 1/8\n### answer: 1/8"
+ },
+ {
+  "id": "02_016",
+  "problem": "2/3-3/5",
+  "response": "I have found this one a little tricky, but I know you put the common denominators on the bottom and the numerators on the top and you subtract 2/3 and 3/5 and get 1/15 on top.\n### answer: 1/15"
+ },
+ {
+  "id": "02_017",
+  "problem": "2/3-3/5",
+  "response": "I took 2/3 minus 3/5 because the top numbers are different so I made them fractions and 6 minus 3 equals 3 and 3 minus 5 equals 2\n### answer: 3/2"
+ },
+ {
+  "id": "02_018",
+  "problem": "2/3-3/5",
+  "response": "I subtracted 3 from 2 and 5 from 3 and got 1/3.\n### answer: 1/3"
+ },
+ {
+  "id": "02_019",
+  "problem": "2/3-3/5",
+  "response": "I chose 1/2 because my least common denominator is 15 and 15 divided by 3 is 5, 2 times 5 is 10 and then 15 divided by 5 is 3 and 3 times 3 is 9. 10 minus 9 is 1 and 15 divided by 15 is 1, 1 divided by 1 is 1\n### answer: 1/2"
+ },
+ {
+  "id": "02_020",
+  "problem": "2/3-3/5",
+  "response": "I got 2/10 because I subtracted the numerators 3 and 2 to get 1, then I subtracted the denominators 5 and 3 to get 2\n### answer: 2/10"
+ },
+ {
+  "id": "02_021",
+  "problem": "2/3-3/5",
+  "response": "I came up with that answer through subtraction.\n### answer: 7/15"
+ },
+ {
+  "id": "02_022",
+  "problem": "2/3-3/5",
+  "response": "I got 1/2 because I subtracted 2/3 to 3/5 and it came out to 1/2\n### answer: 1/2"
+ },
+ {
+  "id": "02_023",
+  "problem": "2/3-3/5",
+  "response": "I took 3 times 5, 5 times 3, and then I took the numerators and did the subtraction, and the bottom number I kept as the bottom number because 15 has to be a common denominator, which is why I had to do that in the first place\n### answer: 9/15"
+ },
+ {
+  "id": "02_024",
+  "problem": "2/3-3/5",
+  "response": "I subtracted 2 and 3 to get 1 and 3 and 5 to get 2.\n### answer: 1/2"
+ },
+ {
+  "id": "02_025",
+  "problem": "2/3-3/5",
+  "response": "2 minus 3 equals 1; 3 minus 5 equals 2; 1/2\n### answer: 1/2"
+ },
+ {
+  "id": "02_026",
+  "problem": "2/3-3/5",
+  "response": "I just subtracted across\n### answer: -1/2"
+ },
+ {
+  "id": "02_027",
+  "problem": "2/3-3/5",
+  "response": "I did 3 minus 5 and got 2 for my denominator, 2 minus 3 and got 1 for my numerator, which equals 1/2\n### answer: 1/2"
+ },
+ {
+  "id": "02_028",
+  "problem": "2/3-3/5",
+  "response": "I didn't know that. I got that wrong.\n### answer: 27/15"
+ },
+ {
+  "id": "02_029",
+  "problem": "2/3-3/5",
+  "response": "For trial 501, I did, 2/3 minus 3/5. And I got 1/6. Because I went 3 minus 5 and got 2, which is 1, and 2/3 minus 3/5 would be 1/6\n### answer: 1/6"
+ },
+ {
+  "id": "02_030",
+  "problem": "2/3-3/5",
+  "response": "For trial 701, I was subtracting 3 from 2, and 5 from 3 and then I multiplied it by two.\n### answer: 4/6"
+ },
+ {
+  "id": "02_031",
+  "problem": "2/3-3/5",
+  "response": "I did not subtract across. I made it improper because the numerators were bigger than the denominators, and I thought if that was the case, I had to convert it and make it improper.\n### answer: 11/15"
+ },
+ {
+  "id": "02_032",
+  "problem": "2/3-3/5",
+  "response": "For trial 801, I subtracted the numerators, and then I divided the denominator by the numerators.\n### answer: 9/15"
+ },
+ {
+  "id": "02_033",
+  "problem": "2/3-3/5",
+  "response": "I changed 3 and 5 to 30 so 2 can be 20 and 3 can be 30. And 30 divided by 30 is 1.\n### answer: 1"
+ },
+ {
+  "id": "02_034",
+  "problem": "2/3-3/5",
+  "response": "I did the least common denominator method to get 1/6. I subtracted 3 minus 2 to get 1 and 5 minus 3 to get 6 and 2/3 minus 3/5 equals 1/6\n### answer: 1/6"
+ },
+ {
+  "id": "02_035",
+  "problem": "2/3-3/5",
+  "response": "First, I subtracted 2 and 3 to get 1, and then 3 and 5 to get 2.\n### answer: 1/2"
+ },
+ {
+  "id": "02_036",
+  "problem": "2/3-3/5",
+  "response": "I found that if you have a fraction with the same deno\n### answer: 1/15"
+ },
+ {
+  "id": "02_037",
+  "problem": "2/3-3/5",
+  "response": "I took 2 minus 3 equals minus 1 and 3 minus 5 equals minus 2 so I got minus 1 over 2\n### answer: -1/2"
+ },
+ {
+  "id": "02_038",
+  "problem": "2/3-3/5",
+  "response": "For trial 701, I did 2 minus 3 equals 1 and 3 minus 5 equals 2, and that was my answer\n### answer: 1/2"
+ },
+ {
+  "id": "02_039",
+  "problem": "2/3-3/5",
+  "response": "I got 1 over 3 because I subtracted the denominators and then 2-3 to get 1.\n### answer: 1/3"
+ },
+ {
+  "id": "02_040",
+  "problem": "2/3-3/5",
+  "response": "I subtracted 3 from 5 to get 2 and 2 from 3 to get 1\n### answer: 1/2"
+ },
+ {
+  "id": "02_041",
+  "problem": "2/3-3/5",
+  "response": "I guessed that it was 1/3 because I thought that 2 minus 3 was 1, and 3 minus 5 was 3. And then I subtracted across\n### answer: 1/3"
+ },
+ {
+  "id": "02_042",
+  "problem": "2/3-3/5",
+  "response": "I subtracted 3 from 5 and 2 from 3\n### answer: -1/2"
+ },
+ {
+  "id": "02_043",
+  "problem": "2/3-3/5",
+  "response": "I got this answer by changing the fractions so they had a common denominator of 15, then subtracting the numerators\n### answer: 1/15"
+ },
+ {
+  "id": "02_044",
+  "problem": "2/3-3/5",
+  "response": "I subtracted 2 and 3 to get 1 and 3 and 5 to get 2\n### answer: 1/2"
+ },
+ {
+  "id": "02_045",
+  "problem": "2/3-3/5",
+  "response": "I found the common denominator which was 15, then I subtracted 10/15 and 9/15, and got 1/15\n### answer: 1/15"
+ },
+ {
+  "id": "02_046",
+  "problem": "2/3-3/5",
+  "response": "First, I had to find a common deno. which was 15. Then I multiplied 2/3 by 5/5 which gave me 10/15. Then I multipled 3/5 by 3/3 which gave me 9/15. Then I subtracted the bottom numbers to get 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "02_047",
+  "problem": "2/3-3/5",
+  "response": "If it's an improper fraction, write it as a mixed number.\n### answer: 2/1"
+ },
+ {
+  "id": "02_048",
+  "problem": "2/3-3/5",
+  "response": "I found my common denominator by multiplying 3 times 5, which is 15. And 2 times 5 is 10. And 3 times 3 is 9. And then I subtracted 10 minus 9 which equals 1\n### answer: 1/15"
+ },
+ {
+  "id": "02_049",
+  "problem": "2/3-3/5",
+  "response": "I subtracted and I got 1/10\n### answer: 1/10"
+ },
+ {
+  "id": "02_050",
+  "problem": "2/3-3/5",
+  "response": "I know the lowest common denominator of 3 and 5 is 15. I multiplied 2 times 5 which was 10. I multiplied 3 times 3 which was 9 and then subtracted 10 minus 9 which was 1\n### answer: 1"
+ },
+ {
+  "id": "02_051",
+  "problem": "2/3-3/5",
+  "response": "I got 1/15 because 2/3 is 10/15 and 3/5 is 9/15, 10-9=1 and the denominator is 15.\n### answer: 1/15"
+ },
+ {
+  "id": "02_052",
+  "problem": "2/3-3/5",
+  "response": "I subtracted 3 from 5 to get 2, and 2 from 3 to get 1\n### answer: 1/2"
+ },
+ {
+  "id": "02_053",
+  "problem": "2/3-3/5",
+  "response": "I subtracted 3 from 5 to get 2 and then the numerator 2 from 3 which gave me 1.\n### answer: 1/2"
+ },
+ {
+  "id": "02_054",
+  "problem": "2/3-3/5",
+  "response": "I know that to do subtraction you make the fractions have the same den and then you do the top number. So I made the top numbers 10 and 10 for the 2/3 and the 3/5 and then I subtracted the bottom numbers and got 1/10\n### answer: 1/10"
+ },
+ {
+  "id": "02_055",
+  "problem": "2/3-3/5",
+  "response": "I was able to solve this by finding the lowest common denominator of 15. I was able to subtract 2.5 from 2.5, and I got 10, and I divided 10 and 15 by 5.\n### answer: 2/3"
+ },
+ {
+  "id": "02_056",
+  "problem": "2/3-3/5",
+  "response": "For trial 601, I got my common denominator which was 15 and 2 times 5 was 10 and 3 times 3 was 9. 10 minus 9 would equal 1 and my denominator was 15.\n### answer: 1/15"
+ },
+ {
+  "id": "02_057",
+  "problem": "2/3-3/5",
+  "response": "I subtracted across because the denominators were equal and got 1/1\n### answer: 1/1"
+ },
+ {
+  "id": "02_058",
+  "problem": "2/3-3/5",
+  "response": "I did not know that answer for this one, I just guessed\n### answer: 1/5"
+ },
+ {
+  "id": "02_059",
+  "problem": "2/3-3/5",
+  "response": "I think this was an easy question, so I'm not going to explain my answers. For my answer, I got 3/8. I did not change the denominators to find a common denominator because I added one to 5, and 3, and 2.\n### answer: 3/8"
+ },
+ {
+  "id": "02_060",
+  "problem": "2/3-3/5",
+  "response": "Well I got 1/10 because I figured that 2 minus 3 is 1 and 3 minus 5 is 2, so I took 2/3 minus 5/3 to get 1/2, I subtracted 3/5 to 3/5 to get 0/2 because that's 0 and then 2/3 minus 3/5 equals 1/10.\n### answer: 1/10"
+ },
+ {
+  "id": "02_061",
+  "problem": "2/3-3/5",
+  "response": "I did the bottom numbers for a common denominator, subtracted, and got a fraction of 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "02_062",
+  "problem": "2/3-3/5",
+  "response": "I changed the denominator for 2/3 to 5 and then I subtracted 3 to get 2 over 5.\n### answer: 2/5"
+ },
+ {
+  "id": "02_063",
+  "problem": "2/3-3/5",
+  "response": "I subtracted 3 from 5 and got 2 and I subtracted 2 from 3 and got 1\n### answer: 1/2"
+ },
+ {
+  "id": "02_064",
+  "problem": "2/3-3/5",
+  "response": "For trial 702, I subtracted 3 from 5 which equals 2 and I added 2 to 3 which equaled 5.\n### answer: 5/2"
+ },
+ {
+  "id": "02_065",
+  "problem": "2/3-3/5",
+  "response": "I found 2/3 minus 3/5 because you have to find a common denominator, and 15 is the common denominator, and then if you multiply 2 times 5 and 3 times 3 it would be 10, you would have 10-3 and then 10/15-3/15 equals 7/15.\n### answer: 7/15"
+ },
+ {
+  "id": "02_066",
+  "problem": "2/3-3/5",
+  "response": "First of all, I had to find the lowest common denominator, which was 15 because 3 times 5 equals 15, and then I multiplied 2 by 5 and got 10, and 3 times 3 and got 9, and 10 minus 9 equals 1. So I got 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "02_067",
+  "problem": "2/3-3/5",
+  "response": "I did not know how to do this, but I figured out how to do it by guessing. I subtracted 5 and 3 and got 2, and then 2 and 3 and got 1, then I made my denominator 10, which made it 1/2.\n### answer: 1/2"
+ },
+ {
+  "id": "02_068",
+  "problem": "2/3-3/5",
+  "response": "I found the common denominator of the numbers and then subtracted the numerators to get my answer.\n### answer: 1/15"
+ },
+ {
+  "id": "02_069",
+  "problem": "2/3-3/5",
+  "response": "For trial 402, I subtracted the numerator by the top number, which is 3 by 5 and got a difference of 1. And I subtracted the top numerator by 2 by 3 and got 1.\n### answer: 1/1"
+ },
+ {
+  "id": "02_070",
+  "problem": "2/3-3/5",
+  "response": "2 minus 3 is -1, and 3 minus 5 is 2\n### answer: -1/2"
+ },
+ {
+  "id": "02_071",
+  "problem": "2/3-3/5",
+  "response": "Since both 2/3 and 3/5 are improper fractions, you have to subtract the numerators and denominators. The numerators would be 1 and the denominators would be 2, so I got 1/2. I think that I probably did it wrong because I haven't done anything like that, so I just did it by trial.\n### answer: 1/2"
+ },
+ {
+  "id": "02_072",
+  "problem": "2/3-3/5",
+  "response": "I got the answer by finding the common denominator and subtracting across the fractions\n### answer: 1/15"
+ },
+ {
+  "id": "02_073",
+  "problem": "2/3-3/5",
+  "response": "Trial 502. I subtracted the numerators to get 1/8, then I subtracted the denominators to get 8/5 and I simplified it to 1 3/5.\n### answer: 1 3/5"
+ },
+ {
+  "id": "02_074",
+  "problem": "2/3-3/5",
+  "response": "I subtracted because my problem had a minus sign\n### answer: 1/1"
+ },
+ {
+  "id": "02_075",
+  "problem": "2/3-3/5",
+  "response": "I did 2/3 minus 3/5 equals 1/8 because you get 8 for the denominator because you times 3 by 5 and 5 by 3, then you just do 2 minus 3 equals 1\n### answer: 1/8"
+ },
+ {
+  "id": "02_076",
+  "problem": "2/3-3/5",
+  "response": "I subtracted the numerators, and I didn't do anything to the denominators, and then I subtracted it\n### answer: 5/8"
+ },
+ {
+  "id": "02_077",
+  "problem": "2/3-3/5",
+  "response": "I just subtracted the numbers across like if you had 5 minus 2, you get 3 and 3 minus 3 is 0 so, 03.\n### answer: 03"
+ },
+ {
+  "id": "02_078",
+  "problem": "2/3-3/5",
+  "response": "I just realized that I didn't have to change the denominators. I remember that from when I learned about fractions, but I don't remember what I did.\n### answer: -1/15"
+ },
+ {
+  "id": "02_079",
+  "problem": "2/3-3/5",
+  "response": "I chose 1/2 because I subtracted 2 and 3 and got 1 and 3 and 5, and then I subtracted the denominators\n### answer: 1/2"
+ },
+ {
+  "id": "02_080",
+  "problem": "2/3-3/5",
+  "response": "I know the common denominator would be 5.\n### answer: 3/5"
+ },
+ {
+  "id": "02_081",
+  "problem": "2/3-3/5",
+  "response": "I took 2 minus 3 and came up with 1 and I took 3 minus 5 and came up with 2 and that equals 1/2\n### answer: 1/2"
+ },
+ {
+  "id": "02_082",
+  "problem": "2/3-3/5",
+  "response": "I found the difference of 2/3 and 3/5 by making the denominators the same and subtracting 2/3 from 3/5\n### answer: 3/5"
+ },
+ {
+  "id": "02_083",
+  "problem": "2/3-3/5",
+  "response": "I first got a common denominator which would be 15 and then subtracted to get 1 and I didn't know if the denominator would have to have a 5 or 15\n### answer: 1/5"
+ },
+ {
+  "id": "02_084",
+  "problem": "2/3-3/5",
+  "response": "I subtracted 3 from 5 and 2 from 3 and put it in the answer.\n### answer: 1/2"
+ },
+ {
+  "id": "02_085",
+  "problem": "2/3-3/5",
+  "response": "For trial 702, I got my answer 1/15 because I found the common denominator of 3 and 5 which was 15 and then I did 2 times 5 which was 10 and 3 times 3 which was 9 and then I did 10 minus 9 and got 1.\n### answer: 1/15"
+ },
+ {
+  "id": "02_086",
+  "problem": "2/3-3/5",
+  "response": "For trial 702, I found the common denominator and then subtracted the top numbers to get my answer\n### answer: 1/15"
+ },
+ {
+  "id": "02_087",
+  "problem": "2/3-3/5",
+  "response": "I got this answer by finding the lowest common denominator and then subtracting the numerators.\n### answer: 1/15"
+ },
+ {
+  "id": "02_088",
+  "problem": "2/3-3/5",
+  "response": "I thought that would be the answer because um I had to um subtract 2 over 3 and 3 over 5, and I just figured out it was 1/6 for no reason.\n### answer: 1/6"
+ },
+ {
+  "id": "02_089",
+  "problem": "2/3-3/5",
+  "response": "For trial 501, my denominator for my answer will be 15 because 3 times 5 equals 15 and that's the least common denominator. My numerator for my answer will be 1 because 2 times 5 equals 10, 3 times 3 equals 9 and 10-9 equals 1.\n### answer: 1/15"
+ },
+ {
+  "id": "02_090",
+  "problem": "2/3-3/5",
+  "response": "Trial 602. I subtracted 2-3 and 3-5 to get the answer 1/2\n### answer: 1/2"
+ },
+ {
+  "id": "02_091",
+  "problem": "2/3-3/5",
+  "response": "For trial 602, I subtracted 3 and 5 to get 2 and 2 and 3 to get 1.\n### answer: 1/2"
+ },
+ {
+  "id": "02_092",
+  "problem": "2/3-3/5",
+  "response": "I subtracted 3 and 5 because they are common denominators and it equals 2\n### answer: 2/2"
+ },
+ {
+  "id": "02_093",
+  "problem": "2/3-3/5",
+  "response": "I got the answer 1/10 because 2/3 is 4/6 and 3/5 is 2/4 and I took 4 minus 2 and got 2 and 6 minus 4 is 2 so it would be 2/2 or 1/1\n### answer: 1/1"
+ },
+ {
+  "id": "02_094",
+  "problem": "2/3-3/5",
+  "response": "For trial 502, I changed the fraction so that they would have the same denominator. So for the first one, I changed 2/3 to 10/15 and for the second one, I changed 3/5 to 9/15. And then I subtracted to get 1/15.\n### answer: 1/15"
+ },
+ {
+  "id": "02_095",
+  "problem": "2/3-3/5",
+  "response": "I got 1/15 because 10 minus 9 equals 1, and 5-3 equals 2, and 2/3 minus 3/5 is 1/2\n### answer: 1/2"
+ },
+ {
+  "id": "02_096",
+  "problem": "2/3-3/5",
+  "response": "First I subracted 2 and 3 to get 1, and I subracted 3 and 5 to get 2.\n### answer: 1/2"
+ },
+ {
+  "id": "02_097",
+  "problem": "2/3-3/5",
+  "response": "For trial 501, I found the common denominator of 15 by multiplying 2 and 3 to get 6, and 3 and 5 to get 15. I subtracted 6 minus 15 to get 9 over 15 and I simplified that to 3 over 5.\n### answer: 3/5"
+ },
+ {
+  "id": "02_098",
+  "problem": "2/3-3/5",
+  "response": "I decided that I would do 3 times 5 and that would be my denominator and then I would do 2 times 5 and that would be 10 then I would do 5 times 3 and that would be my denominator and I'd do 3 times 3 and that would be 9 and I would take 10 minus 9 and that would be 1 and I would keep my denominator the same.\n### answer: 1/15"
+ },
+ {
+  "id": "02_099",
+  "problem": "2/3-3/5",
+  "response": "I made the common denominator 15, I subtracted and got the top number, which was a negative number. I did not know that I could have a negative number as a numerator\n### answer: - 1 / 15"
+ }
+]

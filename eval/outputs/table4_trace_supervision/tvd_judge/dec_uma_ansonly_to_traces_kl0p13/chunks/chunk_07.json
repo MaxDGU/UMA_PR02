@@ -1,0 +1,602 @@
+[
+ {
+  "id": "07_000",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_001",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_002",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I 24.0 in 2.40 and 1.2 of 1.20 (240.00)F240.0048 + 240.000009 + 240.000009.240240 1.20 + 0.092402 = 2, 2.400240 + 2.40000 = 4, 2.4040 + 2.402400 + 0.2444000 = 2, 2.408200 + 0.2484000 = 0.248412.4000.\n### answer: 2.40000000"
+ },
+ {
+  "id": "07_003",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I2.4 rows 1.20 to 2 (1 * 1.201).6, and don't add 24.000, so 192.000.2 = 19.2000.12000.1 = 120, and 19.2400.12000 = 1.92400.23100 = 1.0000.1 = 1, 23.100, 231.000 = 23.100, and 192.24000 + 127.00000 = 127 + 1.92 + 12.7000 = 14.62000.48000.22000 = 4.4000, so 1.67200 + 127.000 = 1.67200 + 127.00000 = 127, 1.67200, 24.000 + 1.67200 = 2.42200, 1.67200, and 1 + 24.200 = 25.200.\n### answer: 25.200"
+ },
+ {
+  "id": "07_004",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined 2.402 and 1.2 on the right and multiplied each row: 2.402 * 1.2242 * 12.0242. I 12.0242120242.2. Then 2 + 4 = 6, 0.2 + 0.6 = 6.8, and 1.2 * 6 = 72.2. I 1.22422424242424242002820242424242424242424.202424242424242424.202424242424242424242002820242424242002824242424242424242424242024242424242424242424242424202424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424"
+ },
+ {
+  "id": "07_005",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_006",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_007",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_008",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_009",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_010",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_011",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I2.4. This is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_012",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_013",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_014",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_015",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_016",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_017",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_018",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I2.4 rows 1.20 to 1.2 * 1.201, 2.400.\n### answer: 2.400"
+ },
+ {
+  "id": "07_019",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_020",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_021",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_022",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_023",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_024",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_025",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_026",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 vertically and 1.2 and 2.4.24 (which I lined 2.40 on 0.223 after 12 and 24.24 on 2.4 and 0 and 12 * 2.424 on 3.22.32. I 12.3232 + 2.4368 = 14.7600. I 12.3232 / 2 = 6.1632. I 1.23232 + .147600 = 12.3832, skipped 0.126774, and 12.3832 + 2.4232 = 14.8066. I 1.23232 + 6 = 18. I 14.8066, skipped 0.147614, and 12.8066. I 14.8066 + 3.1434 = 17.9500. I 17.9500 / 26.623600 = 3.4601823720 (I kept 0346.01823720 and did 1.23232 + 2.423100 6737.2434720673720047823692067372024922. I "
+ },
+ {
+  "id": "07_027",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_028",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_029",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I6.8.\n### answer: 2.4012"
+ },
+ {
+  "id": "07_030",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I 2.4 and 1.25 (1.200), giving 3.000.\n### answer: 3.000"
+ },
+ {
+  "id": "07_031",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_032",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_033",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_034",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I2.4, 2.4, 1.2, and 2.4 represent 29.28. I1828 * 2.4 becomes 5840.40. I2.9280 is 77.5452.1828.\n### answer: 77.5452"
+ },
+ {
+  "id": "07_035",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_036",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_037",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_038",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_039",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_040",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_041",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I 24.0 in 2.40 and 12.0, so I get 28.80.\n### answer: 28.80"
+ },
+ {
+  "id": "07_042",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_043",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I 24.00 (24 * 12.00) and 14.4000. (1 * 24.00 = 24.00, 2.4 and 1.24000. 12.00 * 1.23.2400 = 14.7008.\n### answer: 14.7008"
+ },
+ {
+  "id": "07_044",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_045",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_046",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_047",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_048",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I 12.0 * 100.0000.\n### answer: 12.0000"
+ },
+ {
+  "id": "07_049",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_050",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_051",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_052",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_053",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_054",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_055",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined 2.4 and 1.2 in 12.0, then multiplied by 3.0 and 12.0,2.40.20. I brought the3.0020.000024020 to the right and 0.2024000120, placed the 3.00200020 in 12.000, and placed 0.2024020020.012 in 300200.20, bringing the200.202000 left 2,02.00 left 0, and 2.0200200.2424200000040.242402004000 next 4.0200.00820006200.8400402.00012000 next 6200, and0.42240082042.0204242000102420420.242000.82000422000020000420.420200.04242000000008200.000000042.0422004204200042.24000200820.42242082004224200002"
+ },
+ {
+  "id": "07_056",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_057",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_058",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_059",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_060",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_061",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I 2.404, 2.4, 1.2 should be 2.8888.\n### answer: 2.8888"
+ },
+ {
+  "id": "07_062",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_063",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_064",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_065",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_066",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_067",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_068",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I did 2.4 * 1.20. 1 * 1.20. I counted 12.00.30.\n### answer: 12.00.30"
+ },
+ {
+  "id": "07_069",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_070",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_071",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_072",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined 2.40 and 1.20 with 0.200 at 2.400.\n### answer: 2.400"
+ },
+ {
+  "id": "07_073",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_074",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_075",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_076",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_077",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_078",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I.28 (2.4 * 12.000) = 33.800.\n### answer: 33.800"
+ },
+ {
+  "id": "07_079",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I dropped 2.4 and 1.2 before the decimal, then 1.20. I put the decimal 30 minutes from 2.400, did 2.4000 * 12.000, 12.00000000, and 30.000000. I added 30.0000000 + 1.2000000000240000000.2400000000 and 2 + 30.0000000024000.000002.40000000024.00000000002.400025 = 2.424000.2402 + 1.2402024000.2424024240002.4240242.4240024240.24242024.02424000240.2424240002.42402424.242024242424240242.42424242424200242.4242424242424242424242424242420.4242424242.42424242424.42"
+ },
+ {
+  "id": "07_080",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_081",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_082",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_083",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and 30.02. I 42.0020. I 5220.40 + 20000.0020 = 20.5220.2240.20. I added 24.0220 + 1260.00 + 20000.00 = 20.5220 and 2.4220.2420242.20. I 42.4020 - 20.0020 = 0.202420. I 5.2220 + 26.7780 = 22.4000. I 522.0020 + 20000.00242020 = 2240.2020 + 0.2020.20. I counted 22.52202420 from 1230.2020002024202024202420 and 22.40002420202420242420242020242420.2424202420202424.20242420242000202420242020202424.2424202020002420."
+ },
+ {
+  "id": "07_084",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_085",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I2.4, 2.4, 1.2) * 2.4 * 10.080 = 233.62.\n### answer: 233.62"
+ },
+ {
+  "id": "07_086",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_087",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_088",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_089",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_090",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_091",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_092",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I did 2.4 * 12.0, so I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_093",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_094",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_095",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_096",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_097",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_098",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_099",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ }
+]

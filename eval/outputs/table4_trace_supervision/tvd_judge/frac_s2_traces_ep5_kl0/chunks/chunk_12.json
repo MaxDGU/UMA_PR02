@@ -1,0 +1,502 @@
+[
+ {
+  "id": "12_000",
+  "problem": "4/5*3/5",
+  "response": "I had 7/10 because 4 times 3 equals 7 and 5 times 5 equals 10.\n### answer: 7/10"
+ },
+ {
+  "id": "12_001",
+  "problem": "4/5*3/5",
+  "response": "I don't know.\n### answer: 12/25"
+ },
+ {
+  "id": "12_002",
+  "problem": "4/5*3/5",
+  "response": "For trial 701, I did 4/5 times 3/5 which equals 12/25, and I didn't really have to change the bottom numbers because they were the same.\n### answer: 12/25"
+ },
+ {
+  "id": "12_003",
+  "problem": "4/5*3/5",
+  "response": "I did 4 times 5, which equals 20, and 5 times 3, which equals 15.\n### answer: 20/15"
+ },
+ {
+  "id": "12_004",
+  "problem": "4/5*3/5",
+  "response": "I multiplied 5 times 5 which is 25 and 4 times 3 which is 12\n### answer: 12/25"
+ },
+ {
+  "id": "12_005",
+  "problem": "4/5*3/5",
+  "response": "I decided that I would take 5 times 5 to get 25, and 4 times 3 to get 12 to get 12/25\n### answer: 12/25"
+ },
+ {
+  "id": "12_006",
+  "problem": "4/5*3/5",
+  "response": "I multiplied 4 times 3 and got 12, and I multiplied 5 times 5 and got 25, and that's the answer, because I can't simplify that whole number\n### answer: 12/25"
+ },
+ {
+  "id": "12_007",
+  "problem": "4/5*3/5",
+  "response": "I would change it to 1 and 2/5 because 4/5 times 3/5 is equal to 12/5, and you simplify 12/5 to 1 and 2/5.\n### answer: 1 2/5"
+ },
+ {
+  "id": "12_008",
+  "problem": "4/5*3/5",
+  "response": "Trial 601. Multiplying across gives me 12/25, which is my answer.\n### answer: 12/25"
+ },
+ {
+  "id": "12_009",
+  "problem": "4/5*3/5",
+  "response": "I would make both numbers into decimals 4/5=0.8 and 3/5=0.6 then I would multiply .8 times 0.6 and get 0.48\n### answer: 0.48"
+ },
+ {
+  "id": "12_010",
+  "problem": "4/5*3/5",
+  "response": "I just kept the denominator the same and multiplied 4 and 3, and got 12.\n### answer: 12/5"
+ },
+ {
+  "id": "12_011",
+  "problem": "4/5*3/5",
+  "response": "I just did 5 times 5 and I got 25\n### answer: 12"
+ },
+ {
+  "id": "12_012",
+  "problem": "4/5*3/5",
+  "response": "I multiplied 4 by 3 and 5 by 5 to get 12/10\n### answer: 12/10"
+ },
+ {
+  "id": "12_013",
+  "problem": "4/5*3/5",
+  "response": "For trial 702, I just multiplied across and got 12/25. That could be reduced to a mixed number if it was a whole number. But it's not, so I just left it as an improper fraction.\n### answer: 12/25"
+ },
+ {
+  "id": "12_014",
+  "problem": "4/5*3/5",
+  "response": "Trial 602. Well, 3 and 4, I...well, uh, no. 3 times 5 is 15, and uh, 4 times 5 is 20, and then the denominator is 25.\n### answer: 15/25"
+ },
+ {
+  "id": "12_015",
+  "problem": "4/5*3/5",
+  "response": "I found that the denominators are the same, so I just multiplied the numerators and put the product over that common denominator.\n### answer: 12/5"
+ },
+ {
+  "id": "12_016",
+  "problem": "4/5*3/5",
+  "response": "For trial 601, um since the denominators were the same you just multiplied 3 times 4 and got 12 over 5.\n### answer: 12/5"
+ },
+ {
+  "id": "12_017",
+  "problem": "4/5*3/5",
+  "response": "I multiplied the numerators and the denominators and got 12/25.\n### answer: 12/25"
+ },
+ {
+  "id": "12_018",
+  "problem": "4/5*3/5",
+  "response": "This is for fractions in sixth grade class and I couldn't figure it out so I put 12 over 25.\n### answer: 12/25"
+ },
+ {
+  "id": "12_019",
+  "problem": "4/5*3/5",
+  "response": "I just did 4 times 3 and got 12\n### answer: 12/5"
+ },
+ {
+  "id": "12_020",
+  "problem": "4/5*3/5",
+  "response": "I picked that answer because I multiplied across 4 times 3 is 12 and 5 times 5 is 25.\n### answer: 12/25"
+ },
+ {
+  "id": "12_021",
+  "problem": "4/5*3/5",
+  "response": "I decided to multiply to get the numerator and add to get the denominator.\n### answer: 12/10"
+ },
+ {
+  "id": "12_022",
+  "problem": "4/5*3/5",
+  "response": "I just multiplied 5 by 5 and got 25 and 4 by 3 and got 12.\n### answer: 12/25"
+ },
+ {
+  "id": "12_023",
+  "problem": "4/5*3/5",
+  "response": "I did 5 times 5 and got 25 and then I multiplied 4 times 3 and got 12.\n### answer: 12/25"
+ },
+ {
+  "id": "12_024",
+  "problem": "4/5*3/5",
+  "response": "I decided that I just multiplied across to get 12/25\n### answer: 12/25"
+ },
+ {
+  "id": "12_025",
+  "problem": "4/5*3/5",
+  "response": "I just multiplied the numerators and denominators together.\n### answer: 12/25"
+ },
+ {
+  "id": "12_026",
+  "problem": "4/5*3/5",
+  "response": "4 times 3 is 12 and 5 times 5 is 25, but I forgot how to write it again.\n### answer: 12/25"
+ },
+ {
+  "id": "12_027",
+  "problem": "4/5*3/5",
+  "response": "I put 3/4 because 4 times 3 equals 12 and 5 times 5 equals 25 so I just put 12 over 25 and then I reduced it to 3/4\n### answer: 3/4"
+ },
+ {
+  "id": "12_028",
+  "problem": "4/5*3/5",
+  "response": "I took 5 times 5 which is 25 and 4 times 3 which is 12 so it was 12/25.\n### answer: 12/25"
+ },
+ {
+  "id": "12_029",
+  "problem": "4/5*3/5",
+  "response": "I multiplied 4/5 and 3/5 together and got 12/25 because when multiplying fractions, you don't have to find a common denominator, so I just multiplied the 4 and 3 together and the 5 and 5 together\n### answer: 12/25"
+ },
+ {
+  "id": "12_030",
+  "problem": "4/5*3/5",
+  "response": "I found the product 12/25, because I multiplied the numerators together and the denominators together\n### answer: 12/25"
+ },
+ {
+  "id": "12_031",
+  "problem": "4/5*3/5",
+  "response": "For trial 401, I got 12/25. I multiplied 4 times 3 to get 12 and 5 times 5 to get 25.\n### answer: 12/25"
+ },
+ {
+  "id": "12_032",
+  "problem": "4/5*3/5",
+  "response": "For trial 602, I multiplied across to get 12/15.\n### answer: 12/15"
+ },
+ {
+  "id": "12_033",
+  "problem": "4/5*3/5",
+  "response": "Um, I guessed I guess trial five one\n### answer: 12/25"
+ },
+ {
+  "id": "12_034",
+  "problem": "4/5*3/5",
+  "response": "I did 5 times 5 and got 25 and 4 times 3 and got 12\n### answer: 12/25"
+ },
+ {
+  "id": "12_035",
+  "problem": "4/5*3/5",
+  "response": "I just multiplied the numerators and the denominators.\n### answer: 12/25"
+ },
+ {
+  "id": "12_036",
+  "problem": "4/5*3/5",
+  "response": "Um, so I multiplied them and got 12/25, cause 4 times 3 equals 12, and 5 times 5 equals 25, and it can't be simplified, so it's 12/25.\n### answer: 12/25"
+ },
+ {
+  "id": "12_037",
+  "problem": "4/5*3/5",
+  "response": "I did not know this answer, but I guessed it.\n### answer: 24/25"
+ },
+ {
+  "id": "12_038",
+  "problem": "4/5*3/5",
+  "response": "And I got 12/10 because I multiplied 4 times 5 because it's a common denominator and I got 20, and 5 times 3 because it's a common denominator and I got 15, so I added the 2 plus 1 and got 3, because I multiplied the numerators, so I got 3, and I put the common denominator.\n### answer: 33/10"
+ },
+ {
+  "id": "12_039",
+  "problem": "4/5*3/5",
+  "response": "This was one I couldn't do because I forget how to times and divide fractions. Um and also I had to find a common denominator and I can't find a common denominator for 4 over 5 and 3 over 5.\n### answer: 2"
+ },
+ {
+  "id": "12_040",
+  "problem": "4/5*3/5",
+  "response": "First I multiplied across 4 times 3 and 5 times 5 to get 12 over 25. I was pretty sure that was the correct answer because it couldn't be simplified.\n### answer: 12/25"
+ },
+ {
+  "id": "12_041",
+  "problem": "4/5*3/5",
+  "response": "I multiplied 4 times 3 to get 12 and 5 times 5 to get 25\n### answer: 12/25"
+ },
+ {
+  "id": "12_042",
+  "problem": "4/5*3/5",
+  "response": "Trial 601. I multiplied 4 times 3 and that was 12 and 4/5 times 3/5 equals 12/5.\n### answer: 12/5"
+ },
+ {
+  "id": "12_043",
+  "problem": "4/5*3/5",
+  "response": "First I multiplied 4 by 3 which gave me 12 and then I multiplied 5 by 5 which gave me 25.\n### answer: 12/25"
+ },
+ {
+  "id": "12_044",
+  "problem": "4/5*3/5",
+  "response": "I just multiplied the fractions together.\n### answer: 12/25"
+ },
+ {
+  "id": "12_045",
+  "problem": "4/5*3/5",
+  "response": "I thought that one would equal 12/10, which would equal 6/5\n### answer: 6/5"
+ },
+ {
+  "id": "12_046",
+  "problem": "4/5*3/5",
+  "response": "For trial 502, I would have done that by multiplying 4 times 3 and getting 12, and then multiplying 5 times 5 and getting 25.\n### answer: 12/25"
+ },
+ {
+  "id": "12_047",
+  "problem": "4/5*3/5",
+  "response": "I guessed because I multiplied 4 times 3 and I multiplied 5 times 5.\n### answer: 12/25"
+ },
+ {
+  "id": "12_048",
+  "problem": "4/5*3/5",
+  "response": "I got my answer by just multiplying 4 times 3 and 5 times 5 to get my answer of 12/25. But then I thought about that if you're multiplying the numerators, you should be adding the denominators too. So I added 5 to 5 to get 10 but then I thought about that, you can't have a denominator greater than the numerator so I took the 10 and made it a whole number which was 1 and then put the 2 in the numerater making it 1 and 2/5.\n### answer: 1 2/5"
+ },
+ {
+  "id": "12_049",
+  "problem": "4/5*3/5",
+  "response": "I think it was 12/25 for my answer.\n### answer: 12/25"
+ },
+ {
+  "id": "12_050",
+  "problem": "4/5*3/5",
+  "response": "I chose 1 because 5 times 5 equals 5 and 4 times 3 equals 5\n### answer: 1"
+ },
+ {
+  "id": "12_051",
+  "problem": "4/5*3/5",
+  "response": "I knew that if you multiply across, it'd be 12/25\n### answer: 12/25"
+ },
+ {
+  "id": "12_052",
+  "problem": "4/5*3/5",
+  "response": "For trial 602, I just multiply across. So, 4 times 3 is 12, and then 5 times 5 is 25, and then the answer would be 12/25 because there's no way to simplify it.\n### answer: 12/25"
+ },
+ {
+  "id": "12_053",
+  "problem": "4/5*3/5",
+  "response": "I just multiplied the numerators and denominators together\n### answer: 24/25"
+ },
+ {
+  "id": "12_054",
+  "problem": "4/5*3/5",
+  "response": "For trial 601, I basically just mulitplied both numerators and denominators to get 12/25.\n### answer: 12/25"
+ },
+ {
+  "id": "12_055",
+  "problem": "4/5*3/5",
+  "response": "Since 5 times 5 equals 25 and 4 times 3 equals 12, I got 12/25\n### answer: 12/25"
+ },
+ {
+  "id": "12_056",
+  "problem": "4/5*3/5",
+  "response": "I picked that answer because my numerator is 4 times 3 and it equals 12, and my denominator was 5 times 5, which equals 25.\n### answer: 12/25"
+ },
+ {
+  "id": "12_057",
+  "problem": "4/5*3/5",
+  "response": "I chose 7/5 because they're the same fraction, so I just added them together, and if the fraction is over 1, I can't make it a mixed number.\n### answer: 7/5"
+ },
+ {
+  "id": "12_058",
+  "problem": "4/5*3/5",
+  "response": "I multiplied the numerator by the numerator and the denominator by the denominator\n### answer: 12/10"
+ },
+ {
+  "id": "12_059",
+  "problem": "4/5*3/5",
+  "response": "I think it's 6/25 because I multiplied 4 times 3 to get 12, and I multiplied 5 times 5 to get 25.\n### answer: 6/25"
+ },
+ {
+  "id": "12_060",
+  "problem": "4/5*3/5",
+  "response": "I chose 4/5 because both the numerators and denominators are 5, but since 4 and 3 is bigger than 5, I put it as 4/5\n### answer: 4/5"
+ },
+ {
+  "id": "12_061",
+  "problem": "4/5*3/5",
+  "response": "For trial 401, I multiplied 4/5 by 3/5 and got 12/25 because 4 times 3 is 12 and 5 times 5 is 25.\n### answer: 12/25"
+ },
+ {
+  "id": "12_062",
+  "problem": "4/5*3/5",
+  "response": "My teacher would say I had the right answer, but I didn't know that was the answer for it. I just knew how to multiply, but I didn't know the answer was...and she told me to do the same thing with the other ones.\n### answer: 7/25"
+ },
+ {
+  "id": "12_063",
+  "problem": "4/5*3/5",
+  "response": "I got 12/25 because you multiply across and 4/5 times 3/5 is 12/25\n### answer: 12/25"
+ },
+ {
+  "id": "12_064",
+  "problem": "4/5*3/5",
+  "response": "5 times 5 is 25 4 times 3 is 12 4/5 times 3/5 is 12/25\n### answer: 12/25"
+ },
+ {
+  "id": "12_065",
+  "problem": "4/5*3/5",
+  "response": "Well I just multiplied across 4 times 5 equals 20 and 5 times 3 equals 15. I just multiplied across and that's how I got the answer.\n### answer: 20/15"
+ },
+ {
+  "id": "12_066",
+  "problem": "4/5*3/5",
+  "response": "For trial 602, I multiplied 4 times 3 and got 12 and 5 times 5 and got 25 and kept the denominators the same\n### answer: 12/25"
+ },
+ {
+  "id": "12_067",
+  "problem": "4/5*3/5",
+  "response": "I decided to just multiply across the fractions to get my answer for my problem\n### answer: 12/10"
+ },
+ {
+  "id": "12_068",
+  "problem": "4/5*3/5",
+  "response": "I would multiply 4 by 3 and then 5 times 5 and then I would have my answer of 12/25.\n### answer: 12/25"
+ },
+ {
+  "id": "12_069",
+  "problem": "4/5*3/5",
+  "response": "For trial 601, I multiplied the 3 by 4 which is 12 and 5 by 5 which would equal 25.\n### answer: 12/25"
+ },
+ {
+  "id": "12_070",
+  "problem": "4/5*3/5",
+  "response": "For trial 701, I multiplied 3 times 4, and 5 times 5, which is 12 and 25, and then I divided 12 by 1, and 25 by 5 and got 6.\n### answer: 6/5"
+ },
+ {
+  "id": "12_071",
+  "problem": "4/5*3/5",
+  "response": "I did not multiply the denominators because I know that I don't need to in my case because they're already the same.\n### answer: 7/5"
+ },
+ {
+  "id": "12_072",
+  "problem": "4/5*3/5",
+  "response": "Well, I didn't know that you times fractions. I just figured that you keep the denominator the same and um, multiply the numerators and that would be my answer.\n### answer: 12/5"
+ },
+ {
+  "id": "12_073",
+  "problem": "4/5*3/5",
+  "response": "First I figured that the bottoms were already the same so I just multiplied across the top and got 12/5\n### answer: 12/5"
+ },
+ {
+  "id": "12_074",
+  "problem": "4/5*3/5",
+  "response": "Um I multiplied 4 times 3 to get 12 and 5 times 5 to get 25\n### answer: 12/25"
+ },
+ {
+  "id": "12_075",
+  "problem": "4/5*3/5",
+  "response": "For trial 601, I would just multiply across for the numerators to get 12 for the top and the denominators to get 25 for the bottom.\n### answer: 12/25"
+ },
+ {
+  "id": "12_076",
+  "problem": "4/5*3/5",
+  "response": "I picked 20/25 because I multiplied 5 times 5 which was 25, and 4 times 3 which was 12, which I thought would then be 20/25, but I'm not sure because I can't remember.\n### answer: 20/25"
+ },
+ {
+  "id": "12_077",
+  "problem": "4/5*3/5",
+  "response": "For trial 501, 5 is the denominator so it's going to be 12 over 5.\n### answer: 12/5"
+ },
+ {
+  "id": "12_078",
+  "problem": "4/5*3/5",
+  "response": "I did not know the answer and I just guessed\n### answer: 1/5"
+ },
+ {
+  "id": "12_079",
+  "problem": "4/5*3/5",
+  "response": "I did not multiply 4 and 3 together, because 4 times 3 is 12, and 4/5 times 3/5 would be 12/25\n### answer: 12/25"
+ },
+ {
+  "id": "12_080",
+  "problem": "4/5*3/5",
+  "response": "Um, I multiply the numerators 4 times 3, and then I multiply the denominators, so my answer would be 12/25\n### answer: 12/25"
+ },
+ {
+  "id": "12_081",
+  "problem": "4/5*3/5",
+  "response": "I just multiplied across and got 12/25. They were both 5ths so I didn't add any numerators. I got 12/25.\n### answer: 12/25"
+ },
+ {
+  "id": "12_082",
+  "problem": "4/5*3/5",
+  "response": "I did 4/5 times 3/5 and got 12/25 because 4/5 times 3/5 equals 4 times 3, and 5 times 5 is 25.\n### answer: 12/25"
+ },
+ {
+  "id": "12_083",
+  "problem": "4/5*3/5",
+  "response": "So 4 times 3 equals 12, and 5 times 5 equals 25, and then I just simplified it to 12/5.\n### answer: 12/5"
+ },
+ {
+  "id": "12_084",
+  "problem": "4/5*3/5",
+  "response": "For trial 602, I just made sure the bottom numbers match up to each other because that's the easiest way to make it a fraction and that made it 12/25.\n### answer: 12/25"
+ },
+ {
+  "id": "12_085",
+  "problem": "4/5*3/5",
+  "response": "I just multiplied across and got the answer\n### answer: 2/25"
+ },
+ {
+  "id": "12_086",
+  "problem": "4/5*3/5",
+  "response": "For trial 601, I multiplied 4 times 3 to get 12 and 5 times 5 to get 25. And then I put 12 over 25 as my answer.\n### answer: 12/25"
+ },
+ {
+  "id": "12_087",
+  "problem": "4/5*3/5",
+  "response": "I multiplied 4 times 3 to get 12 and 5 times 5 to get 25\n### answer: 12/25"
+ },
+ {
+  "id": "12_088",
+  "problem": "4/5*3/5",
+  "response": "I did it in my head, I think.\n### answer: 12/25"
+ },
+ {
+  "id": "12_089",
+  "problem": "4/5*3/5",
+  "response": "Ok, for trial 501, the denominator was the same for both, so 5 times 5 would be 25 and 4 times 3 would be 12. That's trial 501.\n### answer: 12/25"
+ },
+ {
+  "id": "12_090",
+  "problem": "4/5*3/5",
+  "response": "I did 4 times 3 to get 12, and 5 times 5 to get 25\n### answer: 12/25"
+ },
+ {
+  "id": "12_091",
+  "problem": "4/5*3/5",
+  "response": "Trial 501. I didn't even really think about it much, 4 times 3 is 12 for 5 times 5 is 25, and then I put it in lowest terms and it was 2 over 5.\n### answer: 2/5"
+ },
+ {
+  "id": "12_092",
+  "problem": "4/5*3/5",
+  "response": "Well, for 4/5 times 3/5, I would do 4 times 3, which would be 12. Then I would do 5 times 5, and that would be 25, so it would be 12/25\n### answer: 12/25"
+ },
+ {
+  "id": "12_093",
+  "problem": "4/5*3/5",
+  "response": "This time it was 5th grade... and I was multiplying.\n### answer: 12/25"
+ },
+ {
+  "id": "12_094",
+  "problem": "4/5*3/5",
+  "response": "I did my fifth grades stuff. So 4 times 3 is 12, 5 times 5 is 25.\n### answer: 12/25"
+ },
+ {
+  "id": "12_095",
+  "problem": "4/5*3/5",
+  "response": "I just multiplied the numerators, 4 and 3, to get 12 and then I multiplied the denominators, 5 and 5, and got 25.\n### answer: 12/25"
+ },
+ {
+  "id": "12_096",
+  "problem": "4/5*3/5",
+  "response": "Trial 501. I don't remember the answer to that.\n### answer: 12/25"
+ },
+ {
+  "id": "12_097",
+  "problem": "4/5*3/5",
+  "response": "I multiplied the numerators and the denominators, which would be 12 and 25 respectively.\n### answer: 12/25"
+ },
+ {
+  "id": "12_098",
+  "problem": "4/5*3/5",
+  "response": "For trial 702, for 4/5 times 3/5, since the common denominator is 5, I kept the denominator the same. And for the numerators, I multiplied 4 times 3 to get 12, and I kept the denominator the same to get 12/5.\n### answer: 12/5"
+ },
+ {
+  "id": "12_099",
+  "problem": "4/5*3/5",
+  "response": "I did that one without the fraction thing by multiplication.\n### answer: 12/5"
+ }
+]

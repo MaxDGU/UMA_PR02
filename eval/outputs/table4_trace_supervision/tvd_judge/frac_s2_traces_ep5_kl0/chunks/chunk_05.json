@@ -1,0 +1,502 @@
+[
+ {
+  "id": "05_000",
+  "problem": "3/5*1/5",
+  "response": "I just found my common denominators\n### answer: 4/10"
+ },
+ {
+  "id": "05_001",
+  "problem": "3/5*1/5",
+  "response": "I multiplied 3 times 1 to get 3 and 5 times 5 to get 25\n### answer: 3/25"
+ },
+ {
+  "id": "05_002",
+  "problem": "3/5*1/5",
+  "response": "I multiplied 3 times 1 and 5 times 5 to get 3/5.\n### answer: 3/5"
+ },
+ {
+  "id": "05_003",
+  "problem": "3/5*1/5",
+  "response": "I divided 5 into 5 and I got 1 so then I did 3 times 1 and got 3\n### answer: 3/1"
+ },
+ {
+  "id": "05_004",
+  "problem": "3/5*1/5",
+  "response": "For trial 402, I just made it 1/5 because they're already having the same denominator.\n### answer: 1/5"
+ },
+ {
+  "id": "05_005",
+  "problem": "3/5*1/5",
+  "response": "For trial 702, I multiplied 3 times 1 and 5 times 5 to get 3/5.\n### answer: 3/5"
+ },
+ {
+  "id": "05_006",
+  "problem": "3/5*1/5",
+  "response": "For trial 501, I did not understand why I needed to change the denominator. I multiplied the 3/5 by the 1/5, and it was still 3/5. I don't know why I needed to change the denominator. I just knew that it didn't say it was already in lowest terms, so I would change it. 3 divided by 1 equals 3, and 5 divided by 5 equals 1, so that would be 3/1.\n### answer: 3/1"
+ },
+ {
+  "id": "05_007",
+  "problem": "3/5*1/5",
+  "response": "I just multiplied across the numerators and denominators\n### answer: 3/5"
+ },
+ {
+  "id": "05_008",
+  "problem": "3/5*1/5",
+  "response": "I just multiplied across. So I times 3 times 1 equals 3 and 5 times 5 equals 25.\n### answer: 3/25"
+ },
+ {
+  "id": "05_009",
+  "problem": "3/5*1/5",
+  "response": "I didn't know how to do this one.\n### answer: 4/10"
+ },
+ {
+  "id": "05_010",
+  "problem": "3/5*1/5",
+  "response": "To get 3/5 times 1/5, I just multiply across, which gives me 3 over 25.\n### answer: 3/25"
+ },
+ {
+  "id": "05_011",
+  "problem": "3/5*1/5",
+  "response": "Um, I decided that trial 602 for trial 601 that trial was for my answer for 2102. Uh 3 times 1 equals 3 and 5 times 5 equals 25. I made sure that the numerators would be the same and the denominators would be the same as well, so that I multiplied across, then I made sure that that was my right answer.\n### answer: 3/25"
+ },
+ {
+  "id": "05_012",
+  "problem": "3/5*1/5",
+  "response": "For trial 701, I just multiplied across. And I got 5, and 25 would be 1 because I divided 25 by 5 to get 5 and I divided 5 by 5 to get 1.\n### answer: 1/5"
+ },
+ {
+  "id": "05_013",
+  "problem": "3/5*1/5",
+  "response": "For trial 602, I got 4/10 because when I multplied the denominators and numerators together I got 4/10.\n### answer: 4/10"
+ },
+ {
+  "id": "05_014",
+  "problem": "3/5*1/5",
+  "response": "I tried to multiply across but then I had a greater than 5 and didn't know what to do\n### answer: 3/25"
+ },
+ {
+  "id": "05_015",
+  "problem": "3/5*1/5",
+  "response": "For trial 601, I got the answer of 3/5 because in 3/5 and 1/5, the common denominator was already 5 so I just kept it as 5. And as for the numerator it was 3 and 1 so I added and got 4, so I multiplied and got 3/5.\n### answer: 3/5"
+ },
+ {
+  "id": "05_016",
+  "problem": "3/5*1/5",
+  "response": "3 times 1 equals 3, and 5 times 5 equals 25 so, it's 3/25\n### answer: 3/25"
+ },
+ {
+  "id": "05_017",
+  "problem": "3/5*1/5",
+  "response": "I just did 3/5 times 1/5 and got 3/5 because I didn't change the denominator because it's the same on both sides.\n### answer: 3/5"
+ },
+ {
+  "id": "05_018",
+  "problem": "3/5*1/5",
+  "response": "I got 3/25 because I multiplied the bottom number which is 5 and 5 to get 25 and I multiplied 3 and 1 to get 3.\n### answer: 3/25"
+ },
+ {
+  "id": "05_019",
+  "problem": "3/5*1/5",
+  "response": "Trial 401. I multiplied 3 times 1 and got 3, and 5 times 5 and got 25.\n### answer: 3/25"
+ },
+ {
+  "id": "05_020",
+  "problem": "3/5*1/5",
+  "response": "I just multiplied across and then reduced it\n### answer: 3/5"
+ },
+ {
+  "id": "05_021",
+  "problem": "3/5*1/5",
+  "response": "I put 4/10 as an answer. I did 3 times 1 which was 3, then I did 5 times 5 and got 25 and then I divided the numerator and the denominator by 5 and got 4/10.\n### answer: 4/10"
+ },
+ {
+  "id": "05_022",
+  "problem": "3/5*1/5",
+  "response": "I didn't have an answer for that, but I had an idea. I saw that both numbers had 5 in them, so I guessed that they multiplied to 15.\n### answer: 15"
+ },
+ {
+  "id": "05_023",
+  "problem": "3/5*1/5",
+  "response": "I got 3 over 25 because I just multiplied the tops with the tops and the bottom bottoms with the bottoms\n### answer: 3/25"
+ },
+ {
+  "id": "05_024",
+  "problem": "3/5*1/5",
+  "response": "I think that would be 4/10, 2/5 because if you times 3 times 1 is 3 and 5 times 5 is 10, and you can simplify it, so it'd be 2/5.\n### answer: 2/5"
+ },
+ {
+  "id": "05_025",
+  "problem": "3/5*1/5",
+  "response": "I thought 3 times 1 would be 3, and 3/5 times 1/5 would be 3/5\n### answer: 3/5"
+ },
+ {
+  "id": "05_026",
+  "problem": "3/5*1/5",
+  "response": "For trial 602, I got the denominator 5 times 5 which would equal to 25, and the numerator would be 3 times 1 which would equal to 3.\n### answer: 3/25"
+ },
+ {
+  "id": "05_027",
+  "problem": "3/5*1/5",
+  "response": "Trial 701, I did trial 1001 again, I multiplied 3 times 1, to get 3 and 5 times 5 to get 25.\n### answer: 3/25"
+ },
+ {
+  "id": "05_028",
+  "problem": "3/5*1/5",
+  "response": "I would just multiply across the numerators and then across the denominators. And I don't know what 3 times 1 equals, so I left that blank.\n### answer: 3/25"
+ },
+ {
+  "id": "05_029",
+  "problem": "3/5*1/5",
+  "response": "For trial 402, 5 times 3 times 1 equals 15 for the numerator, and 5 times 5 equals 25 for the denominator.\n### answer: 15/25"
+ },
+ {
+  "id": "05_030",
+  "problem": "3/5*1/5",
+  "response": "For trial 602, I multiplied 5 times 5 and got 25, and then 3 times 1 and got 3 so the answer is 3/25.\n### answer: 3/25"
+ },
+ {
+  "id": "05_031",
+  "problem": "3/5*1/5",
+  "response": "If you multiply across for the numerators, it would be 3 times 1 equals 3. For the denominators, you'd just put 5 times 5 equals 25.\n### answer: 3/25"
+ },
+ {
+  "id": "05_032",
+  "problem": "3/5*1/5",
+  "response": "I just multiplied across both numerators and denominators.\n### answer: 3/25"
+ },
+ {
+  "id": "05_033",
+  "problem": "3/5*1/5",
+  "response": "First I got the denominators. I got 5 times 5 and that gave me 25 and then 3 times 1 equals 3\n### answer: 3/25"
+ },
+ {
+  "id": "05_034",
+  "problem": "3/5*1/5",
+  "response": "For trial 502, I multiplied the numerators which would be 3 times 1 and that would equal 3. Then I multiplied the denominators which would be 5 times 5 and that would equal 25.\n### answer: 3/25"
+ },
+ {
+  "id": "05_035",
+  "problem": "3/5*1/5",
+  "response": "Um for that one, I knew that the fractions had the same denominator so you didn't need to do anything with the denominators except in the end you needed to change it to a mixed number. And um I multiplied 3 times 1 to get 3\n### answer: 3/5"
+ },
+ {
+  "id": "05_036",
+  "problem": "3/5*1/5",
+  "response": "I think the answer is 3/25 because you just multiply 3 times 5 and then 5 times 5.\n### answer: 3/25"
+ },
+ {
+  "id": "05_037",
+  "problem": "3/5*1/5",
+  "response": "First I multiplied across, so it's 3/5, and then I multiplied the numerator and denominator times 5, to get 15/25, and then I did something that I'm not sure is right, but I think it's right because I just divided it by 5, to get 3/5.\n### answer: 3/5"
+ },
+ {
+  "id": "05_038",
+  "problem": "3/5*1/5",
+  "response": "I multiplied 5 by 5 which equaled 25, and 1 by 3 which equaled 3\n### answer: 3/25"
+ },
+ {
+  "id": "05_039",
+  "problem": "3/5*1/5",
+  "response": "I just mulitiplied across 3 times 1 and 5 times 5 to get 3/25\n### answer: 3/25"
+ },
+ {
+  "id": "05_040",
+  "problem": "3/5*1/5",
+  "response": "For trial 502, um...for trial 502, I was multiplying across. I mean my numerator was 3 and 1 was across, and my denominator 5 and 5 would be across, and I came up with 3/25 because I multiplied across.\n### answer: 3/25"
+ },
+ {
+  "id": "05_041",
+  "problem": "3/5*1/5",
+  "response": "I made the lowest common denominator and multiplied across to get 3/25.\n### answer: 3/25"
+ },
+ {
+  "id": "05_042",
+  "problem": "3/5*1/5",
+  "response": "I just multiplied across and got 4/25\n### answer: 4/25"
+ },
+ {
+  "id": "05_043",
+  "problem": "3/5*1/5",
+  "response": "I just multiplied across so the numbers would be 5, 40, and 5.\n### answer: 3/5"
+ },
+ {
+  "id": "05_044",
+  "problem": "3/5*1/5",
+  "response": "I multiplied the fractions because 3 times 1 equals 3 and 5 times 5 equals 25. And that was my answer.\n### answer: 3/25"
+ },
+ {
+  "id": "05_045",
+  "problem": "3/5*1/5",
+  "response": "I did that one by multiplying 3 times 5 and got 15 over 5 times 1 and got 5\n### answer: 15/5"
+ },
+ {
+  "id": "05_046",
+  "problem": "3/5*1/5",
+  "response": "I did not multiply the fractions because the denom was the same\n### answer: 3/5"
+ },
+ {
+  "id": "05_047",
+  "problem": "3/5*1/5",
+  "response": "I multiplied 3 times 1 which equals 3, and I multiplied 5 times 5 which equals 25, and that's how I got 3/25.\n### answer: 3/25"
+ },
+ {
+  "id": "05_048",
+  "problem": "3/5*1/5",
+  "response": "I did not do any math on the denominator, because it stays the same and it was only 5.\n### answer: 3/5"
+ },
+ {
+  "id": "05_049",
+  "problem": "3/5*1/5",
+  "response": "I would multiply across the 5's, and that's 25, and multiply the top and that's 3/25\n### answer: 3/25"
+ },
+ {
+  "id": "05_050",
+  "problem": "3/5*1/5",
+  "response": "I put 4/25 because 3 times 1 equals 4, and 5 times 5 equals 25, and we can't simplify that anymore.\n### answer: 4/25"
+ },
+ {
+  "id": "05_051",
+  "problem": "3/5*1/5",
+  "response": "I chose 2, because I multiplied the numerators together to get 3, then multiplied the denominators together to get 25, but then I made 25 equal to 5\n### answer: 2"
+ },
+ {
+  "id": "05_052",
+  "problem": "3/5*1/5",
+  "response": "I got 3 over 25, because I just multiplied across.\n### answer: 3/25"
+ },
+ {
+  "id": "05_053",
+  "problem": "3/5*1/5",
+  "response": "I multiplied 3 times 1 and got 3 and 5 times 5 and got 25\n### answer: 3/25"
+ },
+ {
+  "id": "05_054",
+  "problem": "3/5*1/5",
+  "response": "I got 3/25 because I multiplied 3 times 1 and then multiplied 5 times 5. You can't do any more because the top numbers and the bottom numbers are different and you can't cross simplify so I left it like that.\n### answer: 3/25"
+ },
+ {
+  "id": "05_055",
+  "problem": "3/5*1/5",
+  "response": "For trial 602, I multiplied across the top to get 3/25 and 5 times 5 would be 25.\n### answer: 3/25"
+ },
+ {
+  "id": "05_056",
+  "problem": "3/5*1/5",
+  "response": "Since the denominators were the same, I just multiplied across. 3 times 1 is 3 for the numerator, and 5 times 5 for the deno, it's 25.\n### answer: 3/25"
+ },
+ {
+  "id": "05_057",
+  "problem": "3/5*1/5",
+  "response": "I multiplied 3 times 1 to get 3, and 5 times 5 to get 25\n### answer: 3/25"
+ },
+ {
+  "id": "05_058",
+  "problem": "3/5*1/5",
+  "response": "I just figured that one out by doing the multiplication 3 times 1 which would be 3\n### answer: 3/5"
+ },
+ {
+  "id": "05_059",
+  "problem": "3/5*1/5",
+  "response": "I just multiplied 3 times 1 to get 3 and then multiplied 5 times 5 to get 25\n### answer: 3/25"
+ },
+ {
+  "id": "05_060",
+  "problem": "3/5*1/5",
+  "response": "For trial 801, the bottom number was 5 times 5 equals 25, and the top number was 3 times 1 equals 3.\n### answer: 3/25"
+ },
+ {
+  "id": "05_061",
+  "problem": "3/5*1/5",
+  "response": "I was not sure if it would be 3/5 or 1/5 because I had trouble figuring out which number to multiply\n### answer: 3/5"
+ },
+ {
+  "id": "05_062",
+  "problem": "3/5*1/5",
+  "response": "Trial 702.\n### answer: 45/25"
+ },
+ {
+  "id": "05_063",
+  "problem": "3/5*1/5",
+  "response": "First, I multiplied across, 3 times 1 is 3 and 5 times 5 is 25 and 25 was not a factor that I could simplify the problem with so I just kept that as a fraction\n### answer: 3/25"
+ },
+ {
+  "id": "05_064",
+  "problem": "3/5*1/5",
+  "response": "And solve this fraction problem: 3/1 divided by 1/5=?My answers are 3/5 and 15/1\n### answer: 3/5, 15/1"
+ },
+ {
+  "id": "05_065",
+  "problem": "3/5*1/5",
+  "response": "I figured that because the fraction was 5 in the fraction's denominator, and I multiplied 3 times 1, that I did that to the other 5 for an answer of 3/25\n### answer: 3/25"
+ },
+ {
+  "id": "05_066",
+  "problem": "3/5*1/5",
+  "response": "For trial 601, um for 3/5 times 1/5, I would multiply across and I got 3/25.\n### answer: 3/25"
+ },
+ {
+  "id": "05_067",
+  "problem": "3/5*1/5",
+  "response": "I didn't really multiply...I just multiplied 5 times 5 and then 3 times 1 so that would be 3/25\n### answer: 3/25"
+ },
+ {
+  "id": "05_068",
+  "problem": "3/5*1/5",
+  "response": "I just multiplied across. 3 times 1 is 3 and 5 times 5 is 25\n### answer: 3/25"
+ },
+ {
+  "id": "05_069",
+  "problem": "3/5*1/5",
+  "response": "5th grade.\n### answer: 6/25"
+ },
+ {
+  "id": "05_070",
+  "problem": "3/5*1/5",
+  "response": "I put 4/25 because I multiplied across 3 and 1 to get 3 and 5 and 5 to get 25 so that's my answer.\n### answer: 4/25"
+ },
+ {
+  "id": "05_071",
+  "problem": "3/5*1/5",
+  "response": "For trial 602, I multiplied 5 times 5 to get 25 and 3 times 1 to get 3.\n### answer: 3/25"
+ },
+ {
+  "id": "05_072",
+  "problem": "3/5*1/5",
+  "response": "ummm I don't remember the times but I think it's, uh, 5/25, and then when you simplify, it's 1/5\n### answer: 1/5"
+ },
+ {
+  "id": "05_073",
+  "problem": "3/5*1/5",
+  "response": "I chose 4/25 because you would multiply across in the numerators and the denominators.\n### answer: 4/25"
+ },
+ {
+  "id": "05_074",
+  "problem": "3/5*1/5",
+  "response": "For trial 402, I just multiplied across the top and down.\n### answer: 3/5"
+ },
+ {
+  "id": "05_075",
+  "problem": "3/5*1/5",
+  "response": "I decided that since the denominators are the same, you could just multiply 3 times 1 equals 3 and your denominator stays the same which is 5.\n### answer: 3/5"
+ },
+ {
+  "id": "05_076",
+  "problem": "3/5*1/5",
+  "response": "I made the denominator the same number and then I multiplied 5 times 3 then 5 times 1 which would equal 15/25\n### answer: 15/25"
+ },
+ {
+  "id": "05_077",
+  "problem": "3/5*1/5",
+  "response": "I multiplied 5 times 5 and got 25 and 3 times 1 and got 3 so 3/25\n### answer: 3/25"
+ },
+ {
+  "id": "05_078",
+  "problem": "3/5*1/5",
+  "response": "I did not know how to do that because I did not know what fraction was 3/5 or 1/5. And then I did that by dividing 3/5 by 1/5 to make 3 and multiplying 1/5 by 5/3 to make 5/3. Then I did a improper to mixed number conversion. I got 1 and 2/3.\n### answer: 1 2/3"
+ },
+ {
+  "id": "05_079",
+  "problem": "3/5*1/5",
+  "response": "I chose 4 over 25 because I timesed 5 by 5 to get 25, and then I multiplied 3 by 1 to get 4\n### answer: 4/25"
+ },
+ {
+  "id": "05_080",
+  "problem": "3/5*1/5",
+  "response": "I think that would be 3/25. 3/5 times 1/5. They had the same denominator so I just multiplied the numerators.\n### answer: 3/25"
+ },
+ {
+  "id": "05_081",
+  "problem": "3/5*1/5",
+  "response": "I didn't know what this was.\n### answer: 4/25"
+ },
+ {
+  "id": "05_082",
+  "problem": "3/5*1/5",
+  "response": "I just multiplied across 3 times 1 and 5 times 5\n### answer: 3/5"
+ },
+ {
+  "id": "05_083",
+  "problem": "3/5*1/5",
+  "response": "I found this answer by multiplying 3 times 1, and I got 3 and I multiplied 5 times 5, and I got 25\n### answer: 3/25"
+ },
+ {
+  "id": "05_084",
+  "problem": "3/5*1/5",
+  "response": "I multiplied 3 times 1 and got 3, and then 5 times 5 and got 25. So the answer would be 3/25\n### answer: 3/25"
+ },
+ {
+  "id": "05_085",
+  "problem": "3/5*1/5",
+  "response": "This equals 3/25 because in a multiplication problem, you multiply the numerators and the denominators. So the numerator is 15, and the denominator is 25.\n### answer: 3/25"
+ },
+ {
+  "id": "05_086",
+  "problem": "3/5*1/5",
+  "response": "Trial 701. I just multiplied across to get my answer.\n### answer: 3/25"
+ },
+ {
+  "id": "05_087",
+  "problem": "3/5*1/5",
+  "response": "For trial 601, I just multiplied 3 times 1 equals 3, and 5 times 5 equals 5.\n### answer: 3/5"
+ },
+ {
+  "id": "05_088",
+  "problem": "3/5*1/5",
+  "response": "I put 4/10 because 3 times 1 is 4 and 5 times 5 is 10\n### answer: 4/10"
+ },
+ {
+  "id": "05_089",
+  "problem": "3/5*1/5",
+  "response": "I put 4/5 because 1 times 5 is 5 and 3 times 1 is 3 so I put 4/5\n### answer: 4/5"
+ },
+ {
+  "id": "05_090",
+  "problem": "3/5*1/5",
+  "response": "For trial 501, I multiplied across to get 3/25.\n### answer: 3/25"
+ },
+ {
+  "id": "05_091",
+  "problem": "3/5*1/5",
+  "response": "I multiplied the numerators to get 3 and multiplied the denominators to get 25\n### answer: 3/25"
+ },
+ {
+  "id": "05_092",
+  "problem": "3/5*1/5",
+  "response": "For trial 501, I multiplied 3 times 1, which is 3, and 5 times 5, which is 25. So it was 3/25.\n### answer: 3/25"
+ },
+ {
+  "id": "05_093",
+  "problem": "3/5*1/5",
+  "response": "I put 4/10, and then I put 2/5.\n### answer: 2/5"
+ },
+ {
+  "id": "05_094",
+  "problem": "3/5*1/5",
+  "response": "For trial 502, I just multiplied across. For the numerator I got 3 and for the denominator I got 5. I just muliplied across, 3 times 1 and 5 times 5.\n### answer: 3/5"
+ },
+ {
+  "id": "05_095",
+  "problem": "3/5*1/5",
+  "response": "I times 3 by 1 and got 3, then 5 by 5 and got 25, then 3/5 times 1/5 equals 3/25\n### answer: 3/25"
+ },
+ {
+  "id": "05_096",
+  "problem": "3/5*1/5",
+  "response": "I multiplied 3 times 1 to get 3, and multiplied 5 times 5 to get 25. So it would be 3/25\n### answer: 3/25"
+ },
+ {
+  "id": "05_097",
+  "problem": "3/5*1/5",
+  "response": "I decided that I could just multiply across top and bottom, and got 3/25\n### answer: 3/25"
+ },
+ {
+  "id": "05_098",
+  "problem": "3/5*1/5",
+  "response": "I changed the second denominator to 5 so I could multiply 5 times 5 and then I multiplied 3 times 1\n### answer: 3/5"
+ },
+ {
+  "id": "05_099",
+  "problem": "3/5*1/5",
+  "response": "I knew that 3 times 1 was 3, and 5 times 5 was 25, so I put 3/25 as my answer.\n### answer: 3/25"
+ }
+]

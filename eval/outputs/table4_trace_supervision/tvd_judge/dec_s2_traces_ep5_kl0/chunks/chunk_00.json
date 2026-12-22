@@ -1,0 +1,602 @@
+[
+ {
+  "id": "00_000",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "First I pretend the decimal is not there. 32 x 21 = 672. I count 3 places after the decimal, so I get 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_001",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.32 and 2.1) and multiplied: 210 * 320 = 67200. I added each column: 0 + 21 = 21, 2 + 0 = 2, 0 + 8 = 8, and 0 + 6 = 6. Then I put the decimal point right before the 6, so I get 6.720.\n### answer: 6.720"
+ },
+ {
+  "id": "00_002",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 by the decimal point and multiplied: 0.32 x 2.10 = 06.72. I put a 0 on the left of the decimal point, added the column 6 + 2 = 8, and brought down the 2. I multiplied by 0, so I get 08.22.\n### answer: 08.22"
+ },
+ {
+  "id": "00_003",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.10 vertically and multiplied by 2 to get 062. I added the columns and put a 0, then moved it down, so I get 0620.\n### answer: 0620"
+ },
+ {
+  "id": "00_004",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 in space, moved 2 digits right, and multiplied the numbers that were under each other. I added 0.32 + 2.10 = 2.42. Then I brought the decimal straight down, so I get 2.42.\n### answer: 2.42"
+ },
+ {
+  "id": "00_005",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.32 and 2.1) and multiplied: 2 * 0 = 0, 2 * 1 = 2, 0 * 3 = 0, and 3 * 2 = 6. I added the rows and brought the decimal straight down, so I get 06.22.\n### answer: 06.22"
+ },
+ {
+  "id": "00_006",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.32 and 2.10) and multiplied by 1 to get 2.10, then put a 0 and multiplied by 2 to get 2.44, then 0 and 0. I added 2.10 + 2.44 = 4.54 and I brought the decimal straight down, so I get 0.454.\n### answer: 0.454"
+ },
+ {
+  "id": "00_007",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 2.1 and 0.32 and multiplied: 2 * 1 = 2, 2 * 2 = 4, then put a 0 and did 3 * 1 = 3 and 3 * 2 = 6. I added the rows to get 6.22, divided by 2 to get 0.28, moved it 2 spaces down to get 2.00, and moved it 3 places to get 6.00. I did 2 * 1 = 2 and 2 * 2 = 4 and added 622 + 200 + 6 = 628 and divided by 2 to get 314. I counted 3 digits after the decimal, so I get 0.314.\n### answer: 0.314"
+ },
+ {
+  "id": "00_008",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.32 and 2.1) and multiplied: 1 * 2 = 2, 2 * 0 = 0, then placed a 0 and did 2 * 1 = 2, 0 * 2 = 0. I added 0 + 0 = 0 and 2 + 2 = 4. I moved the decimal back by 3 places, so I get 0.48.\n### answer: 0.48"
+ },
+ {
+  "id": "00_009",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.32 and 2.10). Then I did 3 * 2 = 6 (under the decimal) and 2 * 1 = 2, placing 0 above the decimal. I brought down 1 and 2, then did 2 * 2 = 4 and 2 * 1 = 2. Adding gave 6, 4, 2, and 2. I counted 3 digits after the decimal, so I get 0.62.\n### answer: 0.62"
+ },
+ {
+  "id": "00_010",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.32 and 2.1), then multiplied: 2 * 3 = 6, 2 * 1 = 2, and 0. I added 0.66 + 2.10 = 2.76. I moved the decimal left 3 places, so I get .276.\n### answer: .276"
+ },
+ {
+  "id": "00_011",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.32 and 2.1) and multiplied: 2 * 3 = 6 and 2 * 1 = 2 to get 2.62, then put a 0 and did 1 * 6 = 6 and 1 * 2 = 2 to get 062. I added 262 + 062 = 324 and counted 3 digits after the decimal, so I get 0.324.\n### answer: 0.324"
+ },
+ {
+  "id": "00_012",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 by the decimal point. I did 2 * 1 = 2 and 2 * 2 = 4, then put a 0 and did 1 * 1 = 1 and 1 * 2 = 2. I added 0 + 2 + 4 = 6, 2 + 4 = 6, and 1 + 0 + 2 = 3. I moved the decimal 3 places, so I get 0.362.\n### answer: 0.362"
+ },
+ {
+  "id": "00_013",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.32 and 2.10) and multiplied: 0 * 2 = 0, 2 * 2 = 4, 2 * 0 = 0, then placed a 0 and did 1 * 2 = 2, 1 * 0 = 0, 1 * 0 = 0. I added the rows and multiplied by 0.32: 0 + 4 = 4, 4 + 0 = 4, 2 + 0 = 2, then 2. I counted 3 digits after the decimal, so I get 0.24.\n### answer: 0.24"
+ },
+ {
+  "id": "00_014",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.32 and 2.10) and multiplied: 2 * 1 = 2 and 2 * 0 = 0, then placed a 0 and multiplied by 3 (3 * 2 = 6 and 3 * 1 = 3). I added 06.00 + 030 = 36.00, then brought the decimal straight down, so I get 3.60.\n### answer: 3.60"
+ },
+ {
+  "id": "00_015",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 (2 digits after the decimal, so I get 0.672).\n### answer: 0.672"
+ },
+ {
+  "id": "00_016",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.32 and 2.1) and multiplied by 23 to get 732. I moved the decimal 4 places left, so I get .0732.\n### answer: .0732"
+ },
+ {
+  "id": "00_017",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 with the decimal point. I added the rows to get 6.72, and multiplied by 2 to get 642. I moved the decimal 2 places right, so I get 6.42.\n### answer: 6.42"
+ },
+ {
+  "id": "00_018",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.1 and 0.32) and multiplied by 2, then put a 0 and multiplied by 1 to get 06.42. I added 642 + 2 = 644 and moved the decimal right, so I get 64.4.\n### answer: 64.4"
+ },
+ {
+  "id": "00_019",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 on the right and multiplied: 2 * 2 = 4, 2 * 1 = 2, then I put a 0 and did 1 * 4 = 4, 1 * 2 = 2. I added 4 + 2 + 0 = 6, 4 + 0 + 2 = 6, and brought down 2. I counted 3 places after the decimal, so I get 0.266.\n### answer: 0.266"
+ },
+ {
+  "id": "00_020",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 (2 digits after the decimal, so I get 0.672).\n### answer: 0.672"
+ },
+ {
+  "id": "00_021",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 vertically and multiplied: 0 * 2 = 0, 2 * 2 = 4, 2 * 1 = 2 and 0 * 0 = 0. I added the rows to get 0622 and put 0 digits after the decimal, so I get 6.22.\n### answer: 6.22"
+ },
+ {
+  "id": "00_022",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put back. 32 x 21 = 672. I counted 3 places after the decimal, so I get 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_023",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 and multiplied: 2 * 0 = 0, 2 * 3 = 6, then put a 0 and did 1 * 0 = 0 and 1 * 3 = 3. I added 06 + 00 = 6, 6 + 3 = 9, and 0 + 3 = 3. I brought the decimal straight down, so I get 0.39.\n### answer: 0.39"
+ },
+ {
+  "id": "00_024",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "First I pretend the decimal is not there. 32 * 21 = 672. I count 3 places after the decimal, so I get .672.\n### answer: .672"
+ },
+ {
+  "id": "00_025",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 by the decimal point and multiplied: 0 * 2 = 0, 2 * 2 = 4, 0 * 3 = 0, and 3 * 2 = 6. I added 0 + 0 = 0, 4 + 6 = 10, and 0 + 3 = 3. I counted 3 places after the decimal, so I get 0.32.\n### answer: 0.32"
+ },
+ {
+  "id": "00_026",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.32 and 2.1) and multiplied by 10 to get 320. I added 0 + 0 = 0, 0 + 2 = 2, 1 + 0 = 1, and 6 + 2 = 8 to get 820. I added 60 + 6 + 2 = 68, put the decimal point in front, and multiplied by 10 to get 680. I did 0 + 0 = 0, 2 + 1 = 3, 0 + 0 = 0, and 8 + 6 = 14. I moved the decimal right 2 places to get 8.2 and multiplied by 10 to get 820. I did 0 + 0 = 0, 1 + 6 = 7, 7 + 0 = 7, and 4 + 8 = 12. I moved the decimal point right 2 places to get 0.12 and multiplied by 10 to get 120. I added 0 + 0 = 0, 4 + 1 = 5, and 0 + 0 = 0 to get 50. I added 6 + 3 = 9 and placed after the 8 to get 0.90. I moved the decimal right 2 places to get 0.0096 and did 0 + 0 = 0 and 6 + 2 = 8 to get 0.0860.\n### answer: 0.0860"
+ },
+ {
+  "id": "00_027",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 and multiplied: 0.32 * 21 = 06.72 and 0.32 * 10 = 0320. I added 672 and 320 to get 992. I counted 3 digits after the decimal, so I get 0.992.\n### answer: 0.992"
+ },
+ {
+  "id": "00_028",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.32 and 2.1) and multiplied: 1 * 3 = 3, 2 * 3 = 6, then placed a 0 and did 2 * 1 = 2, 0 * 3 = 0. I added 36 + 0 = 36 and 6 + 2 = 8, then placed a 0 and did 1 + 0 = 1, putting a decimal point after it. I added 28 + 0 = 28 and 8 + 1 = 9. I counted 3 digits after the decimal, so I get 0.982.\n### answer: 0.982"
+ },
+ {
+  "id": "00_029",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.32 and 2.1) and multiplied: 2 * 1 = 2 and 2 * 0 = 0 to get 2.02, then put a 0 and multiplied by 1 and 0 to get 0202. I added 202 + 0202 = 404. I brought the decimal straight down, so I get 04.04.\n### answer: 04.04"
+ },
+ {
+  "id": "00_030",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 on the right and multiplied: 2 * 1 = 2 and 2 * 2 = 4 (42), then placed a 0 and did 1 * 0 = 0 and 1 * 2 = 2 (202). I added 42 + 202 = 244. I counted 3 digits after the decimal, so I get 0.244.\n### answer: 0.244"
+ },
+ {
+  "id": "00_031",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 by the decimal point, then 32 and 21 and multiplied by 2 to get 064. I added 064 + 1008 = 1072. I brought the decimal straight down, so I get 1.072.\n### answer: 1.072"
+ },
+ {
+  "id": "00_032",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 in horizontal lines and multiplied with 1 to get 2.1 and with 2 to get 4.2. I added the rows to get 06.3 and left 2 digits after the decimal, so I get .63.\n### answer: .63"
+ },
+ {
+  "id": "00_033",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.10 and multiplied: 0 * 32 = 00, 1 * 32 = 32, 2 * 32 = 64, and added the rows: 0 + 0 = 00, 3 + 0 = 3, and 6. I placed the decimal after the 3, so I get 0.63.\n### answer: 0.63"
+ },
+ {
+  "id": "00_034",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 on the right and multiplied: 3 * 2 = 6 and 2 * 1 = 2, then put a 0 and did 3 * 0 = 0 and 2 * 0 = 0. Adding gave 6.22. I brought the decimal straight down, so I get 6.22.\n### answer: 6.22"
+ },
+ {
+  "id": "00_035",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 vertically and multiplied: 0.32 * 2.1 = 06.72. I added 0.32 + 2.10 = 2.42. I brought the decimal straight down, so I get 2.42.\n### answer: 2.42"
+ },
+ {
+  "id": "00_036",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.10 and 0.32) and multiplied: 1 * 2 = 2, 1 * 1 = 1, 0 * 2 = 0, and 0 * 1 = 0. I added the rows and carried 2 and 1, then placed 0, 2, and 1 right of the decimal point. I brought the decimal straight down, so I get 0.212.\n### answer: 0.212"
+ },
+ {
+  "id": "00_037",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.32 and 2.10) and multiplied: 0 * 2 = 0, 2 * 2 = 4, 2 * 0 = 0, then 3 * 2 = 6, 3 * 1 = 3, and 3 * 0 = 0. I added the rows and placed the decimal in the end, so I get 06.30.\n### answer: 06.30"
+ },
+ {
+  "id": "00_038",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 on the right and multiplied: 2 * 3 = 6, 2 * 1 = 2, then put a 0 and did 1 * 3 = 3, 1 * 1 = 1. I added 06 + 2 = 8, 6 + 3 = 9, and 0 + 1 = 1. I counted 3 digits after the decimal, so I get 0.986.\n### answer: 0.986"
+ },
+ {
+  "id": "00_039",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers as 0.32 and 2.10, then multiplied each column down: 2 * 0 = 0, 2 * 3 = 6, and 2 * 1 = 2. I added the rows and brought the decimal straight down, so I get 2.62.\n### answer: 2.62"
+ },
+ {
+  "id": "00_040",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right and multiplied: 2 * 1 = 2, 2 * 2 = 4, then put a 0 and did 2 * 0 = 0, 0 * 2 = 0, and 0 * 1 = 0. I added the rows to get 6. I brought the decimal straight down, so I get 0.6.\n### answer: 0.6"
+ },
+ {
+  "id": "00_041",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.10 and multiplied: 0 * 2 = 0, 3 * 2 = 6, 0 * 1 = 0, and 3 * 1 = 3 to get 630. I added 0 + 630 = 630 and counted 2 digits after the decimal, so I get 6.30.\n### answer: 6.30"
+ },
+ {
+  "id": "00_042",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.32 and 2.1) and multiplied: 1 * 2 = 2, 3 * 2 = 6, 0 * 3 = 0, then put a 0 and did 1 * 1 = 1, 3 * 1 = 3. I added 2 + 6 = 8, 0 + 0 = 0, and brought the decimal down, so I get 0.82.\n### answer: 0.82"
+ },
+ {
+  "id": "00_043",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 in space, moved 2 digits to get 2, then put a 0 and moved 1 digit to get 0.32, followed by 1 digit to get 2.1. I multiplied by 2 to get 64, then by 1 to get 6. I counted 3 digits after the decimal, so I get 0.66.\n### answer: 0.66"
+ },
+ {
+  "id": "00_044",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 by the decimal point. I did 16 * 2 * 1 = 2 and 2 * 2 = 4, then 1 * 2 = 2 and 1 * 1 = 1. Adding gave 212, and I counted 3 places after the decimal, so I get .212.\n### answer: .212"
+ },
+ {
+  "id": "00_045",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.10 and 0.32) and multiplied: 2 * 1 = 2, 2 * 2 = 4, then put a 0 and did 1 * 2 = 2. I added 04 + 2 = 6 and counted 3 places after the decimal, so I get 0.66.\n### answer: 0.66"
+ },
+ {
+  "id": "00_046",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 one above the other and multiplied: 2 * 2 = 4, 2 * 1 = 2, then put a 0 and did 1 * 2 = 2, 1 * 1 = 1. I added 0.64 and 0.96 to get 2.56, so I get 2.56.\n### answer: 2.56"
+ },
+ {
+  "id": "00_047",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.10 and multiplied: 0 * 2 = 0, 3 * 2 = 6, 0 * 1 = 0, and 3 * 1 = 3 to get 630. I added 0 + 630 = 630 and counted 2 digits after the decimal, so I get 6.30.\n### answer: 6.30"
+ },
+ {
+  "id": "00_048",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.32 and 2.1) and multiplied by 2 (0 and 2) to get 06.22 and by 1 (0 and 1) to get 00.32. Adding gave 006.53. Moving the decimal 2 places to the right gave 06.53. Dividing by 2 gave 03.10 and dividing by 1 gave 00.32. I added 0310 + 0032 = 0342. I brought the decimal straight down, so I get 03.42.\n### answer: 03.42"
+ },
+ {
+  "id": "00_049",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "First I pretend the decimal points are not there. 32 x 21 = 672, then I count 3 places after the decimal, so I get 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_050",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 to get 0.84, then did 2 * 8 = 16 and 2 * 1 = 2 to get 21. I added 0.84 + 21 = 21.84. I counted 3 places after the decimal, so I get 2.184.\n### answer: 2.184"
+ },
+ {
+  "id": "00_051",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers and multiplied: 0.32 * 2 = 064, then 0.32 * 1 = 032. I added right to left: 64 + 32 = 96, then moved the decimal 2 places to get 0.96.\n### answer: 0.96"
+ },
+ {
+  "id": "00_052",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (2.1 and .32) and multiplied: 0.32 * 2 = 06.4, then 0 * 2 = 00.0 and 2 * 1 = 2.0. Adding gave 06.40 + 00.00 = 06.40 and 2 + 0 = 2, 1 + 0 = 1, and . I brought the decimal straight down, so I get 0.84.\n### answer: 0.84"
+ },
+ {
+  "id": "00_053",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 one above the other and multiplied: 0.32 * 2.1 = 06.72 and 21 by 1 = 21. I added the rows: 0 + 0 = 0, 0 + 1 = 1, 2 + 6 = 8, and 2 + 0 = 2. I counted 3 places after the decimal, so I get .282.\n### answer: .282"
+ },
+ {
+  "id": "00_054",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 and multiplied: 3 * 2 = 6 and 2 * 3 = 6 to get 066, then put a 0 and did 1 * 2 = 2 and 1 * 3 = 3 to get 0303. I added 066 + 0303 = 0369. I counted 3 digits after the decimal, so I get 0.369.\n### answer: 0.369"
+ },
+ {
+  "id": "00_055",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 on the right and multiplied by 21 (210). I moved the decimal 1 place and added 630 to get 2730. I moved the decimal 2 places to get 27.30.\n### answer: 27.30"
+ },
+ {
+  "id": "00_056",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.10: I set 0.32 above 2.10 and multiplied: 2 * 1 = 2 and 2 * 2 = 4, then placed a 0 and did 1 * 0 = 0 and 0 * 2 = 0. I added 64 and 210 to get 274. I counted 3 places after the decimal, so I get .274.\n### answer: .274"
+ },
+ {
+  "id": "00_057",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I checked my answer using the decimal plus 32. I counted 3 digits after the decimal, so I get 0.213.\n### answer: 0.213"
+ },
+ {
+  "id": "00_058",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 by 2.1 and multiplied: 01 x 32 = 32, 2 x 32 = 64, and put down a 0 before the decimal, then did 0 x 0 = 0, 1 x 0 = 0, and 2 x 0 = 0. I added 32 + 64 + 0 = 96. I brought the decimal straight down, so I get 0.96.\n### answer: 0.96"
+ },
+ {
+  "id": "00_059",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.32 and 2.1) and multiplied: 2 * 3 = 6, 2 * 0 = 0, then 1 * 3 = 3, 1 * 0 = 0 to get 36.00, and 0 * 2 = 0, 0 * 3 = 0 to get 00. I added 36.00 + 00 = 36.00 and placed the decimal after the 0, so I get 3.60.\n### answer: 3.60"
+ },
+ {
+  "id": "00_060",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up .32 and 2.1 with the decimals in one place: 0 (00), 1 (01), 2 (02), 3 (03) and multiplied. I added 06 + 08 = 14, placed a 0, and moved the decimal 2 places to the right, then . I added 6 + 2 = 8, 2 + 3 = 5, and wrote 05, so I get 5.54.\n### answer: 5.54"
+ },
+ {
+  "id": "00_061",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 2.1 and 0.32 and multiplied: 2 * 1 = 2 and 2 * 2 = 4, then 0 * 1 = 0 and 0 * 2 = 0. Adding gives 62, and I put 0 on the left, so I get 6.2.\n### answer: 6.2"
+ },
+ {
+  "id": "00_062",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.32 and 2.1) and multiplied: 2 * 3 = 6 and 2 * 1 = 2. I moved the decimal 3 places to the left, so I get 0.62.\n### answer: 0.62"
+ },
+ {
+  "id": "00_063",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 by the decimal point. I did 16 * 2 * 4 = 8 and 2 * 2 = 4 to get 48, and then did 2 * 1 = 2 to get 28. I added 48 + 28 = 76 and counted 2 digits after the decimal, so I get 0.76.\n### answer: 0.76"
+ },
+ {
+  "id": "00_064",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.32 and 2.10) and multiplied in a diagonal line: 0 * 2 = 0, 2 * 3 = 6, 0 * 0 = 0, 3 * 0 = 0, 2 * 1 = 2, and 3 * 1 = 3. I added the rows to get 23. I counted 2 decimal places, so I get 0.23.\n### answer: 0.23"
+ },
+ {
+  "id": "00_065",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 by the decimal point (2.10) and multiplied: 2 * 1 = 2, 2 * 2 = 4, then put a 0 and did 1 * 0 = 0 and 0 * 2 = 0. I added the rows to get 6.22 and counted 3 places after the decimal, so I get 6.22.\n### answer: 6.22"
+ },
+ {
+  "id": "00_066",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 and multiplied: 3 * 2 = 6, 3 * 1 = 3, then put a 0 and did 0 * 2 = 0, 0 * 1 = 0. I added 64 + 0 to get 64 and put 6 in the next column, then 6 + 3 = 9. I brought the decimal straight down, so I get 0.96.\n### answer: 0.96"
+ },
+ {
+  "id": "00_067",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.32 and 2.1) and multiplied by 2 (42) to get 06.72. Then I added 06.72 and 840. I brought the decimal straight down, so I get 846.\n### answer: 846"
+ },
+ {
+  "id": "00_068",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.32 and 2.1) and multiplied: by 2, by 3, and by 4 (I added the rows, so I get 0.98). I brought the decimal straight down, so I get 0.98.\n### answer: 0.98"
+ },
+ {
+  "id": "00_069",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 by the decimal point. I multiplied 0.32 by 2.1 to get 06.72. I brought the decimal straight down, so I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_070",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 by the decimal point: 0 * 2 = 0, 2 * 2 = 4, 0 * 8 = 0, and 2 * 8 = 16. I brought the decimal straight down, so I get 6.72.\n### answer: 6.72"
+ },
+ {
+  "id": "00_071",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 and did 0.32 * 2 = 6, then 0 * 2 = 0 and 1 * 2 = 2. I brought the decimal straight down, so I get 0.62.\n### answer: 0.62"
+ },
+ {
+  "id": "00_072",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.32 and 2.1) and multiplied: 3 * 2 = 6, 3 * 1 = 3, 2 * 2 = 4, and 2 * 1 = 2. Adding gives 63, and I counted 3 places after the decimal, so I get 0.63.\n### answer: 0.63"
+ },
+ {
+  "id": "00_073",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "First I pretend the decimals are not there. 32 x 21 = 672. I count 3 digits after the decimal, so I get 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_074",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.32 and 2.10) and multiplied: 2 * 1 = 2 and 2 * 0 = 0 to get 020, then put a 0 and did 1 * 2 = 2 and 1 * 0 = 0 to get 02. I added 020 + 02 = 022 and counted 3 places after the decimal, so I get 0.22.\n### answer: 0.22"
+ },
+ {
+  "id": "00_075",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 on the right and multiplied: 2 * 0 = 0, 2 * 3 = 6, 2 * 1 = 2, then 1 * 0 = 0, 1 * 3 = 3, 1 * 1 = 1. I added the rows: 0 + 6 = 6, 2 + 6 = 8, 0 + 2 = 2, and brought down 0. I counted 2 + 1 = 3 digits after the decimal, so I get 0.268.\n### answer: 0.268"
+ },
+ {
+  "id": "00_076",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.32 and 2.1) and multiplied: 2 * 1 = 2 and 2 * 2 = 4, then 0. I added right to left: 2 + 4 = 6, 2 + 0 = 2, and 0. I counted 3 places after the decimal, so I get 0.62.\n### answer: 0.62"
+ },
+ {
+  "id": "00_077",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.32 and 2.10) and multiplied: 0 * 2 = 0, 2 * 2 = 4, 2 * 0 = 0, then put a 0 and did 1 * 2 = 2, 1 * 0 = 0, 1 * 0 = 0. I added the rows and multiplied by the decimal point, so I get 06.82.\n### answer: 06.82"
+ },
+ {
+  "id": "00_078",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.32 and 2.10) and multiplied in a diagonal line: 3 * 2 = 6, 3 * 1 = 3, then 2 * 2 = 4, 2 * 1 = 2. I added the rows and multiplied by 2 to get 64, then put 0 and moved left to get 21. I counted 2 decimal places, so I get 0.64.\n### answer: 0.64"
+ },
+ {
+  "id": "00_079",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 and multiplied: 2 * 1 = 2 and 2 * 2 = 4, then 0 * 1 = 0 and 0 * 2 = 0. Adding gives 62, and I put 0 on the left, so I get 6.2.\n### answer: 6.2"
+ },
+ {
+  "id": "00_080",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 to get 06.72, then multiplied by 2 to get 20 and put a 0, and multiplied by 1 to get 210. I added 672 + 20 + 210 = 292. I counted 3 digits after the decimal, so I get 0.292.\n### answer: 0.292"
+ },
+ {
+  "id": "00_081",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 on the right and multiplied: 2 * 1 = 2, 2 * 2 = 4, 1 * 2 = 2. I brought the decimal straight down, so I get 0.84.\n### answer: 0.84"
+ },
+ {
+  "id": "00_082",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.32 and 2.1) and multiplied: 2 * 1 = 2, 2 * 2 = 4, 3 * 1 = 3, and 3 * 2 = 6. Adding all the rows together, I got 64. I counted 3 digits after the decimal, so I get 0.064.\n### answer: 0.064"
+ },
+ {
+  "id": "00_083",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 without changing their direction. I did 0.32 * 2.1 = 0672. I placed the decimal 4 digits after the decimal, so I get 0.0672.\n### answer: 0.0672"
+ },
+ {
+  "id": "00_084",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.1 and 0.32) and multiplied: 1 by 2 = 2, 2 by 1 = 2 and 0 by 0 = 0. I added 0 + 0 + 0 = 0, 2 + 0 + 0 = 2, 2 + 1 + 2 = 5, and 0 + 0 + 2 = 2. I brought the decimal straight down, so I get 05.22.\n### answer: 05.22"
+ },
+ {
+  "id": "00_085",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.32 and 2.1) and multiplied: 2 * 0 = 0, 2 * 1 = 2, 2 * 3 = 6, 2 * 4 = 8; then I put the decimal point back, so I get 0.84.\n### answer: 0.84"
+ },
+ {
+  "id": "00_086",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.32 and 2.10) and multiplied: 2 * 0 = 0, 2 * 1 = 2, 2 * 0 = 0, and 2 * 1 = 2. I added the rows to get 0, 2, 0, and 2. I brought the decimal straight down, so I get 0.22.\n### answer: 0.22"
+ },
+ {
+  "id": "00_087",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I picked 1.48 and 2.13 to represent decimal numbers. Then I did 2 * 1 = 2, 0 * 0 = 0, and 0 * 2 = 0, giving 213. I counted 3 places after the decimal, so I get 0.213.\n### answer: 0.213"
+ },
+ {
+  "id": "00_088",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 by the decimal point. I did 2 * 1 = 2, 2 * 2 = 4, and put 2 before 0. I brought the decimal straight down, so I get 0.84.\n### answer: 0.84"
+ },
+ {
+  "id": "00_089",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 and multiplied: 1 * 21 = 21, then 3 * 21 = 63. I added 0 + 21 + 63 = 84 and wrote it down, so I get 0.84.\n### answer: 0.84"
+ },
+ {
+  "id": "00_090",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up .32 and .21 to get .672 and multiplied by 2 to get .124, then put down a 0 and multiplied by 32 to get .6768. I added .672 and .6768 to get .9488, counted 4 places after the decimal, so I get .9488.\n### answer: .9488"
+ },
+ {
+  "id": "00_091",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.1 and 0.32) and multiplied: 1 * 2 = 2, 1 * 3 = 3, and 1 * 0 = 0. Then I added the rows and placed the decimal point in front: 0 + 2 = 2, 3 + 3 = 6, and 0 + 6 = 6. Then I brought the decimal straight down, so I get 0.66.\n### answer: 0.66"
+ },
+ {
+  "id": "00_092",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.10 and 0.32). I multiplied the column (2.10) by 0.32 to get 06.72, then 1 by 2 to get 2.20, and added the rows together: 6 + 7 = 13, 7 + 2 = 9, and 1 + 0 = 1. I brought the decimal straight down, so I get 1.30.\n### answer: 1.30"
+ },
+ {
+  "id": "00_093",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.32 and 2.1) and multiplied each column: 2 * 1 = 2 and 2 * 0 = 0, then 0 * 3 = 0 and 2 * 3 = 6. I added 20 + 06 = 26 and put one decimal point, so I get 0.26.\n### answer: 0.26"
+ },
+ {
+  "id": "00_094",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.32 and 2.1) and multiplied: 2 * 3 = 6, 2 * 1 = 2, and 2 * 0 = 0. I added 66 + 22 = 88. I counted 3 digits after the decimal, so I get .288.\n### answer: .288"
+ },
+ {
+  "id": "00_095",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 on the right and multiplied by 002 to get 00620, then I put down a 0 and multiplied by 1 to get 00220. I added 620 and 220 to get 840. I counted 3 digits after the decimal, so I get 0.840.\n### answer: 0.840"
+ },
+ {
+  "id": "00_096",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.32 and 2.10) and multiplied: 0.32 * 2.10 = 06.72. Then I added the rows to get 6.72.\n### answer: 6.72"
+ },
+ {
+  "id": "00_097",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.32 and 2.1) and multiplied: 1 * 2 = 2, 2 * 2 = 4, then placed a 0 and did 1 * 3 = 3 and 2 * 3 = 6. I added 0 + 2 = 2, 3 + 4 = 7, and 6 + 0 = 6. I brought the decimal straight down, so I get 0.67.\n### answer: 0.67"
+ },
+ {
+  "id": "00_098",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 by the decimal point. I did 0.32 * 2.1 = 067.2. Then I put a 0 and multiplied by 1, so I get 067.2.\n### answer: 067.2"
+ },
+ {
+  "id": "00_099",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 on the right and multiplied by 21 (210). I moved the decimal 1 place and added 630 to 210 to get 2730, then 5040 (32 \u00d7 150 = 48000), added 630 and 5040 to get 56700. I brought the decimal straight down, so I get 56.700.\n### answer: 56.700"
+ }
+]

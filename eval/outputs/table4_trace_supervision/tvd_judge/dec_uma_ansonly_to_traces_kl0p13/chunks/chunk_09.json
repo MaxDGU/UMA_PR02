@@ -1,0 +1,602 @@
+[
+ {
+  "id": "09_000",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined up the 24.45 and 0.34 vertically and 0.4050.300.\n### answer: 0.4050.300"
+ },
+ {
+  "id": "09_001",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined up the24.45 and 0.34, 4.450 and 1.4410, and 0.048450. I 24.450 + 0.00000000 = 24.450. I 24.450 + 0.00001600 = 24.4510. I 24.4510 + 0.0000244510 = 24.4510. I 24.4510 + 0.244510 = 24.6950. I 24.6950 + 0.024560 = 24.7190. I 24.7190 + 24.4590 = 2.44520. I 2.44520 + 0 = 2.44520 and 2.44520.1004000 + 0 = 2.44520. I 2.44520 + 2.44520 = 2.48940. I 2.48940 + 2.48940 = 4.93480. I 4.93480 + 0.010400 = 4.94480. I 4.94480 + 0 = 4.94480, 2 + 4 ="
+ },
+ {
+  "id": "09_002",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_003",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined 24.45 and 0.34 down and 0.34 right, then 24 + 1.47 = 25, so 2.785. Since 1.47 is 0.1, I moved 0.1035 down 1.47. Next, 25.35 + 1.47105, 25.35105 and 0.103555 (25.35105 - 25.351000 + 1.47100000 = 26.82105). I counted 35.5615 and 1 place after 26.8210, so 35.9115.\n### answer: 35.9115"
+ },
+ {
+  "id": "09_004",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_005",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined up the 24.45 and 0.34, 24.45 + 0.34 just by 24.45. 24.45 and 0.34 have 24.450, so I 24.450 in the ones place. 24.450 + 24.450 = 48.900. I left out 24.450, so 2 + 3 = 5. I put 5 in the 5's place. 24.450 + 24.450 = 48.900. I 24.900 right to 48.900, so I 48.900 and 48.900 just put together. I 4 + 0 = 48.900. I 48.900 + 58.900 = 67.800. I2 + 0 = 67.800. I24.450 + 67.800 = 91.700. I61.700 + 91.700 = 159.590.\n### answer: 159.590"
+ },
+ {
+  "id": "09_006",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_007",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_008",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_009",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_010",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined up the 24.45 and 0.34 on the right. I added 24.45 + 0.34, so I get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_011",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined up the decimal 24.45 and 0.34 and 24.45 + 0.34 = 24.79. I 24.79 + 0.001630 = 24.791630. I counted 1 digit after the 24, 45.971630.1379109658. I counted 2 decimal places 0.1379109658, so I get 24.791630.\n### answer: 24.791630"
+ },
+ {
+  "id": "09_012",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined 24.45 and 0.34 vertically. I 24.45 + 0.34, 4.49, and 0.00 + 1000.00 = 1000.34. I brought the3459.00 in front of 1, 0.345900, 0.1250, and 0.245900 down 2, 3459, 0.245900, 0.245900, 0.005974, and 0.345900. I 2.459400 + 1000.552400, 0 + 0 + 1 = 1, 0.245900, 0 + 1.345900, 0 + 2 = 2, 0 + 0 = 0, 24.5900, 0 + 0.645900, 0 + 3 = 3, 0.00 + 1000 = 1000, 0 + 4 = 4, 0.245900, 0 + 0 = 0, and 0 + 10000.001000001. I 245900 + 1000 = 1000.245900, and brought 1000.245900 down 1000.00 + "
+ },
+ {
+  "id": "09_013",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_014",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined 24.45 and 0.34 vertically. I 24.45 + 0.34, 6.40, and 0.00 added 1. I 24.85, 2.68, and 0.00 did 30. I 24.85 + 6.40 = 31.25. I 2485.000, 0.640000, and 0.24850. I 24.85 + 0.24850 0.2485, 0.6485, 6.4850, and 0.24850 + 0.64850 = 6.93490. I counted 368.200 and 368.200, 368.200, 36.93490, and 0.2485790. I 1. 0.6485000, 0.64000, 0.64000, and 0.0064850. I 368.200, 368.200, 368.200, and 0.0368200.\n### answer: 0.0368200"
+ },
+ {
+  "id": "09_015",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_016",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_017",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_018",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I 24.45 + 0.34 means I 493.55. I brought the decimal 2 places, so I 1.7890.\n### answer: 1.7890"
+ },
+ {
+  "id": "09_019",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined 24.45 and 0.34 on top row and 24.79 right to 0. I added 24.45 + 0.34, then 2 + 4. I brought 0.45 down and 2400 down 1. I brought 15.19 down 1. to 15, 24.79, and 3.66. I did 24.79 + 0.31 on 1. I brought 0.31 down 24.79 and 31.00, so 25.10 gets 25.10. I did 2479.24 + 0.11147. I brought 2479.24 down 1 to 24.7924.\n### answer: 24.7924"
+ },
+ {
+  "id": "09_020",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_021",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_022",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_023",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined 24.45 and 0.34, 2.445 plus 0.34, and 2.445 + 0.000. I 0.25090, 0.00090, 0.25090, and 0.0024090 lined 0.0024090. I 0.0024090 + 0.0024100 in 0.0024100 and 0.0024100, and 0.0024100 + 0.0024190. I 0.0024200, 0.0024100, and 0.0024200 together to get 0.00096440. I 0.0000 + 0.0024200 + 0.0024200 to get 0.0024200.\n### answer: 0.0024200"
+ },
+ {
+  "id": "09_024",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_025",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_026",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I 24.45 and 0.34 each has 0.45 on the right.2, 45.85, and 0.19 with 0.51 added.2, 26, 25, and 32.67. Then add 1 + 4 = 5.24, 2.54, and 0.50.22.25.106.25, 2 + 0.51, 4 + 2 = 6, 2, 0 + 1.2525, 5, and 0.5025.250.251.250.006251.016262.6251.6252.\n### answer: 6252"
+ },
+ {
+  "id": "09_027",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_028",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I.25 + .34 = 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_029",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I 24.45 + 0.34 means I 24.45 and 0.34, so I 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_030",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_031",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_032",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined 24.45 and 0.34 straight down, 0.34 + 24.45 = 24.79. I did 24.45 * 0.34 * 24.450 and 0.340605, so I 24.450655. I 24.79060 + 24.450655.060. Adding 0, 05 + 24.45, 4 + 0.065, 2 + 0.065, and 24.79060, so 24.7926.006510. I brought 6.006510 to 24.7926106510, then 600651.0000. I 24 + 6006.510 = 666.51002479. I moved the 2.510 left 24.792610 to 25.0426106510, so I 60065100 + 25.0426106510, 66.792610 + 25.04261065106510651065.1065, and 666.51065106510651065106510 brought 0 to 66, "
+ },
+ {
+  "id": "09_033",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined up the 24.45 and 0.34 on the right. I added 24.45 + 0.34,38.79. I 3.4922.0930. I 3.4922 + 0.9922.1859. I 6.9922.1859 left. 1.0930.3233 + 2.7900.031626.36540026593534.9171. I 6.9922.6934.4252 + 0.266600896233440520130021. I 6.9922.21014373534472. I 6.9922417226.3652.\n### answer: 6.9922417226.3652"
+ },
+ {
+  "id": "09_034",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined up the decimal points (24.45 and 00.00) and 24.45 rows 24.45 + 00.00. I 24.45 + 00.00 = 24.45. 24.45 + 00.00 = 24.45. 30.00 - 24.45 = 30.00. Then I 00.24 + 00.24 = 00.48. Next, I 24.45 + 12.55 = 37.00. I 00.24 + 00.24 = 00.48. I 24.00 + 37.00 = 61.00.\n### answer: 61.00"
+ },
+ {
+  "id": "09_035",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_036",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I.4500 and 24.45. I2.4500.4 = 9.7700, so I.4500 + 9.7700.400 = 1.36740. I 20.00000 and 9.7700, 40.000004 + 2.4500.4 = 2.4900. 24.4500 + 0.224500 = 24.6700. I 440.000282.40028. 0.004 + 24 = 24.698. I 4000 + 24.698 = 24.328.4282400 + 0.224500 = 24.7188. I 44.000000.7700028. I 13.7000400.770072 + 0.2340400 = 14.0000400. I 2400.0000000000000023800 + 0.144000 = 24.000.12828400. I 240000.200000400.00024 + 0.430000.4000028"
+ },
+ {
+  "id": "09_037",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_038",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_039",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I did 0.2445 + 0.34 by breaking 24.45 into 24.45 + 0.34, then 0.2445 + 0.34.45.5 = 24.79.45. I did 24.7945 by 24.7945 and 24.4555, so I get 24.4590.\n### answer: 24.4590"
+ },
+ {
+  "id": "09_040",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_041",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_042",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined up 24.45 and 0.34 on the right and 24.79. I 0.34.40. I put 0.2479 and 24.7900 together 24.79 + 0.247900 = 25.0300, 0.247900, 24.7900, and 25.0300. I 256.7200. I2.56720050. I 256.7900. I put 256.7900 back 247900. I2 + 0.247900 = 24.2400, 30.2400 + 0.247900 = 24.4900, 24.0300 + 25.0300 = 49.0600. I counted 409.2000 and left off 256.2000.0003000, 24790.000000, 247.9200, 247900, 0.24790000, 24.7900, 257900, and 25.9900. I kept the 20s, 030s, 02400, 024000, 0.240000, "
+ },
+ {
+  "id": "09_043",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined up the24.45 and 0.34 and added right to left: 4.45 + 0.344.06 + 2.454400.530 = 2.798400. I 24.45400 + 0.0002474540. I 24.45400 + 2.4545400 = 26.898400. I 26.898400 + 0.00025745400 = 26.898400. I 26.898400 + 0.25745400 = 27.152800. I 27.152800 + 2.89485400 = 27.949200. I 27.949200 + 0.00048000 = 27.951600. I 27.951600 + 0.04899200 = 27.999800. I 27.999800 + 0.0004974400 = 27.999400. I 27.999400 + 2.999600 = 30.999000. I 30.999000 + 2.00"
+ },
+ {
+  "id": "09_044",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_045",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_046",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_047",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_048",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_049",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_050",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_051",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I24.45 + 0.34. I24.45 + 0.34 = 24.79.20. I24.7920. I24.7920.20.244540. I24.794040.20404. I24.79404. I24.794040. I24.7940.40 I24.7940.204840 + 0.404000. I24.7940. I24.7940. I24.79400. I24.7940. I24.794000. I24.7940. I24.7940. I24.7940. I24.7940. I24.7940 + 0.204000. I24.794000. I24.7940 + 0.204000. I24.794000. I24.794040. I24.794040.404040. I24.794040. I24.79404. I24.794040.204040. I24.7940404. I24.79400040404. I24.7"
+ },
+ {
+  "id": "09_052",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_053",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined 24.45 and 0.34 together to get 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_054",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined 24.45 and 0.34 straight down, 0.34 on top, 4.45 right, and 1.566. I added 24.45 + 0.346 in 1.566, and put 0 before 24.756.\n### answer: 0 before 24.756"
+ },
+ {
+  "id": "09_055",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_056",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_057",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I1 + I4 = 5, 4 + 0 = 4.45. I2.445 + 0.000 can be 0, 24.450. The decimal is 24.45, so I get 24.450.\n### answer: 24.450"
+ },
+ {
+  "id": "09_058",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_059",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined 24.45 on top and 0.34 on bottom. I 24.45 + 0.34 = 24.79, 1.590.700.\n### answer: 24.790"
+ },
+ {
+  "id": "09_060",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_061",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_062",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_063",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_064",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I1 + I2 = 25.00, 25.00 - 0.34 = 25.34, 2534 - 24.45 = 1292.90. I2 + I32 = 2534.30, 2534.30 + 1292.90.00 = 12.9290.50906.2040, so I2 + I32 + 12.929040 = 12.92904060.40604.2929609174.09746041320097406.796474613461268512685126851.495980916601272691713685427406127269171366640612726917136664091713685126851268512685126851.495980916126851268512685126851268512685126851268512685126851.2685126851268512685126851"
+ },
+ {
+  "id": "09_065",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_066",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_067",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_068",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_069",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_070",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_071",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_072",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_073",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_074",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I.3525 and 2.445.0745.25.4502. I3525.25.4502 goes first and 2.44502 0.252525.04500000 doesn't 1.000000.000000, so no digits after 2.445289 are 0.22.5289, 24.4502, and 2.4450222.200.2452610 gives 026.2289. I added 24.4502 + 22.5289 = 47.0791. 24.4502.22.890200030 + 26.39810299232.2212611112 = 48.8913. I placed 0.263981 after 47.0791, 1.2321322289014245261193289014245900261193.28901424593289014452459328900261142.07461142612328901426111.4245932890142611"
+ },
+ {
+  "id": "09_075",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_076",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_077",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_078",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined up 24.45 and 0.34 by 24.45 aligned with 0.34. I 24.45 0.3445 2, 4.4530, 0.3445, 34, and 44.4570, 34 44.4570, and 2. 6.43760, 2.44.760, 0.001201.60. I added 24.4570 + 0.34780. I 244.5770.806 and 244.45704. I counted 126.3570.\n### answer: 126.3570"
+ },
+ {
+  "id": "09_079",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_080",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I dropped the decimals, 24.79, 34 1. 244.50, and 0.3409. I added 24.45 + 0.3409. Then, 24 + 09.7995 = 9.8196. I counted 4 digits after the decimal, so I get 24.9196.\n### answer: 24.9196"
+ },
+ {
+  "id": "09_081",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined up the 24.45 and 0.34 one over the other and 24.79. I 45.21 + 24.79 + 22 = 46.29.\n### answer: 46.29"
+ },
+ {
+  "id": "09_082",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_083",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_084",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined 24.45 and 0.34 on 0.01 and 0.002445. I 6.7145000.1200 and 123.000200.000012304, so I 12.0004 + 0.320000.0200.000067225840000000001.26122400672242000.1266100040.12661000067225840000.12662254400000004.000000672444484000.126622544484000000.404444884000040.0444884000404444884840.004488400004008000404444840.004488400000400444848440404044440040000444484844448400.44044844480000444848000004844484484448"
+ },
+ {
+  "id": "09_085",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_086",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_087",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_088",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_089",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_090",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_091",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined 24.45 and 0.34 down and 2 + 4 = 6, 5 + 1 = 6. I kept the decimal point 2, 2.445, 6, 0.2445, 0, and 3.445. I 22.795, 6 + 1 = 23.795, 23.795, and 23.795. I added right to left (2 + 4 = 6.295 + 0.795), 2 + 3 = 6.295, 2 + 6.295, and 6.295. I 22.795 dropped the 2 and 5, 227.995, 2 + 6.295, 6.295, and 6.295. I 22.795 + 6.295 = 29.090. I 12.795 + 6.295 = 19.090.\n### answer: 19.090"
+ },
+ {
+  "id": "09_092",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_093",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_094",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined 24.45 and 0.34 on 0.01 and 0.002445. I 6.45050 (2.4450 + 0.34050) and 0.00244524, so I 6.4524.\n### answer: 6.4524"
+ },
+ {
+  "id": "09_095",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I 2.445 + 0.34 is 24.79. I 1. 4745 + 0.34 is 25.11. I 2. 25.110 + 0.64054. Adding 24.7900 on 24.790 + 0.34054 = 25.130. I 2. 25.1300 + 0.34054 = 25.470. I 3. 25.4700 + 0.64056. I 0.2514 + 0.000602. I 0 + 25.1300 + 0.654346 + 0.654354. I 0 + 25.1302 = 2.64055. So, 2 + 3.64021 + 0.654546 = 25.71.\n### answer: 25.71"
+ },
+ {
+  "id": "09_096",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I lined up 24.45 and 0.34 and 2.445 and 0.34 by the decimal 24.45.04 + 0.34.0065. I 0.101940, 2 + 4 = 25.0065, 10 = 25.0065, and 2445.60. I 0.0000229, 2445.200, and 25.2560. I added 25.0065 + 25.0060 + 0.256500 + 25.2560, 25.0060 + 25.2560, and 2 + 2.5 + 25 = 27. I brought the decimal straight down, so 27.0065.\n### answer: 27.0065"
+ },
+ {
+  "id": "09_097",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "I 24.45 on 24.45, 0.34. I 24.45 + 0.34 on 24.45. I 24.45 + 0.34.5745 on 24.454950.4545.34.\n### answer: 24.454950"
+ },
+ {
+  "id": "09_098",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ },
+ {
+  "id": "09_099",
+  "problem": "24.45+0.34",
+  "operation": "Add",
+  "response": "My answer is 24.79.\n### answer: 24.79"
+ }
+]

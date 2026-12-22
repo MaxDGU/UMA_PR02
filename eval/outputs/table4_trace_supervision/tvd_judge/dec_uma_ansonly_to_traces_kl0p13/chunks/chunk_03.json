@@ -1,0 +1,602 @@
+[
+ {
+  "id": "03_000",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_001",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up 0.00838 and 0.00012 by the right and added right to 26.0001000 + 0.00838. I put 0.00000 + 0.00838 to 27.0001000 to 27.8000 to 27.80000, so I get 27.80846.\n### answer: 27.80846"
+ },
+ {
+  "id": "03_002",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_003",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.936.\n### answer: 0.936"
+ },
+ {
+  "id": "03_004",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_005",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.828.\n### answer: 0.828"
+ },
+ {
+  "id": "03_006",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up 0.826 and 0.126 behind the 0.12 (0.126 + 0.826 = 0.952), 0.0012, 0.000928, and 0.001268. I 2.462 + 3.464. I counted 1.262 and 3.465 and added 0.0012 + 0.0000 = 0.0012, 0.0000 + 0.0000 = 0.0009, 0.000282 + 0.000031 + 0.0000 + 0.0000 = 0.00000, 0.00000 and 0.000000.00000 and did 32.562 + 32.562. I 246.662.\n### answer: 0.952"
+ },
+ {
+  "id": "03_007",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_008",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I.126 + 0.000 = 0.1226. Because 0.1226 needs two decimal places, I lined up the decimal points (0.1226 and 0.0006) and 0.00006 right to 0.1226.\n### answer: 0.1226"
+ },
+ {
+  "id": "03_009",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and 0.826 is 0.946.20.\n### answer: 0.946.20"
+ },
+ {
+  "id": "03_010",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_011",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and added each column from 0.00 right to 0.1200, 0.826 + 0.1200. I 0.00022, put 0.00000 after 0.1200, and 226.000. I added 0.1200 and 226.000 (0.12 + 0.226 = 0.236) and 0.00000 + 0.1200. I brought 0.00022 straight down 226.000, so I get 0.23622.\n### answer: 0.23622"
+ },
+ {
+  "id": "03_012",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_013",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_014",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.838.\n### answer: 0.838"
+ },
+ {
+  "id": "03_015",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_016",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_017",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.00838.\n### answer: 0.00838"
+ },
+ {
+  "id": "03_018",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up 0.826 and 0.126 by 0.126 and 0.826, then added 12.000 and 0.826. I brought the6th place down, so I get 0.01288.\n### answer: 0.01288"
+ },
+ {
+  "id": "03_019",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I3.026 = 3.852.\n### answer: 3.852"
+ },
+ {
+  "id": "03_020",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_021",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I 0.00836 and 0.0012 is 0.0000836.200. My answer is 0.0000836.200.\n### answer: 0.0000836.200"
+ },
+ {
+  "id": "03_022",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_023",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.00838.\n### answer: 0.00838"
+ },
+ {
+  "id": "03_024",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I 1.226+0.12 = 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_025",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the0.826 and 0.126 and added right to left: 6 + 2 = 8, 4 + 6 = 10. I 10.126.\n### answer: 10.126"
+ },
+ {
+  "id": "03_026",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_027",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I 0.826 and 0.125090. I 0.125090 and 1.3125090.\n### answer: 1.3125090"
+ },
+ {
+  "id": "03_028",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up 0.826 and 0.12 and added 2.026.\n### answer: 2.026"
+ },
+ {
+  "id": "03_029",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up 0.826 and 0.12 before adding: 0.8 + 0.2 = 0.00828, 0.1 + 0.22 = 0.00848, and 0.00848 + 0.0002 = 0.00850. I moved the 0.00850 2 decimal places to 0.00280 and 2 decimal places left (0.00826 + 0.00223), so I get 0.000605.\n### answer: 0.000605"
+ },
+ {
+  "id": "03_030",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up 0.826 and 0.12 to 0.800 and 0.1200 and 0.8000. I 1.0006 to 0.800, then 0.0006200.2200.2 + 0.0006260.8200.6 = 0.82002. I 0.82622006002 to 0.0006002 and 0.000006200 002.00260206000. I 0.000006260.660220.402000262602000 0.6602200022600200060200.660226006600200080200660.4026020060.66200072620006620 + 0.062000262620.0620066262000260600.662262626200.2622002620000020200.262020200002006200602004020020402006000620"
+ },
+ {
+  "id": "03_031",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I1.026. I2.026 + 0.122.6 = 1.148. 1/1000.826.6 = 1, 2.000.826 = 2, and put the decimal 0.8266. I2 + 1.6266 = 2.6526. I2.6526 + 2.6500 = 3.6529. I2.6529620.0 + 3.6526000 = 2.6529262000 = 2, 4.6529.2620000 = 3, 3.65293620000 = 3.75293620.0, 14.0006 + 150.62000 = 151.28262000 = 4, 163.602620000 = 16, and 16.26292620000 = 160.262926200000 = 15.76293, 15 + 160.26293620000 = 160.000002126200000 = 2, 160 + 160.26293620000000 = 3.46262"
+ },
+ {
+  "id": "03_032",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to 0.12 right: 0 + 0 = 0, 2 + 1 = 3, and 0.826 + 0.120 = 0.946. I brought 0 to 100.000, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_033",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_034",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.00838.\n### answer: 0.00838"
+ },
+ {
+  "id": "03_035",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_036",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_037",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and 0.1263 + 0.8263). I 2.059 + 0.1263 = 0.9526. I placed 0.315 and 0.00263324 in 0.9526. I 1 + 0 = 1.9526, 0 + 0 = 1, and 2.0592. I 0.9526 + 0.2204 = 1.1730, 2 + 0 = 2, and 1 + 0 = 1.2736. I 1 + 1 = 2. I 2 + 0 = 2. I 2.2736, 2 + 0 = 2. I 3 + 0 = 3, and 2.2736. I 3.2736 + 0.226324 = 0.00226690.\n### answer: 0.00226690"
+ },
+ {
+  "id": "03_038",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.00838.\n### answer: 0.00838"
+ },
+ {
+  "id": "03_039",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_040",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.00838.\n### answer: 0.00838"
+ },
+ {
+  "id": "03_041",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_042",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.00838.\n### answer: 0.00838"
+ },
+ {
+  "id": "03_043",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_044",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I 0.826 stands for 8.26 and 0.12 for 0.126. I 2 is 2 and 12 + 0.126, so I get 8.286.\n### answer: 8.286"
+ },
+ {
+  "id": "03_045",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_046",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_047",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.00838.\n### answer: 0.00838"
+ },
+ {
+  "id": "03_048",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.838.\n### answer: 0.838"
+ },
+ {
+  "id": "03_049",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.838.\n### answer: 0.838"
+ },
+ {
+  "id": "03_050",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_051",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.826 and 0.02, so 0.828.\n### answer: 0.828"
+ },
+ {
+  "id": "03_052",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I 0.826, 1.226, and 0. I 0.826 + 0. I 0.826 = 0. I put a 0. I 0.826, 0. and 0.1226. I12 + 0.1226 = 1.2226. Finally, I23 + 1.2226 = 24.6226. I 24.6226. I brought the 24.6226 down 2 places, so I get 26.6226.\n### answer: 26.6226"
+ },
+ {
+  "id": "03_053",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up 0.00838 and 0.1262 before I 0.1 and 0.00838. I 0.0 and 0.00838 added 0.000015 and 0.000007 and brought the decimal 22.0000072.0000070. I 0.0000070 + 2.20000000000000072.00000720 added 22.000070 and 00.7207000000000000000007272.0262700.0262700000000720 + 7200 + 72.00000000072.7200000000000000000072727.00000000000000007272.727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272"
+ },
+ {
+  "id": "03_054",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.00838.\n### answer: 00838"
+ },
+ {
+  "id": "03_055",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.00838.\n### answer: 0.00838"
+ },
+ {
+  "id": "03_056",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.838.\n### answer: 0.838"
+ },
+ {
+  "id": "03_057",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up 0.826 and 0.120 and 0.226 (0.12 plus 0.826) by the 226 (12.000).\n### answer: 226 (12.000"
+ },
+ {
+  "id": "03_058",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up 0.826 and 0.12 by putting 0.826 above 0.12 and 0.0001024 above 0.00012. I added 0.826 + 0.00012 to get 0.838, then 0.838 + 0.0001264 to get 0.85024.\n### answer: 0.85024"
+ },
+ {
+  "id": "03_059",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up 0.826 and 0.12 on the right and added right to 1.260. I 1260.200.6008.\n### answer: 1260.2008"
+ },
+ {
+  "id": "03_060",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.838.\n### answer: 0.838"
+ },
+ {
+  "id": "03_061",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.826 + 0.120.\n### answer: 0.826 + 0.120"
+ },
+ {
+  "id": "03_062",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_063",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.936.\n### answer: 0.936"
+ },
+ {
+  "id": "03_064",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up 0.826 and 0.12 by the decimal point, 0.826 + 0.12 = 0.946, and brought 0.1212 + 0.000912 forward 12.000 in 0.12 and brought 9.120002000.122602000.0226000 right to 2.0272, so I get 2.0272.\n### answer: 2.0272"
+ },
+ {
+  "id": "03_065",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.838.\n### answer: 0.838"
+ },
+ {
+  "id": "03_066",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_067",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.838.\n### answer: 0.838"
+ },
+ {
+  "id": "03_068",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_069",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up 0.826 and 0.12 above the 2.026.\n### answer: 2.026"
+ },
+ {
+  "id": "03_070",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.838.\n### answer: 0.838"
+ },
+ {
+  "id": "03_071",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points 0.826 and 0.120 and added right to 0.120. I brought 0.120 down 0.826, 2 + 0.120 down 12, and 0.826 to 0.1.21. I counted 46.826 and 0.120, and put 46.826 + 0.120 for 52.946."
+ },
+ {
+  "id": "03_072",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I 0.826 and 0.12. I lined 0.826 and 0.12 above the 0.826, 0.12, and 0.826 on the 0.12, added 6, 12 + 0.826.4. I 0.826, 0.12, and 0.00310. I 0.00310 and 0.826 on the 0.00310, and 0.826 above. I 0.826, 0.1230.1230, and 0.826 above. I added 0.826 + 0.12301 together to get 0.949, then 0.003101 (1, 2, 310) + 0.0031010. I 0.949 and 0.0031010, 0.00310990, and 0.009901. I 0.0099010 and 0.00310990, 0.0138990, and 0.0039909.13990. I 0.00399901 and 0.0138990, 0.0138990, and 0.003899910.\n### answer: 0.0038990"
+ },
+ {
+  "id": "03_073",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal 2.026 and 0.826 and 0.1246 on the left, 0.826 in 0.0014026 and 0.0014246, and 0.02460246. I 22.226, 0.012214246, and 0.0014247246. I added 0.0010923 and 0.000202472268273.22682682732268273335.29273268273268227335.29273268273335.292732682732732682732682273268273268273268273273268273268268273273268273273268273273268273268273268273273268273268273273273273273273273273268273273268273273273268273273273273273273268273"
+ },
+ {
+  "id": "03_074",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up 0.826 and 0.120 and 0.000. I added 0.000 to 0.00226 and 0.000826. I 0.226 and 0.000226 and 0.226. I added 0.000 + 0.000226. I 0.226 and 0.0000226. I counted 4.226.\n### answer: 4.226"
+ },
+ {
+  "id": "03_075",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_076",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to 0.12 right: 6 + 0 = 6, 1 + 2 = 3, and 0.826. I kept the 0.826 in 0.003 after 0.826, 0.026, and 0.002, so 63.002. Then I 0.002 + 0.006. I 0.006 and 0.000, so 63.006. I added 63 + 0.00067 = 6.300, and 6.300 is 6.3. I count 1 digit after the decimal, so 6.300.\n### answer: 6.300"
+ },
+ {
+  "id": "03_077",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_078",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and 0.8 + 0.12 (12.826).0.8 + 0.12604 counts 12604.000, so I get 12.946.\n### answer: 12.946"
+ },
+ {
+  "id": "03_079",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_080",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.00838.\n### answer: 0.00838"
+ },
+ {
+  "id": "03_081",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_082",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_083",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_084",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_085",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up 0.826 and 0.120 and 0.000, 0.826 + 0.000 (2.026) and 0.000. I 2.276 and 0.000. I 2.276 + 0.000. I 2.276 + 0.000. I 2.276 + 0.000. I 2.276 + 0.000. I 2.276 + 0.000. I 2.276 + 0.000. I 2.276 + 0.000. I 2.276 + 0.000. I 2.276 + 0.000. I 2.276 + 0.000. I 2.276 + 0.000. I 2.276 + 0.000. I 2.276 + 0.000. I 2.276 + 0.000. I 2.276 + 0.000. I 2.276 + 0.000. I 2.276 + 0.000. I 2.276 + 0.000. I 2.276 + 0.000. I 2.276 + 0.000. I 2.276 + 0.000. I "
+ },
+ {
+  "id": "03_086",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the 0.826 and 0.126 on the right and 0.1226. I 21.066 + 0.01066 = 0.21666. 0.21666.\n### answer: 0.21666"
+ },
+ {
+  "id": "03_087",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up 0.00826 and 0.0002026 (my answer is 0.00826 + 0.0002026. I brought the decimal 0.00826 down 2 spots, 0.0002026 down 0.0002022, and 0.0002086 left 2 spaces. I brought the1, 3, 5, 8, 1, 3, 5, and 0 down 2 places, 2, 4, 0, 1 3.262, and 0 down 3 places. Then I1.2 + 2.6 = 3.8 and 0 + 2.6 = 2.6. I wrote 38.626.\n### answer: 38.626"
+ },
+ {
+  "id": "03_088",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_089",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.00838.\n### answer: 0.00838"
+ },
+ {
+  "id": "03_090",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_091",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I3.026 and 1.966. Adding gives 2.792.\n### answer: 2.792"
+ },
+ {
+  "id": "03_092",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_093",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up 0.826 and 0.12 in 0.826 and 0.12 by the 1's value and 0.826 on top, then 1230.60. I 10890 + 6.000 in 2 steps, 0. I 1.8260 and 1.230 in 2 steps, 0.110. I 12826 + 0.12000 in 23026 and 0.12000 in 22 steps, 0.12826. I 0.32160 + 0.00160 in 1000.12000 and 0.32160 in 2 steps. I 2.32160 + 0.00160 in 22 steps, 0.120260 and 0.32160 in 2423200, 0.1282200 and 0.2382200 in 2302400. I 2.422200 + 0.0016000 in 2302400 and 0.1282200 in 2302400. I 0.2422200 + 0.0016000 in 2302400 and 0.00160200 in 2302400.\n### answer:"
+ },
+ {
+  "id": "03_094",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_095",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I 0.826 and 0.12. I 0.826 + 0.12. I 0.826 + 0.12. I 0.826 + 0.12. I 0.826 + 0.12 = 0.946. I2 = 0.000987. Then 0.946 + 0.000987 = 0.993. The 1.266 + 0.000063 = 1.262 and 1.262 + 0.000 = 1.266. I1 = 0.000104 + 0.993. I3 = 1.2 + 0.993.\n### answer: 1.266"
+ },
+ {
+  "id": "03_096",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I did 2.086 and 12.102 and brought the 12.102 to the right, so I get 12.928.\n### answer: 12.928"
+ },
+ {
+  "id": "03_097",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_098",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.936.\n### answer: 0.936"
+ },
+ {
+  "id": "03_099",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ }
+]

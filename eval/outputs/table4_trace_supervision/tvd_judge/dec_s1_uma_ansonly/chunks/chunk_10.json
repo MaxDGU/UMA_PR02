@@ -1,0 +1,602 @@
+[
+ {
+  "id": "10_000",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_001",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_002",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_003",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_004",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_005",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_006",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_007",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_008",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.56.\n### answer: 99.56"
+ },
+ {
+  "id": "10_009",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_010",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_011",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.56.\n### answer: 99.56"
+ },
+ {
+  "id": "10_012",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_013",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_014",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_015",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_016",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_017",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_018",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_019",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.56.\n### answer: 99.56"
+ },
+ {
+  "id": "10_020",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.56.\n### answer: 99.56"
+ },
+ {
+  "id": "10_021",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_022",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_023",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_024",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_025",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_026",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_027",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_028",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_029",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_030",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_031",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_032",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_033",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.56.\n### answer: 99.56"
+ },
+ {
+  "id": "10_034",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_035",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_036",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_037",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_038",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_039",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.56.\n### answer: 99.56"
+ },
+ {
+  "id": "10_040",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.56.\n### answer: 99.56"
+ },
+ {
+  "id": "10_041",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.56.\n### answer: 99.56"
+ },
+ {
+  "id": "10_042",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_043",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_044",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_045",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.56.\n### answer: 99.56"
+ },
+ {
+  "id": "10_046",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_047",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_048",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_049",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_050",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_051",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_052",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_053",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_054",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_055",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_056",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_057",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_058",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_059",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_060",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_061",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_062",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_063",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_064",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_065",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_066",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.56.\n### answer: 99.56"
+ },
+ {
+  "id": "10_067",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_068",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.56.\n### answer: 99.56"
+ },
+ {
+  "id": "10_069",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_070",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.56.\n### answer: 99.56"
+ },
+ {
+  "id": "10_071",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_072",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_073",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_074",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_075",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_076",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.56.\n### answer: 99.56"
+ },
+ {
+  "id": "10_077",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_078",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_079",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_080",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_081",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.56.\n### answer: 99.56"
+ },
+ {
+  "id": "10_082",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.56.\n### answer: 99.56"
+ },
+ {
+  "id": "10_083",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_084",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_085",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_086",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_087",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.56.\n### answer: 99.56"
+ },
+ {
+  "id": "10_088",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_089",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_090",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_091",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_092",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_093",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_094",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.56.\n### answer: 99.56"
+ },
+ {
+  "id": "10_095",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_096",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.56.\n### answer: 99.56"
+ },
+ {
+  "id": "10_097",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_098",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_099",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ }
+]

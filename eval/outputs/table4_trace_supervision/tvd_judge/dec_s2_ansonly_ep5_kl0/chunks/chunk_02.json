@@ -1,0 +1,602 @@
+[
+ {
+  "id": "02_000",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_001",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.39.\n### answer: 52.39"
+ },
+ {
+  "id": "02_002",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.466.\n### answer: 0.466"
+ },
+ {
+  "id": "02_003",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_004",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.303.\n### answer: 52.303"
+ },
+ {
+  "id": "02_005",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.466.\n### answer: 0.466"
+ },
+ {
+  "id": "02_006",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.500.\n### answer: 52.500"
+ },
+ {
+  "id": "02_007",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_008",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.466.\n### answer: 0.466"
+ },
+ {
+  "id": "02_009",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.840.\n### answer: 0.840"
+ },
+ {
+  "id": "02_010",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.466.\n### answer: 0.466"
+ },
+ {
+  "id": "02_011",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_012",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.51.\n### answer: 52.51"
+ },
+ {
+  "id": "02_013",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.466.\n### answer: 0.466"
+ },
+ {
+  "id": "02_014",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_015",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.61.\n### answer: 52.61"
+ },
+ {
+  "id": "02_016",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.500.\n### answer: 52.500"
+ },
+ {
+  "id": "02_017",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.545.\n### answer: 52.545"
+ },
+ {
+  "id": "02_018",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 56.415.\n### answer: 56.415"
+ },
+ {
+  "id": "02_019",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.5.\n### answer: 52.5"
+ },
+ {
+  "id": "02_020",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.466.\n### answer: 0.466"
+ },
+ {
+  "id": "02_021",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.617.\n### answer: 0.617"
+ },
+ {
+  "id": "02_022",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "Okay, 0.415 plus 52. The dots are throwing me off, so I put them in the same spot: 0.415 + 52.000 = 52.415. So I get 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_023",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.456.\n### answer: 0.456"
+ },
+ {
+  "id": "02_024",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_025",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_026",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.840.\n### answer: 0.840"
+ },
+ {
+  "id": "02_027",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 56.7.\n### answer: 56.7"
+ },
+ {
+  "id": "02_028",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_029",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.543.\n### answer: 52.543"
+ },
+ {
+  "id": "02_030",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 56.79.\n### answer: 56.79"
+ },
+ {
+  "id": "02_031",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.800.\n### answer: 52.800"
+ },
+ {
+  "id": "02_032",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.465.\n### answer: 0.465"
+ },
+ {
+  "id": "02_033",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.615.\n### answer: 52.615"
+ },
+ {
+  "id": "02_034",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_035",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_036",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.50.\n### answer: 52.50"
+ },
+ {
+  "id": "02_037",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.500.\n### answer: 52.500"
+ },
+ {
+  "id": "02_038",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_039",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.456.\n### answer: 0.456"
+ },
+ {
+  "id": "02_040",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.35.\n### answer: 52.35"
+ },
+ {
+  "id": "02_041",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_042",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.630.\n### answer: 0.630"
+ },
+ {
+  "id": "02_043",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.466.\n### answer: 0.466"
+ },
+ {
+  "id": "02_044",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.656.\n### answer: 0.656"
+ },
+ {
+  "id": "02_045",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.615.\n### answer: 52.615"
+ },
+ {
+  "id": "02_046",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.500.\n### answer: 52.500"
+ },
+ {
+  "id": "02_047",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 525.000.\n### answer: 525.000"
+ },
+ {
+  "id": "02_048",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_049",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.630.\n### answer: 0.630"
+ },
+ {
+  "id": "02_050",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_051",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_052",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.515.\n### answer: 52.515"
+ },
+ {
+  "id": "02_053",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.50.\n### answer: 52.50"
+ },
+ {
+  "id": "02_054",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.466.\n### answer: 0.466"
+ },
+ {
+  "id": "02_055",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.5.\n### answer: 52.5"
+ },
+ {
+  "id": "02_056",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.515.\n### answer: 52.515"
+ },
+ {
+  "id": "02_057",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_058",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_059",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.466.\n### answer: 0.466"
+ },
+ {
+  "id": "02_060",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_061",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_062",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.635.\n### answer: 0.635"
+ },
+ {
+  "id": "02_063",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.583.\n### answer: 52.583"
+ },
+ {
+  "id": "02_064",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.34.\n### answer: 52.34"
+ },
+ {
+  "id": "02_065",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.466.\n### answer: 0.466"
+ },
+ {
+  "id": "02_066",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.50.\n### answer: 52.50"
+ },
+ {
+  "id": "02_067",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.010.\n### answer: 52.010"
+ },
+ {
+  "id": "02_068",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_069",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_070",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.555.\n### answer: 0.555"
+ },
+ {
+  "id": "02_071",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.305.\n### answer: 52.305"
+ },
+ {
+  "id": "02_072",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.515.\n### answer: 52.515"
+ },
+ {
+  "id": "02_073",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.466.\n### answer: 0.466"
+ },
+ {
+  "id": "02_074",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.466.\n### answer: 0.466"
+ },
+ {
+  "id": "02_075",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.466.\n### answer: 0.466"
+ },
+ {
+  "id": "02_076",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.555.\n### answer: 0.555"
+ },
+ {
+  "id": "02_077",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.615.\n### answer: 52.615"
+ },
+ {
+  "id": "02_078",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.516.\n### answer: 52.516"
+ },
+ {
+  "id": "02_079",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_080",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.615.\n### answer: 52.615"
+ },
+ {
+  "id": "02_081",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.615.\n### answer: 52.615"
+ },
+ {
+  "id": "02_082",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_083",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.455.\n### answer: 0.455"
+ },
+ {
+  "id": "02_084",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.39.\n### answer: 52.39"
+ },
+ {
+  "id": "02_085",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.555.\n### answer: 52.555"
+ },
+ {
+  "id": "02_086",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.460.\n### answer: 0.460"
+ },
+ {
+  "id": "02_087",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.466.\n### answer: 0.466"
+ },
+ {
+  "id": "02_088",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_089",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_090",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.456.\n### answer: 0.456"
+ },
+ {
+  "id": "02_091",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.510.\n### answer: 52.510"
+ },
+ {
+  "id": "02_092",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_093",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.515.\n### answer: 52.515"
+ },
+ {
+  "id": "02_094",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.\n### answer: 52"
+ },
+ {
+  "id": "02_095",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.615.\n### answer: 52.615"
+ },
+ {
+  "id": "02_096",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.515.\n### answer: 52.515"
+ },
+ {
+  "id": "02_097",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.43.\n### answer: 52.43"
+ },
+ {
+  "id": "02_098",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_099",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.456.\n### answer: 0.456"
+ }
+]

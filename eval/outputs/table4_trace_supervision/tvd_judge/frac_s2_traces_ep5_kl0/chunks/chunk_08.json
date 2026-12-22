@@ -1,0 +1,502 @@
+[
+ {
+  "id": "08_000",
+  "problem": "3/5-1/4",
+  "response": "First I found a common denominator, which is 20. Then I multiplied across 3 times 4 equals 12 and 5 times 1 equals 5, and 4 times 5 equals 20 and 1 times 4 equals 4. Then I subtracted 12 minus 4 and I got 8 over 20. I divided 8 by 4 to get 2 and divided 20 by 4 to get 5. So I got 2 over 5.\n### answer: 2/5"
+ },
+ {
+  "id": "08_001",
+  "problem": "3/5-1/4",
+  "response": "I found the common denominator, then i subtraced\n### answer: 07/20"
+ },
+ {
+  "id": "08_002",
+  "problem": "3/5-1/4",
+  "response": "I subtracted 3 from 1. I think that was a mistake. Then I subtracted 5 from 4. And so I got 2/3.\n### answer: 2/3"
+ },
+ {
+  "id": "08_003",
+  "problem": "3/5-1/4",
+  "response": "I got the answer 7/20 because I found a common denominator, which is 20, so I turned the 3/5 into 12/20 and the 1/4 into 5/20 and the 12 minus 5 equals 7, and 20 stays the same, so it equals 7/20\n### answer: 7/20"
+ },
+ {
+  "id": "08_004",
+  "problem": "3/5-1/4",
+  "response": "For trial 401, I got 7/20.\n### answer: 7/20"
+ },
+ {
+  "id": "08_005",
+  "problem": "3/5-1/4",
+  "response": "For trial 602, I did subtraction. And if you have common denominators, you just have to subtract across. And um, um, it should've equalled 7/20.\n### answer: 7/20"
+ },
+ {
+  "id": "08_006",
+  "problem": "3/5-1/4",
+  "response": "I found the common denominator which is 20. Then i subtracted across.\n### answer: 7/20"
+ },
+ {
+  "id": "08_007",
+  "problem": "3/5-1/4",
+  "response": "I did 5 minus 4 and got 1 and then 3 minus 1 and got 2. It became an improper fraction so I changed it to a mixed number\n### answer: 2 1/1"
+ },
+ {
+  "id": "08_008",
+  "problem": "3/5-1/4",
+  "response": "I found the LCD and then subtracted and got a whole number\n### answer: 1"
+ },
+ {
+  "id": "08_009",
+  "problem": "3/5-1/4",
+  "response": "Um I can't remember how to do this, but um well you could do the trial on that one\n### answer: 2/4"
+ },
+ {
+  "id": "08_010",
+  "problem": "3/5-1/4",
+  "response": "I subtracted the denominators to get 3 and I subtracted the numerators to get 7\n### answer: 3/7"
+ },
+ {
+  "id": "08_011",
+  "problem": "3/5-1/4",
+  "response": "For trial 601, I found the common denominator. That was 5 times 4 which would be 20. I multiplied 3 by 4 which would be 12 and multiplied 1 by 5 which would be 5. I subtracted 12 from 5 which would be 7, and the denominatior would still be 20.\n### answer: 7/20"
+ },
+ {
+  "id": "08_012",
+  "problem": "3/5-1/4",
+  "response": "I subtracted 3 minus 1 and got 2 and 5 minus 4 to get 1. (Trial 202)\n### answer: 2/1"
+ },
+ {
+  "id": "08_013",
+  "problem": "3/5-1/4",
+  "response": "If you can't solve it, that's alright, I will figure it out tomorrow. I remember I had to find the lowest common denominator which was 20, then I multiplied across and got 60 and 20 and I subtracted to get 40 over 20\n### answer: 40/20"
+ },
+ {
+  "id": "08_014",
+  "problem": "3/5-1/4",
+  "response": "I got 2/3 because I subtracted 1 from 3 and 4 from 5.\n### answer: 2/3"
+ },
+ {
+  "id": "08_015",
+  "problem": "3/5-1/4",
+  "response": "Um, I got that by subtracting across the numerator and the denominator, for one, and also by just checking for common den... sorry, I mean, checking for a greatest common factor and um, changing it to an improper fraction, um, but I don't think that's right.\n### answer: 13/20"
+ },
+ {
+  "id": "08_016",
+  "problem": "3/5-1/4",
+  "response": "I think that's 5 over 12, 12 because I added 3/5 and 1/4\n### answer: 5/12"
+ },
+ {
+  "id": "08_017",
+  "problem": "3/5-1/4",
+  "response": "For trial 602, I subtracted 3 and 1 and got 2 over 5 and 4 which simplified to 2/3.\n### answer: 2/3"
+ },
+ {
+  "id": "08_018",
+  "problem": "3/5-1/4",
+  "response": "Trial 801. I had to get common denominators which would be 20ths, so I had to multiply 5 by 4 to get a common denominator, and then multiply 3 by 4, so it would be 12. And then I did the same thing with the 1, so I multiplied 4 by 5 to get 20ths and then multiplied 1 by 5 to get 5, and then I subtracted to get 7, so it would be 7/20.\n### answer: 7/20"
+ },
+ {
+  "id": "08_019",
+  "problem": "3/5-1/4",
+  "response": "I found the least common denominator which was 20, and then I subtracted 4 from 3 which was 1 and 4 from 5, and got the answer 1/4\n### answer: 1/4"
+ },
+ {
+  "id": "08_020",
+  "problem": "3/5-1/4",
+  "response": "For trial 601, I subtracted 1 from 3 and 4 from 5.\n### answer: 2/1"
+ },
+ {
+  "id": "08_021",
+  "problem": "3/5-1/4",
+  "response": "For trial 601, I had to find the lowest common denominator, and that would be 20. Then, I had to change the numerators in order for the denominator to be 20. So I multiplied 5 times 4 to get 20, and 3 times 4 to get 12. I multiplied 4 times 5 to get 20, and 1 times 5 to get 5. The next step was subtracting the numerators. I did 12-5 to get 7. So I got 7/20.\n### answer: 7/20"
+ },
+ {
+  "id": "08_022",
+  "problem": "3/5-1/4",
+  "response": "I took 20 as the common denominator, subtracted 4 as the numerator, and got 7/20 as an answer.\n### answer: 7/20"
+ },
+ {
+  "id": "08_023",
+  "problem": "3/5-1/4",
+  "response": "I did 12 divided by 5 and got 2 and remainder 2. 3 plus 3 is 6 and then plus 2 is 8. 12 divided by 4 is 3 and 1 plus 1 is 2 and 2 plus 1 is 3. Then 6/12 minus 3/12 is 3/12 and then 3/4\n### answer: 3/4"
+ },
+ {
+  "id": "08_024",
+  "problem": "3/5-1/4",
+  "response": "I found this answer by finding the lowest common denominator, 20, subtracting the numerators, and multiplying the answer by 1/5.\n### answer: 7/20"
+ },
+ {
+  "id": "08_025",
+  "problem": "3/5-1/4",
+  "response": "I got 2/3 because first I changed it to multiplication so 12/20 - 5/20 and then I just subtracted and got 2/3.\n### answer: 2/3"
+ },
+ {
+  "id": "08_026",
+  "problem": "3/5-1/4",
+  "response": "I subtracted 100 plus 5 from 4 to get 96 and 50 plus 1 from 4 to get 51\n### answer: 96/51"
+ },
+ {
+  "id": "08_027",
+  "problem": "3/5-1/4",
+  "response": "I tried making it a multiplication fraction so it would be easier to solve but it wasn't right\n### answer: 4/20"
+ },
+ {
+  "id": "08_028",
+  "problem": "3/5-1/4",
+  "response": "I took 5 minus 4 which gave me 1 and 3 minus 1 which gave me 2\n### answer: 2/1"
+ },
+ {
+  "id": "08_029",
+  "problem": "3/5-1/4",
+  "response": "I first subtracted the numerators to get the numerator for the answer, then I subtracted the denominators to get the answer for the denominator\n### answer: 2/4"
+ },
+ {
+  "id": "08_030",
+  "problem": "3/5-1/4",
+  "response": "I got 2/4 because I subtracted 3 minus 1 and then 5 minus 4\n### answer: 2/4"
+ },
+ {
+  "id": "08_031",
+  "problem": "3/5-1/4",
+  "response": "I just subtracted the bottom numbers and the top numbers.\n### answer: 2/1"
+ },
+ {
+  "id": "08_032",
+  "problem": "3/5-1/4",
+  "response": "I first found the LCM of 4 and 5, which was 20, and then I subtracted 1 from 3 and 4 from 5 and got 2/20.\n### answer: 2/20"
+ },
+ {
+  "id": "08_033",
+  "problem": "3/5-1/4",
+  "response": "I subtracted 3/5 and 1/4 which equals to 2/3\n### answer: 2/3"
+ },
+ {
+  "id": "08_034",
+  "problem": "3/5-1/4",
+  "response": "For trial 501, um...the answer is 7/20 because the denominators were the same so you just did 5 minus 4 and got 1 as the denominator and then for the numerators you'd do 3 minus 1 which would equal 2 and then you'd get 7/20. That was trial 501.\n### answer: 7/20"
+ },
+ {
+  "id": "08_035",
+  "problem": "3/5-1/4",
+  "response": "Well I subtracted the numerators together to get 2, and the denominators together to get 4.\n### answer: 2/4"
+ },
+ {
+  "id": "08_036",
+  "problem": "3/5-1/4",
+  "response": "I subtracted 5 from 4 to get 1 and 3 from 1 to get 2 and that's how I got 2/1\n### answer: 2/1"
+ },
+ {
+  "id": "08_037",
+  "problem": "3/5-1/4",
+  "response": "I found the LCM of 5 and 4, which is 20, and then divided 20 by 5 and got 4, so then I multiplied 4 times 3 which equals 12 and then I did that for 12 and 4 for 4, got 4\n### answer: 1/4"
+ },
+ {
+  "id": "08_038",
+  "problem": "3/5-1/4",
+  "response": "For trial 602, I subtracted the 3 from the 1 and I got 2 and I subtracted 5 from 4 to get 1.\n### answer: 2/1"
+ },
+ {
+  "id": "08_039",
+  "problem": "3/5-1/4",
+  "response": "For trial 602, I made the denominators the same by multiplying the first fraction by 4 and the second fraction by 5 so I can subtract across the top and get an answer of 7/20.\n### answer: 7/20"
+ },
+ {
+  "id": "08_040",
+  "problem": "3/5-1/4",
+  "response": "I subtracted 3/5 and 1/4 and got 2/3\n### answer: 2/3"
+ },
+ {
+  "id": "08_041",
+  "problem": "3/5-1/4",
+  "response": "I found my lowest common denominator which was 20. I subtracted 1 from 3 which equals 2 and then I divided 20 by 5 and 4 and got 4 and 5 and I put that over 20 and I got 12 over 20\n### answer: 12/20"
+ },
+ {
+  "id": "08_042",
+  "problem": "3/5-1/4",
+  "response": "I got 2/3. I subtracted 5 minus 1, or 3 minus 4 and got 2 for the numerator and, you know I think I did the other one wrong. I'm not sure.\n### answer: 2/3"
+ },
+ {
+  "id": "08_043",
+  "problem": "3/5-1/4",
+  "response": "I found the least common multiple which was 20 and multiplied it by 5 and by 4, which was 100. Then I divided 3 by 5 and multiplied it by 4 and got 12 and divided 1 by 4 and multiplied it by 5 and got 5. Then subtracted 5 from 12 and got 7 and kept the bottom number the same.\n### answer: 7/20"
+ },
+ {
+  "id": "08_044",
+  "problem": "3/5-1/4",
+  "response": "I found the lowest common denominator, which would be 20. 3 times 4 equals 12, and 1 times 5 equals 5. 12 minus 5 equals 7, so the answer would be 7/20.\n### answer: 7/20"
+ },
+ {
+  "id": "08_045",
+  "problem": "3/5-1/4",
+  "response": "I got 7/12 by subtracting 1 from 3 to get 2 and 4 from 5 to get 1. I don't know if you can do that to subtract.\n### answer: 7/12"
+ },
+ {
+  "id": "08_046",
+  "problem": "3/5-1/4",
+  "response": "Trial 401 I subtracted 3 minus 1 which is 2 and then 5 minus 4, which is 1 and that equals 2/1\n### answer: 2/1"
+ },
+ {
+  "id": "08_047",
+  "problem": "3/5-1/4",
+  "response": "For trial 402, I minus 1 from 3 to get 2 and I minus 4 from 5 to get 1\n### answer: 2/1"
+ },
+ {
+  "id": "08_048",
+  "problem": "3/5-1/4",
+  "response": "I got 7/20 because 3/5 subtract 1/4 equal 7/20 and you can't simplify that and you have to keep it as a fraction so i just put 7/20 for my answer\n### answer: 7/20"
+ },
+ {
+  "id": "08_049",
+  "problem": "3/5-1/4",
+  "response": "I did 3/5 minus 1/4 and got 2/5. Is this right?\n### answer: 2/5"
+ },
+ {
+  "id": "08_050",
+  "problem": "3/5-1/4",
+  "response": "I changed 5 to 4 because they were 5 pies but 1 pie had a whole piece missing and I took the whole pie away and just had the 4 pieces so I changed the 5 to a 4, and then I changed the 4 to a 5, because you add them together. So I got 7/9\n### answer: 7/9"
+ },
+ {
+  "id": "08_051",
+  "problem": "3/5-1/4",
+  "response": "um, I just went ahead and subtrac3/5 minus 1/4 which was 2/4.\n### answer: 2/4"
+ },
+ {
+  "id": "08_052",
+  "problem": "3/5-1/4",
+  "response": "I subtracted 3 and 1 to get 2 and I subtracted 5 and 4 to get 1.\n### answer: 2/1"
+ },
+ {
+  "id": "08_053",
+  "problem": "3/5-1/4",
+  "response": "I made 3/5 equal 12/20 and 1/4 equal 5/20 and then subtracted 12/20 and 5/20, and got 7/20.\n### answer: 7/20"
+ },
+ {
+  "id": "08_054",
+  "problem": "3/5-1/4",
+  "response": "For trial 601, um, I subtracted 3 and 1 to get 2 for the numerator and I subtracted 5 and 4 and got 1 for the denominator.\n### answer: 2/1"
+ },
+ {
+  "id": "08_055",
+  "problem": "3/5-1/4",
+  "response": "I subtracted the fractions and the answer was 7/20.\n### answer: 7/20"
+ },
+ {
+  "id": "08_056",
+  "problem": "3/5-1/4",
+  "response": "I subtracted 3 minus 1, and 5 minus 4, but I don't think that's right.\n### answer: 2/1"
+ },
+ {
+  "id": "08_057",
+  "problem": "3/5-1/4",
+  "response": " I subtracted 1/4 from 3/5 and got 2/1\n### answer: 2/1"
+ },
+ {
+  "id": "08_058",
+  "problem": "3/5-1/4",
+  "response": "I took 3/5 minus 1/4 and got 2/4, and then i took 2 divided by 2 and got 1 and then I took 4 divided by 2 and got 2 and then I took 1/2\n### answer: 1/2"
+ },
+ {
+  "id": "08_059",
+  "problem": "3/5-1/4",
+  "response": "For trial 701, I subtracted 3/5 minus 1/4 and got 2/5 because I subtracted the numerators, 3 and 1. And I kept the denominators the same.\n### answer: 2/5"
+ },
+ {
+  "id": "08_060",
+  "problem": "3/5-1/4",
+  "response": "Since 5 minus 4 equals 1, and 3 minus 1 equals 2\n### answer: 2/1"
+ },
+ {
+  "id": "08_061",
+  "problem": "3/5-1/4",
+  "response": "I multiplied the denominators and numerators of the first fraction by 4, the second fraction by 5 and then I subtracted the numerators and denominators and got my answer.\n### answer: 7/20"
+ },
+ {
+  "id": "08_062",
+  "problem": "3/5-1/4",
+  "response": "For trial 701, I made the denominators the same and the top number, or the numerator, and then I subtracted. So, I got 7/20.\n### answer: 7/20"
+ },
+ {
+  "id": "08_063",
+  "problem": "3/5-1/4",
+  "response": "I subtracted 5 by 4 and got one, and I subracted 3 by 1 and got 2, 3/5 - 1/4 = 2/1.\n### answer: 2/1"
+ },
+ {
+  "id": "08_064",
+  "problem": "3/5-1/4",
+  "response": "I did 3 minus 1 is 2, 5 minus 4 is 1 and got 2/1\n### answer: 2/1"
+ },
+ {
+  "id": "08_065",
+  "problem": "3/5-1/4",
+  "response": "For trial 701, I subtracted across and got 2/3\n### answer: 2/3"
+ },
+ {
+  "id": "08_066",
+  "problem": "3/5-1/4",
+  "response": "I subtracted 3/5 with 1/4 and I got 2/3. I subtracted 5 by 4 and got 3 and 3 by 1 to get 2.\n### answer: 2/3"
+ },
+ {
+  "id": "08_067",
+  "problem": "3/5-1/4",
+  "response": "Um I thought trial 602 was wrong because when I...um if you subtracted 1 from 3, that would be 2, and if you took 4 away from 5 that would be 1 and 2 over 1 would be 2\n### answer: 2"
+ },
+ {
+  "id": "08_068",
+  "problem": "3/5-1/4",
+  "response": "3/5 minus 1/4 would equal 2/7.\n### answer: 2/7"
+ },
+ {
+  "id": "08_069",
+  "problem": "3/5-1/4",
+  "response": "I tried to figure it out the same way I always have but I messed up when I got to the subtraction, so I don't know what I did wrong.\n### answer: 7/20"
+ },
+ {
+  "id": "08_070",
+  "problem": "3/5-1/4",
+  "response": "I subtracted because it was subtraction, I put in the common denom which was 20 and for the top it was 7 minus 5 to equal 2 and then 2 over 20 which was the simplest form\n### answer: 2/20"
+ },
+ {
+  "id": "08_071",
+  "problem": "3/5-1/4",
+  "response": "Since 3/5 equals 12/20 and 1/4 equals 5/20, I subtracted 5 from 12 which equals 7, so it equals 7/20\n### answer: 7/20"
+ },
+ {
+  "id": "08_072",
+  "problem": "3/5-1/4",
+  "response": "I found the lowest common denominator of 20 and then converted both fractions, 3/5 was 12/20 and 1/4 was 5/20. 12/20 minus 5/20 equals 7/20.\n### answer: 7/20"
+ },
+ {
+  "id": "08_073",
+  "problem": "3/5-1/4",
+  "response": "I subtracted 3 and 1, that would be 2 and 5 and 4, that would be 1.\n### answer: 2/1"
+ },
+ {
+  "id": "08_074",
+  "problem": "3/5-1/4",
+  "response": "For trial 401, I subtracted 3 minus 1 and that equaled 2 over 5 minus 4 which was 1 and I got 2/1.\n### answer: 2/1"
+ },
+ {
+  "id": "08_075",
+  "problem": "3/5-1/4",
+  "response": "I took 3/5 minus 1/4 which equals 7/4\n### answer: 7/4"
+ },
+ {
+  "id": "08_076",
+  "problem": "3/5-1/4",
+  "response": "Um I subtracted 5-4 to get 1 and 3-1 to get 2 so I got 2/1\n### answer: 2/1"
+ },
+ {
+  "id": "08_077",
+  "problem": "3/5-1/4",
+  "response": "For trial 501, I found the common denominator which was 20, then I did 3 times 4, which was 12, minus 1 times 5 which was 5, and my answer was 7/20.\n### answer: 7/20"
+ },
+ {
+  "id": "08_078",
+  "problem": "3/5-1/4",
+  "response": "I made 20 and 4 common denominators and got 7/20. My thinking was that you multiply the 5 by 4 which equals 20 and the 1 by 5 equals 5 and when you subtract 5 from 7, you get 2\n### answer: 7/20"
+ },
+ {
+  "id": "08_079",
+  "problem": "3/5-1/4",
+  "response": "For trial 601, I got 7 over 20 because 3 minus 1 is 2 and 5 minus 4 is 1, and 1/4 would be 4 over 5, and 4 times 5 equals 20.\n### answer: 2/1"
+ },
+ {
+  "id": "08_080",
+  "problem": "3/5-1/4",
+  "response": "I found the common denominator, and then I subtracted 1 from 3 to get my answer.\n### answer: 7/20"
+ },
+ {
+  "id": "08_081",
+  "problem": "3/5-1/4",
+  "response": "I got 2/3 because I took 3/5 minus 1/4 and that equals 2/3\n### answer: 2/3"
+ },
+ {
+  "id": "08_082",
+  "problem": "3/5-1/4",
+  "response": "For trial 401, I got 7/20 because I subtracted 1 from 3 to get 2 and 4 from 5 to get 1.\n### answer: 7/20"
+ },
+ {
+  "id": "08_083",
+  "problem": "3/5-1/4",
+  "response": "First, I got a common denominator. 3/5 and 1/4 don't have a common denominator, so I got 12/20, 5/20, and 7/20.\n### answer: 7/20"
+ },
+ {
+  "id": "08_084",
+  "problem": "3/5-1/4",
+  "response": "I'm subtracting the numerators because I had to have a common denominator and they had the common denominator 20. And I had to bring down my denominator so I kept that constant.\n### answer: 7/20"
+ },
+ {
+  "id": "08_085",
+  "problem": "3/5-1/4",
+  "response": "Um, I found a common denominator and then took out some subtraction, and got 7/20.\n### answer: 7/20"
+ },
+ {
+  "id": "08_086",
+  "problem": "3/5-1/4",
+  "response": "I figured it out because I took 3 minus 1 and 5 minus 4 and I got the answer because I think that you have to do that when you subtract fractions.\n### answer: 2/1"
+ },
+ {
+  "id": "08_087",
+  "problem": "3/5-1/4",
+  "response": "I found my common denominator, which was 20, and then multiplied my numerators by my common denominator's denominator. I subtracted the top numbers, and the bottom stayed the same. Then I turned the improper fraction into a mixed number. I hope this is correct.\n### answer: 1 7/20"
+ },
+ {
+  "id": "08_088",
+  "problem": "3/5-1/4",
+  "response": "Trial 701. Um I did subtraction so I had to find the lowest common denominator which was 20 so I multiplied 3 by 4 and 5 by 1 then I did um I subtracted. And I think that's correct.\n### answer: 7/20"
+ },
+ {
+  "id": "08_089",
+  "problem": "3/5-1/4",
+  "response": "First I got a common denominator (20) and then subtracted the numerators to get 2/20.\n### answer: 2/20"
+ },
+ {
+  "id": "08_090",
+  "problem": "3/5-1/4",
+  "response": "I didn't know how to do this. I was trying to subtract 1 from 3 and that would get me 2, but it wouldn't work because, I don't know. They were fractions so I had to find the lowest common denominator. I couldn't remember it off the top of my head, and I didn't think I could do it in my head.\n### answer: 7/20"
+ },
+ {
+  "id": "08_091",
+  "problem": "3/5-1/4",
+  "response": "I took the least common denominator and got the 20, then 3 times 4 is 12 and 1 times 5 is 5 and then 12 minus 5 is 7 so it equals 7/20.\n### answer: 7/20"
+ },
+ {
+  "id": "08_092",
+  "problem": "3/5-1/4",
+  "response": "I subtracted 3 from 1 and got 2 and I subtracted 5 from 4 and got 1\n### answer: 2/1"
+ },
+ {
+  "id": "08_093",
+  "problem": "3/5-1/4",
+  "response": "And for the second one, I really got lost. I divided and multiplied. You have to have the same denominator to subtract.\n### answer: 88/20"
+ },
+ {
+  "id": "08_094",
+  "problem": "3/5-1/4",
+  "response": "For trial 502, I subtracted the top numbers to get 7 and the bottom numbers to get 20.\n### answer: 7/20"
+ },
+ {
+  "id": "08_095",
+  "problem": "3/5-1/4",
+  "response": "I thought this was 7/9 but I didn't know it was wrong.\n### answer: 7/9"
+ },
+ {
+  "id": "08_096",
+  "problem": "3/5-1/4",
+  "response": "For trial 402, I subtracted 1 from 3 to get 2 and then I subtracted 4 from 5 to get 1.\n### answer: 2/1"
+ },
+ {
+  "id": "08_097",
+  "problem": "3/5-1/4",
+  "response": "My answer is 7/20, because if I multiplied the 3 by 4 and the 5 by 4, the bottom would have a 20 and then if I multiplied the 1 by 5, the 1 would have a 5, then it would be 5 minus 4 equals 1 and 20 minus 0 equals 20.\n### answer: 7/20"
+ },
+ {
+  "id": "08_098",
+  "problem": "3/5-1/4",
+  "response": "I got the common denominator 20 and then I did subtraction 3/5 which is 3/5-1/4 which is 2/20 and then you simplify that and you get 1/10.\n### answer: 1/10"
+ },
+ {
+  "id": "08_099",
+  "problem": "3/5-1/4",
+  "response": "Um...I tried to subtract 1 from 3 and it wasn't quite enough.\n### answer: 2/5"
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "id": "11_000",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_001",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I dropped the decimals, did 23 + 561 = 584, and kept the decimal 2 places from the right, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_002",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1, 6 + 0 = 6, 5 + 0 = 5, and 2 + 0 = 2. I brought the decimal straight down, so I get 25.61.\n### answer: 25.61"
+ },
+ {
+  "id": "11_003",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_004",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (23.00 and 5.61) and added right to left: 0 + 0 = 0, 0 + 3 = 3, 5 + 2 = 7, and 2 + 5 = 7. I brought the decimal straight down, so I get 77.30.\n### answer: 77.30"
+ },
+ {
+  "id": "11_005",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23) and added right to left: 1 + 3 = 4, 6 + 2 = 8, and 5 + 2 = 7. I brought the decimal straight down, so I get 7.84.\n### answer: 7.84"
+ },
+ {
+  "id": "11_006",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (23.00 and 5.61) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 3 + 5 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_007",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (5.61 and 23) and added right to left: 1 + 3 = 4, 6 + 2 = 8, and 5 + 0 = 5. I brought the decimal straight down, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_008",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (23.00 above 5.61) and added right to left: 0 + 1 = 1, 3 + 6 = 9, 2 + 5 = 7, and brought down 2 and 5. I brought the decimal straight down, so I get 27.91.\n### answer: 27.91"
+ },
+ {
+  "id": "11_009",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added: 5 + 3 = 8, 6 + 2 = 8, 1 + 0 = 1, and brought down the 5. I brought the decimal straight down, so I get 58.1.\n### answer: 58.1"
+ },
+ {
+  "id": "11_010",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_011",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 0 + 1 = 1, 3 + 6 = 9, 2 + 5 = 7, and 2 + 0 = 2. I brought the decimal straight down, so I get 27.91.\n### answer: 27.91"
+ },
+ {
+  "id": "11_012",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_013",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I did this in my head. I did 2 + 3 = 5 and 5.61 + .00 = 5.61, then I brought the 5 straight down, so I get 5.561.\n### answer: 5.561"
+ },
+ {
+  "id": "11_014",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23) and added right to left: I brought down 1, did 6 + 3 = 9, and brought down 5. I brought the decimal straight down, so I get 5.91.\n### answer: 5.91"
+ },
+ {
+  "id": "11_015",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.) by putting 23.00 below 5.61. I added right to left: 1 + 0 = 1, 6 + 0 = 6, and 5 + 3 = 8. I brought the decimal straight down, so I get 8.61.\n### answer: 8.61"
+ },
+ {
+  "id": "11_016",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_017",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_018",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_019",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 0, 1, 6 + 3 = 9, and 2 + 5 = 7. I brought the decimal straight down, so I get 79.1.\n### answer: 79.1"
+ },
+ {
+  "id": "11_020",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I did this in my head by keeping the decimal point fixed and adding 561 + 23. I counted 23 and put down 561, so I get 584. I put the decimal point where it was, so I get 584.\n### answer: 584"
+ },
+ {
+  "id": "11_021",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and brought down the 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_022",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_023",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23) and added right to left: 1 + 0 = 1, 6 + 3 = 9, and 5 + 2 = 7. I brought the decimal straight down, so I get 7.91.\n### answer: 7.91"
+ },
+ {
+  "id": "11_024",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (5.61 and 23) and added right to left: 1 + 3 = 4, 6 + 2 = 8, and 5 + 0 = 5. I brought the decimal straight down, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_025",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (23.00 and 05.61) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 3 + 2 = 5, and 2 + 0 = 2. I brought the decimal straight down, so I get 25.61.\n### answer: 25.61"
+ },
+ {
+  "id": "11_026",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1, 6 + 3 = 9, 5 + 2 = 7, and 5 + 0 = 5. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_027",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_028",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I dropped the decimals and did 23 + 561: I brought down 1, then 3 + 6 = 9, and 5 + 2 = 7. I brought the decimal straight down, so I get 79.1.\n### answer: 79.1"
+ },
+ {
+  "id": "11_029",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23) and added right to left: 1 + 3 = 4, 6 + 2 = 8, and brought down 5. I brought the decimal straight down, so I get 58.4.\n### answer: 58.4"
+ },
+ {
+  "id": "11_030",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_031",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I did this in my head by writing 5.61 + 23 and adding right to left: 1 + 3 = 4, 6 + 2 = 8, and 5 + 0 = 5. I brought the decimal straight down, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_032",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I did this in my head: 5 + 23 = 28 and .61 stays the same, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_033",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and brought down 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_034",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_035",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I did this in my head. I added 5 + 23 = 28 and 0.61, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_036",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_037",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_038",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I did this in my head by keeping the decimal point fixed and adding 561 + 23. I added 561 + 20 = 581 and then added 581 + 3 = 584. I kept the decimal point where it was, so I get 584.\n### answer: 584"
+ },
+ {
+  "id": "11_039",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I did this in my head by first adding 20 (to get 25.61) and then 3 (to get 28.61). I kept the .61 and added 28 + 5 = 33, so I get 33.61.\n### answer: 33.61"
+ },
+ {
+  "id": "11_040",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I did this in my head: I added 5 and 23 and kept the decimal, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_041",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_042",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and brought down the 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_043",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (23.00 and 5.61) and added right to left: 0 + 1 = 1, 3 + 6 = 9, 2 + 5 = 7, and brought down 2. I brought the decimal straight down, so I get 27.91.\n### answer: 27.91"
+ },
+ {
+  "id": "11_044",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_045",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (5.61 and 23) and added right to left: 1 + 3 = 4, 6 + 2 = 8, and brought down the 5. I brought the decimal straight down, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_046",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_047",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 3 + 5 = 8, and brought down 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_048",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23) and added right to left: 1 + 0 = 1, 6 + 3 = 9, and 5 + 2 = 7. I brought the decimal straight down, so I get 7.91.\n### answer: 7.91"
+ },
+ {
+  "id": "11_049",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) by putting a 0 after 23, then added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_050",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (5.61 and 23) and added right to left: 1 + 3 = 4, 6 + 2 = 8, and 5 + 0 = 5. I brought the decimal straight down, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_051",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_052",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 3 = 9, 5 + 2 = 7, and brought down the 5. I brought the decimal straight down, so I get 28.71.\n### answer: 28.71"
+ },
+ {
+  "id": "11_053",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_054",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23) by putting 23 to the left of 5.61: 23 5.61. I added 3 + 5 = 8, 6 + 2 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.81.\n### answer: 28.81"
+ },
+ {
+  "id": "11_055",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (23.00 and 05.61) and added right to left: 0 + 1 = 1, 0 + 6 = 6, 3 + 5 = 8, and 2 + 0 = 2. I counted 2 places after the decimal, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_056",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (23.00 and 5.61) and added right to left: 1, 6 + 0 = 6, 3 + 0 = 3, and 2 + 5 = 7. I brought the decimal straight down, so I get 73.61.\n### answer: 73.61"
+ },
+ {
+  "id": "11_057",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00), multiplied by 161 (getting 80, 960, 5600, and 23000), added 23000 + 5600 + 960 + 80 = 29640, and put the decimal point after the 2, so I get 29.64.\n### answer: 29.64"
+ },
+ {
+  "id": "11_058",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (23 and 5.61) and added right to left: 1 + 3 = 4, 6 + 2 = 8, and brought down 5. I brought the decimal straight down, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_059",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I dropped the decimals, lined up the digits (023 and 561) by place value (ones, tens, and hundreds), and added right to left: 1 + 3 = 4, 6 + 2 = 8, and 5 + 0 = 5. I counted 2 places after the decimal, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_060",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up 5.61 and 23 on the right and added right to left: 1 + 3 = 4, 6 + 2 = 8, and 5 + 0 = 5. I brought the decimal straight down, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_061",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23) and added right to left: 1 + 3 = 4, 6 + 2 = 8, and 5 + 2 = 7. I brought the decimal straight down, so I get 7.84.\n### answer: 7.84"
+ },
+ {
+  "id": "11_062",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (23.00 and 05.61) and added right to left: 0 + 1 = 1, 0 + 6 = 6, 3 + 5 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_063",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_064",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_065",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I did this in my head: I took 5 + 23 = 28, then added .6 and .1 to get .7, and kept the 6 to get 6. I put the 28 on the left and the 6.7 on the right, so I get 28.67.\n### answer: 28.67"
+ },
+ {
+  "id": "11_066",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points by writing 23.00 and 5.61. I added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_067",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up 5.61 and 23 on the right and added right to left: 1 + 3 = 4, 6 + 2 = 8, and brought down 5. I brought the decimal straight down, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_068",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_069",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (23.00 and 05.61) and added right to left: 1, 6 + 0 = 6, 3 + 2 = 5, and 5 + 2 = 7. I brought the decimal straight down, so I get 27.61.\n### answer: 27.61"
+ },
+ {
+  "id": "11_070",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23) and added right to left: 1, 6 + 3 = 9, and 5 + 2 = 7. I brought the decimal straight down, so I get 7.91.\n### answer: 7.91"
+ },
+ {
+  "id": "11_071",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: brought down 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 5 = 7. I brought the decimal straight down, so I get 78.61.\n### answer: 78.61"
+ },
+ {
+  "id": "11_072",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1, 6 + 3 = 9, 5 + 2 = 7, and brought down the 2. I brought the decimal straight down, so I get 27.61.\n### answer: 27.61"
+ },
+ {
+  "id": "11_073",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_074",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (23.00) and added right to left: 0 + 1 = 1, 0 + 6 = 6, 3 + 5 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_075",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 0 + 1 = 1, 0 + 6 = 6, 3 + 5 = 8, and brought down 2 and 5 to get 25.81.\n### answer: 25.81"
+ },
+ {
+  "id": "11_076",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (23.00 and 5.61) and added right to left: 0 + 1 = 1, 0 + 6 = 6, 3 + 5 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_077",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (23.00 above 5.61) and added right to left: 0 + 1 = 1, 0 + 6 = 6, 3 + 5 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_078",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_079",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (23.00 and 5.61) and added right to left: 1, 6 + 3 = 9, 2 + 5 = 7, and 2 + 0 = 2. I brought the decimal straight down, so I get 27.91.\n### answer: 27.91"
+ },
+ {
+  "id": "11_080",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 5 = 7. I brought the decimal straight down, so I get 78.61.\n### answer: 78.61"
+ },
+ {
+  "id": "11_081",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_082",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I did this in my head: I added 5 and 23 and kept the decimal, so I get 5.23.\n### answer: 5.23"
+ },
+ {
+  "id": "11_083",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: I brought down 1, 6 + 0 = 6, 5 + 3 = 8, and brought down 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_084",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_085",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 3 + 5 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_086",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23) and added right to left: 1 + 3 = 4, 6 + 2 = 8, and 5 + 2 = 7. I brought the decimal straight down, so I get 78.4.\n### answer: 78.4"
+ },
+ {
+  "id": "11_087",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I dropped the decimals and lined up 561 and 23 on the right. I did 23 \u00d7 1 = 3, 23 \u00d7 6 = 18, and 23 \u00d7 5 = 105. I put 3 and 8 in a row, left a space, then put 5 and 0. I added 3 + 0 = 3, 8 + 0 = 8, 5 + 1 = 6, and 1 + 0 = 1. I counted 2 digits after the decimal and moved it 2 places left, so I get 1.68.\n### answer: 1.68"
+ },
+ {
+  "id": "11_088",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I dropped the decimals, lined up 561 and 23 on the right, and added: 1 + 3 = 4, 6 + 2 = 8, and brought down 5. I brought the decimal straight down, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_089",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (5.61 and 23) and added right to left: I got 1, 6 + 3 = 9, and 5 + 2 = 7. I brought the decimal straight down, so I get 7.91.\n### answer: 7.91"
+ },
+ {
+  "id": "11_090",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I did this in my head by first adding 20 + 5 = 25, then adding 60 + 3 = 93, and finally 25 + 93 = 118. I kept the decimal point after 1, so I get 118.01.\n### answer: 118.01"
+ },
+ {
+  "id": "11_091",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and brought down the 2 and 5. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_092",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and brought down 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_093",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (5.61 and 23) and added right to left: 1 + 3 = 4, 6 + 2 = 8, and brought down 5. I brought the decimal straight down, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_094",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I did this in my head. I put 5.61 and 23 underneath each other (ignoring the decimal) and added right to left: I brought down 1, 6 + 3 = 9, 5 + 2 = 7, and brought down the 5. I brought the decimal straight down, so I get 57.91.\n### answer: 57.91"
+ },
+ {
+  "id": "11_095",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (23.00 and 5.61) and added right to left: 0 + 0 = 0, 0 + 1 = 1, 3 + 6 = 9, and 5 + 2 = 7. I brought the decimal straight down, so I get 79.10. I dropped the trailing 0, so I get 79.1.\n### answer: 79.1"
+ },
+ {
+  "id": "11_096",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 0 + 1 = 1, 6 + 3 = 9, 2 + 5 = 7, and brought down 5. I brought the decimal straight down, so I get 57.91.\n### answer: 57.91"
+ },
+ {
+  "id": "11_097",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_098",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_099",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I did this in my head. I added 5 + 23 = 28 and 60 + 1 = 61. I put the numbers together, so I get 28.61.\n### answer: 28.61"
+ }
+]

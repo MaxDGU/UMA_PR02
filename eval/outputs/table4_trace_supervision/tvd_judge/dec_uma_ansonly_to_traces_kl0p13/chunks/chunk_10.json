@@ -1,0 +1,602 @@
+[
+ {
+  "id": "10_000",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31.0 and 3.20 and multiplied: 1.060 and 6.200 then put 106.0300 (3.2000010 * 0.300000) 12.00000000 and 620000. I 22.00030000 and 220.00000000 (63000000.0000000022), 100. 0000.000200000002300. I added the 4 digits 2.202200 and 6.2222000022022. I 22022200 and 2.222200002202 (3.02000002220.20200220022.0020022. I 2.222202222222.00220020220022200.200202. I 22222222022.0200222202220022. I 222222222222. I brought 42.000000002222222202222222.0022002222220"
+ },
+ {
+  "id": "10_001",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_002",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_003",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I 31.0: 31.0 * 2.100. I 100.000 and 31.000. I 1.00000. I 0290000. I 0000.000. I 000.000. I 1.00000. I 000.000. I 310000.00000. I 1.00000.00000. I 0000.00000. I 000.00000. I 00.00000.00000. I 1.00000. I 000000.00000. I 0.00000. I 310000.00000. I 000000.00000. I 00.00000. I 0. I 310.000. I 0.00000. I 31.00000. I 100.00000.00000. I 00.00000.00000. I 0.00000. I 000.00000. I 00000.00000. I 1. I 2. I 3100.00000. I 0. I 0. I"
+ },
+ {
+  "id": "10_004",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_005",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_006",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I dropped the decimals and 31. I moved the 1.0200 right 200, did 100 * 0200.00 to get 202.00, and 31.00000 to get 310.00. I 21.0000 to 1.0200, then 21.0000 to 21.00000. I multiplied 31 * 100.000000 by 30.00000002000. I added 3100.00020000 + 3100.0000009393000 + 2. I 21.0000000093939. I added 3100.00000094 + 3100. I moved the decimal 2.04000.0002098. I brought 2.002008 down 22098, 20.0020000021009800020002098000021098. I left 220.00000000219098. I counted 2 digits after 4.0000000098, so I get 3. I 2.040000020980008. I brought 2.020000009"
+ },
+ {
+  "id": "10_007",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_008",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_009",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I. (3.1252)2. (1.02524) = 0.825280. G0.25. (3.125280 + 2.125240 = 5.350450. If 1.525280 is 1800,0, 0.000001190460, and 0.00000001190480, and 0.00000001190408, I add 1800 + 4.350480: 5 + 4.350480 = 4.3558, 0.580 + 4.350280 = 4.935280, and 0.800 + 0.400280 = 4.835280. I 200280. Then I 4, 1902.80, 160280, 1600280, and 1600480. I 280 + 0.400280: 0 + 280 = 280. 200280 + 10.00280 = 1800280, 0 + 0.400280 = 0.825280. I get 280.0280280028028"
+ },
+ {
+  "id": "10_010",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_011",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_012",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_013",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_014",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_015",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 and multiplied: 99.2 + 3.2 = 102.4. I 3.23 and 2.940. Then I wrote 31.000 and 32.330 with a 0. I did 3.2330 + 0.02000 = 3.2530, and 10.0000 + 0.03900 = 10.03900. I 000.0323300 = 00.0323300, so I got 3.23300.\n### answer: 3.23300"
+ },
+ {
+  "id": "10_016",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_017",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up the 31.0 and 3.2 on the right. I 64 * 31.0 64.0. I did 3.20 and 1.0 * 3.2000, then placed 0.64. I 210.00.24000 + 0.240000 = 24. I 0.24000 and 0.640000 from the 64.00000000000. I kept 024.000000000000000 and 24.0000 and 0.240000000000000000240000000. I 24. I 2.40000 + 2400.0000240000. I 2.400000000 + 240000. I 24.00000 + 2400000. I 2.400000 + 0.2400000000240000000. I 2.40000 + 0.24000000000024000 + 0.024000000000.24000 + 0.02400000000 + 0.024000 + 24. I "
+ },
+ {
+  "id": "10_018",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_019",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I 83 * 31.0 = 2.542; 2. I added 31.042 and 2. I moved the 2.1042 2 places and 31.442 + 2.1042 = 31.546. I 595.94296593000000236491. I dropped 0.236491 and 465062. I did 22.0423649260. Then I 220.236492686464284280280280. I added 0.280280284284228422842802842842280284. I 284.236483712623. I 280.236483712649495760. I 280.23648371264. I 2802.848371284236494. I 28.042364949576012649. I 28.02842842. I 280.2364902. I 2802.8428034028. I 2802.8428428428. I"
+ },
+ {
+  "id": "10_020",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I dropped the decimals and 31.0 * 31.0000. I multiplied 310.000 by 310.000 to get 960.0000, then by 310.00000 to get 96000.000. I 3.1000 by 3.10000 to get 31.0000000000310. I 0.310000 by 3.1000000000000310.0000310.0000000310. I 0310.000000310.0310000310.031000310.031000310.00031310.03131003100.0313100310.0313100313.100031310.031331000031310.00031310.0313100310 + 31310.00000031310.0003131000031310 + 31310 + 3131000003131000031310 + 31310 + 313100000"
+ },
+ {
+  "id": "10_021",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_022",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_023",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_024",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I added the decimal places: 31 + 3 = 34. I brought the decimal straight 31.2. I put 31 down 2 places (310.0), 34 down 2 places (340.0), and 2 right 2. I 2. I 2 + 1 = 310.0. I 3. I 310. I 310. I 0.8. I 1 + 310 = 319. I 319 + 310.0 = 349. I 2 + 1 = 3, 2 + 3.0 = 5, and 2 + 1.0 = 3. I 1. I 2. I 2. I 1. I 2, 2 + 1 + 310.0 = 319.0. I 3. I 2. I 2 + 310.0 = 3.102. I 6.9 = 6.2 + 6.902. I 6 + 9. I 6, 8 + 9.2 = 17. I 8.902.9. I 17 + 60. I3 + 9.2 = 36. I 36 + 6.2 + 2.992 = 3.027. I 299.2. I 299.2 + 299.2 = 299.4. I 2.992. I 299.4 + 2.992"
+ },
+ {
+  "id": "10_025",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_026",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_027",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I 2.023.\n### answer: 2.023"
+ },
+ {
+  "id": "10_028",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_029",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_030",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31.0 and 3.20 on the right. I 6 * 31 = 186.0 and 2 * 3.20 = 6.40. 0.8200 and 12.0000. I 1.0000 (64.0000) 1, 2, 3, and 6 to 60,0. I 1.000000 after 80. I 3 * 3.200000 (I 80 0.0000100 = 0.080000, 80.00002, and 8.000008) by 1.600000000000. I 1.200000 and 1.600000000000 by 1.6.0000 (I 48.0000, 48.00002, and 48.000000000024. 0.000000008000. I 0.0000008000 and 0.0000000080000. I put 0.080000000000000000000000240.08000000200000. I 0.000000800000 and 0."
+ },
+ {
+  "id": "10_031",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_032",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_033",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_034",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_035",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_036",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up the 31.0 and 3.2 on the right. I 64 * 40. I 64 * 2.010. I added 41.0 + 3.2 = 44.0 and 201.0. I 2100.2 I shifted 2 left 1.21.20024.0. I 41 + 210 = 221.200. I 65.000240 = 65.0002402. I 320.0000240240 = 22.4024.00. I 4000.002402400 = 200.00240. I 24.002402402402400.888 = 0. I 0.888. I 1 + 1 = 2. I 0.888 = 220.00024. I 0.888240. I 1.2120240 = 0.240024020. I 0020.002024024. I 0020240. I 0.0202402. I 0.0220200020. I 0020.0202400200.20240200.0202402402"
+ },
+ {
+  "id": "10_037",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_038",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_039",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_040",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_041",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I 31.0.2. I. I 3.10.2. I. 2.40.2. I. 6.4002.2.3. The decimal is 2.3000.\n### answer: 2.3000"
+ },
+ {
+  "id": "10_042",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I.68 multiplied by 10.0 to 2.31488.\n### answer: 2.31488"
+ },
+ {
+  "id": "10_043",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_044",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I.6 (31.0 * 2.0) = 62.0; next digit 0 = 0. Once I 31.00 I added right to left: 2.00 + 12.00 = 14.00.6200. The 6200.6200 are 62.0000 and 14.0000. (6 + 2.0000) I moved 14 to 2 decimal places to get 28.0000. I 620.00000020000000002800000028000000.02800000 + 0.02800028000 + 0.0280002800 + 0.028000280.02800028.028.0000200000200 + 0.02000020 + 0.02000020 + 0.0200000 + 0.002000020 + 0.0020000.20000028.200020.028000200 + 0.02000020 + 0.0200202.20002020.0200200 + 0.0200202.2"
+ },
+ {
+  "id": "10_045",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_046",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_047",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined 31.0 and 3.2: 0.31 * 0.31 by 0.310. I did 31 * 100.00 and 310.00, then I did 31.0 * 0.3100. I 0.3103100. I added 310.3103100 by 0.310310 + 3.1000. I 0.310313100.3103131000.210310 + 3.100000. I 0.31031000. I 0.3103100000. I 0.310310000000. I 3.100000000000. I 0.310310000000000. I 0.31000000. I 0.310000. I 0.3100. I 0.310. I 0.3100000000000001000. I 0.310. I 0.0000000000310. I 0.000000000031.0000000000010. I 0.310000. I 0.0031000"
+ },
+ {
+  "id": "10_048",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_049",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_050",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_051",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_052",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I, 31 * 200 = 6200, and 31 * 4 = 124. For 2.8, I 3.14 and 6200. I added 0 + 3.200 for 2.8000, then 62.000 and 2.8. I 10.0 + 62.0000. I 2.8000 and 28.00000 to 62.000000. I 2.800 and 6.200000 to 062.80000. I 28.00000 and 62.800000 to 2.880000. I 2.88000 and 6.28000 to 1.88000000. I 2.880000 and 6.280000000000000000000000000000000000000000000000000000000000000000000. I 28.800000000000000000000000000000000000. I 2.880000000000000000000000. I 28.800"
+ },
+ {
+  "id": "10_053",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I 31.0 = 99.2. I 31.000.2 = 62.000.2 + 32.000 = 99200.2 + 32920 + 310000 = 310.2 + 310.3 + 290.000 = 39202.2. I 61.0002.2 = 1.24000 + 2.29000 = 2.29020 + 2 + 290 = 290.000. I 3.920202.000022 = 2.292000 + 0.292020 + 290 = 292.00022.29202.2 = 2.29200 + 2 + 292 = 0.292022.2.292.2920 = 0.0202200 + 2 + 2.92000 + 002.09000 = 0.010.000222.2020.0020020 + 0.0020000 + 0 + 0.0020292.9 = 2.92292.9.2022 + 0.20292.0 + 0.0029000 + 0.0"
+ },
+ {
+  "id": "10_054",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined 31.0 and 3.2 2, and 0 (5.2). I multiplied 31.0 by 31.0 and 2.0.8: 10 * 31.0 = 3.180.\n### answer: 3.180"
+ },
+ {
+  "id": "10_055",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined 31.0 and 3.20 above the 31.0 (0.3102). I turned the decimals 0.31020 and 0.3102 into 310.020.20. I20 = 2.020 and 0.202000.20. I added 0.3102020 + 20.6894020.2022.020220.00222.02029.80200.0220.2200202.02202.0022 = 22.00020200.22200.0029800.002220298.298.2989829802.2980.02299000287.29800028729.90290028.298028298029428.00002893280.299029829829902.0298029902.00028990287.898294.31030299.9802878992.8920299996302999.9802920000289900028"
+ },
+ {
+  "id": "10_056",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I28 + 31.0 = 39.0. I shifted the 31.0 310 left 2 places, so I get 310.0. I added 310.0 + 310.00 = 390.00.\n### answer: 390.00"
+ },
+ {
+  "id": "10_057",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_058",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_059",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_060",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I2 + 31 * 31.0 = 32 + 2.0 = 4.0. I1 + 3.10 = 3.20. I4 + 3.10 = 4.00. By 4 I did 31.00, 3.00, and 2.000. I brought the 40.00 over 310.000 (260 + 2600 = 2.620,0.3600 and 3.2000. My answer is 30.600.\n### answer: 30.600"
+ },
+ {
+  "id": "10_061",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_062",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I 31.0 and 31*2.2.222.225. I shifted 31.000222225. I 2 2.0932 and 22.22225 to 4 (3.1092250).2222225 + 2.222225 = 2.245002558225. I 5 + 4 = 9.145822502.00001259. I 2 9.9992225925. I 2.2292934095.73929357811.6292505522222250000489.000000028000222949882220. I 4.800000222949002229490022294900222949.73581354505482229495.22222222598222284822222222259822949. I 0820. I 8.8282222949 + 29000022294988222229499.49995422229"
+ },
+ {
+  "id": "10_063",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_064",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_065",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31.0 and 3.200 and 0.26000. I put down 0.83200, 0.310000, and 0.150000, and 0.03120000. I did 0031200039.0000060 * 290000.006000, 0031.006000, 003100.0600, and 003100. I added 00312000.0200000 to 00310000.120000, 0031000.020000, and 003100000. I did 00310000.02000000 to 00310000.006000, and 00.310000 to 00.31000. I put down 00.31000000200000, 00.31000000000000, 00.31000, 00.3100, and 00.31. I put a 00200.020000 and 00200.000000 after the decimal, so I get 00.312000.\n"
+ },
+ {
+  "id": "10_066",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_067",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_068",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_069",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_070",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_071",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_072",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_073",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_074",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_075",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I dropped 31.0 to 31 * 3 and 1.0928 + 1.0928 = 2.1046. I put 2.1046 and 31000.310380009.210000284000928400092840.284000928402840.0000009284028409.000928402.84009284000092.840000284000000002.93868461000092.840002849284002849284002849284.284000284928.00028492.84028492.000284928.000284928.00028492.8492840002.0092849284928492.849284928492.849284928492.84928492849284.284928492.8492849284928492.84928492849284"
+ },
+ {
+  "id": "10_076",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I dropped 31.0 to 3.20 and 2 * 10: 2.000 (3200). I put 4 right to 2.000 and 10. I 000.320. I 0.60000 30.0000. I 0.0000000019.0000090.00000 I 0.00090.000000900.090900.0000000090000. I 0.0000990000000000090900. I 0.00900000000009090.00900900. I 0.0909.009000000909.000009090. I 0.090900000000009090. I 0.009090009090.09000000009090. I 0.009000909. I 0.00900009090.0909000000090900. I 0.090900009090.0909. I 0.0909000090. I 0.0909"
+ },
+ {
+  "id": "10_077",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_078",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_079",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_080",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_081",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_082",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_083",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31.0 and 3.200 and multiplied by 3.200. I put 0.003200, 0.0032000, and 0.00000002000 on the right, and 0.00320000, 0.0000000600, and 0.0000000100. I 3.200000000001600.0000000032000. I left 003200 and 00.000001280000.0001600. I 0.0000008000000080000000800. I did 0000000016000000016800000.080000008. I 0.0800000000880000. I put 0.0000008000000008800000.880000. I 000000880000.880000. I 00000880.880000.880000. I put 000000000000088888.880000.88000"
+ },
+ {
+  "id": "10_084",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_085",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_086",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_087",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I 31 by 31.2 to get 96.2 and 2. I added 96.2 + 2. I got 98.2.\n### answer: 98.2"
+ },
+ {
+  "id": "10_088",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_089",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_090",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_091",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_092",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_093",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_094",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I831.5 + 310 = 381.5. 120 + 3.1 = 123.1, 291.0 + 3.1 = 294.1, 4.0 + 2.941 = 2.981, and 1 + 0.1 = 1.0. It is 2.981.\n### answer: 2.981"
+ },
+ {
+  "id": "10_095",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_096",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_097",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 on the right and multiplied: 31 * 1.0 = 31.0 and 3.200. I 0.000, 19 * 0 = 00, 9 * 8. I moved 31.00000 left 2 places, 1.00000 left 1 place, 0.00000 left 0.00000 left, and 31.0000 left 3.10000. I brought 31.0000000310.0000000 right down 31.000031. I added 1.0000000000310.000000000000029 + 31.0000000290.0002902900003800000290.000290.29 + 0.0002802900290.000039 + 29.00000000290280.2900000390280.0002802.900000000313 + 310.2900310.2900031328000.313280 + 310.29000313280 + 310"
+ },
+ {
+  "id": "10_098",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_099",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ }
+]

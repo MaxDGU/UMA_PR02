@@ -1,0 +1,602 @@
+[
+ {
+  "id": "10_000",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_001",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992. I put the dot where it seems to go, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_002",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_003",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_004",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 125. I count 1 place after the dots, so 12.5.\n### answer: 12.5"
+ },
+ {
+  "id": "10_005",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 125. I count 1 place after the dots, so 12.5.\n### answer: 12.5"
+ },
+ {
+  "id": "10_006",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_007",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_008",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_009",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_010",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 125. I count 1 place after the dots, so 12.5.\n### answer: 12.5"
+ },
+ {
+  "id": "10_011",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.3.\n### answer: 99.3"
+ },
+ {
+  "id": "10_012",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 10.0.\n### answer: 10.0"
+ },
+ {
+  "id": "10_013",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_014",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_015",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_016",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.3.\n### answer: 99.3"
+ },
+ {
+  "id": "10_017",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I put the dot where it seems to go, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_018",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 993.0.\n### answer: 993.0"
+ },
+ {
+  "id": "10_019",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.3.\n### answer: 99.3"
+ },
+ {
+  "id": "10_020",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_021",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.3.\n### answer: 99.3"
+ },
+ {
+  "id": "10_022",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_023",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_024",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_025",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_026",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I put the dot where it seems to go, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_027",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992. I put the dot where it seems to go, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_028",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.3.\n### answer: 99.3"
+ },
+ {
+  "id": "10_029",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_030",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_031",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 993. I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_032",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.3.\n### answer: 99.3"
+ },
+ {
+  "id": "10_033",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992. I put the dot where it seems to go, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_034",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 24.5.\n### answer: 24.5"
+ },
+ {
+  "id": "10_035",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_036",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 135. I count 1 place after the dots, so 13.5.\n### answer: 13.5"
+ },
+ {
+  "id": "10_037",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.3.\n### answer: 99.3"
+ },
+ {
+  "id": "10_038",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_039",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 310.\n### answer: 310"
+ },
+ {
+  "id": "10_040",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.3.\n### answer: 99.3"
+ },
+ {
+  "id": "10_041",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_042",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_043",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 0.964.\n### answer: 0.964"
+ },
+ {
+  "id": "10_044",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_045",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 0.094.\n### answer: 0.094"
+ },
+ {
+  "id": "10_046",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 0.992.\n### answer: 0.992"
+ },
+ {
+  "id": "10_047",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_048",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992. I put the dot where it seems to go, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_049",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 993.\n### answer: 993"
+ },
+ {
+  "id": "10_050",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.3.\n### answer: 99.3"
+ },
+ {
+  "id": "10_051",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_052",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_053",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I put the dot where it seems to go, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_054",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_055",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_056",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_057",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_058",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 2.000. I think I did it correctly.\n### answer: 2.000"
+ },
+ {
+  "id": "10_059",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_060",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 103. I put the dot where it seems to go, so 1.03.\n### answer: 1.03"
+ },
+ {
+  "id": "10_061",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 2.942.\n### answer: 2.942"
+ },
+ {
+  "id": "10_062",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 1003. I put the dot where it seems to go, so 1.003.\n### answer: 1.003"
+ },
+ {
+  "id": "10_063",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 992.\n### answer: 992"
+ },
+ {
+  "id": "10_064",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.3.\n### answer: 99.3"
+ },
+ {
+  "id": "10_065",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I put the dot where it seems to go, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_066",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 9.94.\n### answer: 9.94"
+ },
+ {
+  "id": "10_067",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.3.\n### answer: 99.3"
+ },
+ {
+  "id": "10_068",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_069",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 2.31.\n### answer: 2.31"
+ },
+ {
+  "id": "10_070",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 993.0.\n### answer: 993.0"
+ },
+ {
+  "id": "10_071",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 163. I put the dot where it seems to go, so 1.63.\n### answer: 1.63"
+ },
+ {
+  "id": "10_072",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.\n### answer: 99"
+ },
+ {
+  "id": "10_073",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.3.\n### answer: 99.3"
+ },
+ {
+  "id": "10_074",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.3.\n### answer: 99.3"
+ },
+ {
+  "id": "10_075",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_076",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 146. I count 1 place after the dots, so 14.6.\n### answer: 14.6"
+ },
+ {
+  "id": "10_077",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_078",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_079",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_080",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 68.3.\n### answer: 68.3"
+ },
+ {
+  "id": "10_081",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_082",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.3.\n### answer: 99.3"
+ },
+ {
+  "id": "10_083",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I put the dot where it seems to go, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_084",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_085",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.3.\n### answer: 99.3"
+ },
+ {
+  "id": "10_086",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992. I put the dot where it seems to go, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_087",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_088",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.3.\n### answer: 99.3"
+ },
+ {
+  "id": "10_089",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992. I put the dot where it seems to go, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_090",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_091",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_092",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992. I put the dot where it seems to go, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_093",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 10.07.\n### answer: 10.07"
+ },
+ {
+  "id": "10_094",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 383.\n### answer: 383"
+ },
+ {
+  "id": "10_095",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_096",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 125. I count 1 place after the dots, so 12.5.\n### answer: 12.5"
+ },
+ {
+  "id": "10_097",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_098",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 100.\n### answer: 100"
+ },
+ {
+  "id": "10_099",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ }
+]

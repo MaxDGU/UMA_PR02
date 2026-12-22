@@ -1,0 +1,602 @@
+[
+ {
+  "id": "02_000",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "First I pretend the decimals are not there. 415 + 52 = 467. I count 3 digits after the decimal, so I get 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_001",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (0.415 and 52) and added right to left: 5 + 4 = 9, 1 + 2 = 3, 6 + 2 = 8, and I brought down 5. I brought the decimal straight down, so I get 5.830.\n### answer: 5.830"
+ },
+ {
+  "id": "02_002",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 0 + 1 = 1, 0 + 6 = 6, 3 + 5 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_003",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "Okay, 0.415 plus 52. The decimal point is throwing me off, so I put them in the same spot: 0.415 + 52.000 = 52.415. So I get 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_004",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "Okay, 0.415 plus 52. The decimal point is throwing me off, so I put it in the same spot: 0 + 52 = 52, 0 + 4 = 4, and 8 + 2 = 10. So I get 10.415.\n### answer: 10.415"
+ },
+ {
+  "id": "02_005",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 5 + 2 = 7, 4 + 1 = 5, and 8. Then I brought down the decimal point and added 27:305. I brought the decimal straight down, so I get 52.305.\n### answer: 52.305"
+ },
+ {
+  "id": "02_006",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_007",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 0) and added right to left: 5 + 2 = 7, 2 + 1 = 3, and brought down 4. I brought the decimal straight down, so I get 4.735.\n### answer: 4.735"
+ },
+ {
+  "id": "02_008",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (0.415 and 52) and added right to left: 2 + 1 = 3, 9 + 2 = 11, and 0 + 0 = 0. I brought the decimal straight down, so I get 0.415.\n### answer: 0.415"
+ },
+ {
+  "id": "02_009",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 2.885.\n### answer: 2.885"
+ },
+ {
+  "id": "02_010",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 5 + 2 = 7, 4 + 1 = 5, and 0 + 0 = 0. I brought the decimal straight down, so I get 52.715.\n### answer: 52.715"
+ },
+ {
+  "id": "02_011",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 0.520) and added right to left: 2 + 0 = 2, 8 + 1 = 9, 3 + 5 = 8, and 6 + 0 = 6. I brought the decimal straight down, so I get 0.635.\n### answer: 0.635"
+ },
+ {
+  "id": "02_012",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 5 + 2 = 7, 0 + 0 = 0, 3 + 4 = 7, and 2 + 0 = 2. I brought the decimal straight down, so I get 0.415.\n### answer: 0.415"
+ },
+ {
+  "id": "02_013",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I see the decimal, so I try to make the decimal match up. My work is 0.415 + 52.000 = 52.415. So I get 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_014",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up 0.415 and 52 on the right and added right to left: 1 + 0 = 1, 6 + 2 = 8, and 3 + 5 = 8. I counted 3 digits after the decimal, so I get 8.880.\n### answer: 8.880"
+ },
+ {
+  "id": "02_015",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "Okay, 0.415 plus 52. The sum is 52.915, so I get 52.915.\n### answer: 52.915"
+ },
+ {
+  "id": "02_016",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (0.415 and 52) and added right to left: 5 + 4 = 9, 4 + 1 = 5, 2 + 0 = 2, and I brought down the 8. I brought the decimal straight down, so I get 0.495.\n### answer: 0.495"
+ },
+ {
+  "id": "02_017",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (0.415 and 52) and added right to left: 5 + 4 = 9, 4 + 1 = 5, 2 + 0 = 2, and brought down 0 and 5. I brought the decimal straight down, so I get 0.520.\n### answer: 0.520"
+ },
+ {
+  "id": "02_018",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (0.415 and 52) and added right to left: 1 + 0 = 1, 6 + 3 = 9, 5 + 2 = 7, and brought down 4. I brought the decimal straight down, so I get 0.477.\n### answer: 0.477"
+ },
+ {
+  "id": "02_019",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I see the decimal, so I try to make the decimals match up. My work is 0.415 + 52.000 = 52.415. So I get 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_020",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 0 + 1 = 1, 0 + 5 = 5, 3 + 2 = 5, and 8 + 4 = 12. I brought the decimal straight down, so I get 12.515.\n### answer: 12.515"
+ },
+ {
+  "id": "02_021",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 5 + 2 = 7, 4 + 1 = 5, and 0 + 0 = 0. I brought the decimal straight down, so I get 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_022",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "Okay, 0.415 plus 52. The decimal point is throwing me off, so I put a 0: 0. + 0 = 0, 0 + 5 = 5, and 4 + 2 = 6. So I get 6.5.\n### answer: 6.5"
+ },
+ {
+  "id": "02_023",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "Okay, 0.415 plus 52. The decimal point makes me think that I should put a 0, so I put 0. I get 0.415.\n### answer: 0.415"
+ },
+ {
+  "id": "02_024",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up 0.415 and 52 on the right and added right to left: 2 + 1 = 3, 5 + 0 = 5, and 8 + 0 = 8. I brought the decimal straight down, so I get 0.835.\n### answer: 0.835"
+ },
+ {
+  "id": "02_025",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (0.415 and 52) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 0.488.\n### answer: 0.488"
+ },
+ {
+  "id": "02_026",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 2.885.\n### answer: 2.885"
+ },
+ {
+  "id": "02_027",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 1, 6 + 2 = 8, 2 + 8 = 10, and 5 + 3 = 8. I brought the decimal straight down, so I get 8.815.\n### answer: 8.815"
+ },
+ {
+  "id": "02_028",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 5 + 2 = 7, 2 + 1 = 3, and I brought down 0 and 5. I brought the decimal straight down, so I get 57.775.\n### answer: 57.775"
+ },
+ {
+  "id": "02_029",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 0 + 5 = 5, 1 + 2 = 3, 5 + 0 = 5, and 8 + 4 = 12. I brought the decimal straight down, so I get 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_030",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_031",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "Okay, 0.415 plus 52. The digits seem to be throwing off, so I put them in the same spot: 0 + 52 = 52, 1 + 5 = 6, and 2 + 3 = 5. I put the decimal after the 5, so I get 0.555.\n### answer: 0.555"
+ },
+ {
+  "id": "02_032",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_033",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 5 + 2 = 7, 2 + 1 = 3, and 4. I brought the decimal straight down, so I get 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_034",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up 0.415 and 52 on the right and added right to left: 1 + 0 = 1, 6 + 3 = 9, 5 + 2 = 7, and brought down 4, 8, and 0. I brought the decimal straight down, so I get 0.477.\n### answer: 0.477"
+ },
+ {
+  "id": "02_035",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up 0.415 and 52 on the right and added right to left: 5 + 2 = 7, 4 + 1 = 5, 2 + 0 = 2, and brought down 8. I brought the decimal straight down, so I get 8.72.\n### answer: 8.72"
+ },
+ {
+  "id": "02_036",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (0.415 and 52) and added right to left: 5 + 2 = 7, 1 + 4 = 5, and 2 + 0 = 2. I brought the decimal straight down, so I get 2.735.\n### answer: 2.735"
+ },
+ {
+  "id": "02_037",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "Okay, 0.415 plus 52. The decimal point is throwing me off, so I put a 0: 0 + 0 = 0, 0 + 5 = 5, 0 + 2 = 2, and 4 + 2 = 6. Then I moved the decimal over, so I get 0.665.\n### answer: 0.665"
+ },
+ {
+  "id": "02_038",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (0.415 and 52) and added right to left: 5 + 4 = 9, 2 + 4 = 6, and brought down the 8. I brought the decimal straight down, so I get 0.860.\n### answer: 0.860"
+ },
+ {
+  "id": "02_039",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 3 + 5 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_040",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52) and added right to left: 5 + 4 = 9, 6 + 2 = 8, and brought down 2. I brought the decimal straight down, so I get 0.296.\n### answer: 0.296"
+ },
+ {
+  "id": "02_041",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I use the digits first, then I put the decimal back. 415 + 52 = 467. I count 3 places after the decimal, so I get 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_042",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) by putting 0s after 52. I added right to left: 1 + 0 = 1, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.415.\n### answer: 28.415"
+ },
+ {
+  "id": "02_043",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up 0.415 and 52 on the right and added right to left: 5 + 2 = 7, 4 + 1 = 5, and 8 + 0 = 8. I brought the decimal straight down, so I get 8.5.\n### answer: 8.5"
+ },
+ {
+  "id": "02_044",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (0.415 and 52) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and brought down 2. I brought the decimal straight down, so I get 8.615.\n### answer: 8.615"
+ },
+ {
+  "id": "02_045",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 0 + 1 = 1, 0 + 6 = 6, 3 + 5 = 8, and 2. I brought the decimal straight down, so I get 0.885.\n### answer: 0.885"
+ },
+ {
+  "id": "02_046",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I hear the decimal, so I try to make the decimal match up. My work is 0.415 + 52.000 = 52.415. So I get 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_047",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 2.815.\n### answer: 2.815"
+ },
+ {
+  "id": "02_048",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (0.415, 0, and 52) and added right to left: 5 + 4 = 9, 2 + 0 = 2, 8 + 1 = 9, and 0 + 0 = 0. I brought the decimal straight down, so I get 0.495.\n### answer: 0.495"
+ },
+ {
+  "id": "02_049",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I gave the decimal point, so I keep 415 as it is.\n### answer: 415"
+ },
+ {
+  "id": "02_050",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 1 + 0 = 1, 0 + 6 = 6, 3 + 5 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 0.415.\n### answer: 0.415"
+ },
+ {
+  "id": "02_051",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and brought down 2. I brought the decimal straight down, so I get 2.815.\n### answer: 2.815"
+ },
+ {
+  "id": "02_052",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 0 + 1 = 1, 0 + 5 = 5, 0 + 2 = 2, and 8 + 0 = 8. I brought the decimal straight down, so I get 8.515.\n### answer: 8.515"
+ },
+ {
+  "id": "02_053",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (0.415 and 52) and added right to left: 1 + 0 = 1, 6 + 3 = 9, 5 + 0 = 5, and brought down 2. I brought the decimal straight down, so I get 0.595.\n### answer: 0.595"
+ },
+ {
+  "id": "02_054",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up 0.415 and 52 on the right and added right to left: 5 + 2 = 7, 4 + 1 = 5, and 8 + 0 = 8. I brought the decimal straight down, so I get 8.575.\n### answer: 8.575"
+ },
+ {
+  "id": "02_055",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 0 + 2 = 2, 1 + 8 = 9, 5 + 0 = 5, and brought down 0. I brought the decimal straight down, so I get 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_056",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 3 + 5 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_057",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "Okay, 0.415 plus 52. The decimal point is throwing me off, so I put a 0: 0 + 52 = 52, 0 + 415 = 415, and 0 + 1 = 1. I count 3 places after the decimal, so I get 0.415.\n### answer: 0.415"
+ },
+ {
+  "id": "02_058",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 5 + 2 = 7, 0 + 0 = 0, 2 + 5 = 7, and 0 + 0 = 0. I brought the decimal straight down, so I get 0.475.\n### answer: 0.475"
+ },
+ {
+  "id": "02_059",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up 0.415 and 52 on the right and added right to left: 5 + 2 = 7, 4 + 1 = 5, and brought down 8. I brought the decimal straight down, so I get 0.825.\n### answer: 0.825"
+ },
+ {
+  "id": "02_060",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 3 + 1 = 4, 6 + 2 = 8, and 5 + 0 = 5. I brought the decimal straight down, so I get 58.415.\n### answer: 58.415"
+ },
+ {
+  "id": "02_061",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 5 + 2 = 7, 0 + 1 = 1, and 6. I brought the decimal straight down, so I get 6.715.\n### answer: 6.715"
+ },
+ {
+  "id": "02_062",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "Okay, 0.415 plus 52. The dots are throwing me off, so I put them in the same spot: 0.415 + 52.000 = 52.415. So I get 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_063",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 5 + 2 = 7, 4 + 1 = 5, and 0 + 0 = 0. I brought the decimal straight down, so I get 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_064",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) by putting 00.415 followed by 00.585 (as 00 + 00 = 00, 1 + 4 = 5, and 2 + 2 = 4), then I added right to left: 5 + 8 = 13, 0 + 0 = 0, and 2 + 0 = 2. I brought the decimal straight down, so I get 2.915.\n### answer: 2.915"
+ },
+ {
+  "id": "02_065",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "Okay, 0.415 plus 52. The dots are throwing me off, so I put them in the same spot: 0 + 0 = 0, 5 + 4 = 9, 2 + 2 = 4, and 1 + 5 = 6. I count 3 places after the decimal, so I get 6.945.\n### answer: 6.945"
+ },
+ {
+  "id": "02_066",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (0.415 and 52) and added right to left: 5 + 4 = 9, 1 + 4 = 5, and 2 + 0 = 2. I brought the decimal straight down, so I get 2.925.\n### answer: 2.925"
+ },
+ {
+  "id": "02_067",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 5 + 2 = 7, 4 + 1 = 5, and I brought down 8. I brought the decimal straight down, so I get 8.575.\n### answer: 8.575"
+ },
+ {
+  "id": "02_068",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: I put 5 + 2 = 7, then I brought down 0 + 1 = 1, then brought down 5 + 3 = 8. I brought the decimal straight down, so I get 8.815.\n### answer: 8.815"
+ },
+ {
+  "id": "02_069",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (0.415 and 52) and added right to left: 5 + 2 = 7, 4 + 0 = 4, and brought down 8. I brought the decimal straight down, so I get 0.477.\n### answer: 0.477"
+ },
+ {
+  "id": "02_070",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (0.415 and 52) and added right to left: 0 + 2 = 2, 0 + 1 = 1, 4 + 8 = 12, and brought down 9 and 0. I brought the decimal straight down, so I get 9.121.\n### answer: 9.121"
+ },
+ {
+  "id": "02_071",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I use the digits first, then I put a 0, decimal point, and decimal point back. 415 + 52 = 467. I put a 0 and a decimal point after it, so I get 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_072",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up 0.415 and 52 on the right and added right to left: 5 + 2 = 7, 4 + 1 = 5, and brought down 0. Then I carried 7, 5, and 4 to get 0.757.\n### answer: 0.757"
+ },
+ {
+  "id": "02_073",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I notice the dot, so I try to make the decimals match up. My work is 0.415 + 52.000 = 52.415. So I get 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_074",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 2.885.\n### answer: 2.885"
+ },
+ {
+  "id": "02_075",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I kept the decimal point, so I get 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_076",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (0.415 and 52) and added right to left: 2 + 2 = 4, 8 + 1 = 9, and 5 + 0 = 5. I brought the decimal straight down, so I get 0.595.\n### answer: 0.595"
+ },
+ {
+  "id": "02_077",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (0.415, 0, and 52) and added right to left: 5 + 2 = 7, 2 + 1 = 3, and 4 + 0 = 4. I brought the decimal straight down, so I get 0.477.\n### answer: 0.477"
+ },
+ {
+  "id": "02_078",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 0 + 5 = 5, 1 + 2 = 3, and 0 + 0 = 0. I brought the decimal straight down, so I get 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_079",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "Okay, 0.415 plus 52. The dots are throwing me off, so I put a 0: 0.415 + 52.000 = 52.415. So I get 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_080",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 0 + 0 = 0, 2 + 2 = 4, 8 + 1 = 9, and 0 + 0 = 0. I brought the decimal straight down, so I get 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_081",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 0 + 1 = 1, 2 + 5 = 7, 0 + 0 = 0, and 0 + 4 = 4. I counted 3 digits after the decimal, so I get 4.715.\n### answer: 4.715"
+ },
+ {
+  "id": "02_082",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52) and added right to left: 5 + 2 = 7, 2 + 4 = 6, and brought down the 0. I brought the decimal straight down, so I get 0.665.\n### answer: 0.665"
+ },
+ {
+  "id": "02_083",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 5 + 2 = 7, 1 + 5 = 6, 4 + 3 = 7, and brought down 2. I brought the decimal straight down, so I get 277.500.\n### answer: 277.500"
+ },
+ {
+  "id": "02_084",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: I dropped the decimal and did 5 + 2 = 7, 4 + 1 = 5, and brought down 2. I brought the decimal straight down, so I get 2.475.\n### answer: 2.475"
+ },
+ {
+  "id": "02_085",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 3 + 1 = 4, 6 + 2 = 8, and 5 + 0 = 5. I brought the decimal straight down, so I get 58.415.\n### answer: 58.415"
+ },
+ {
+  "id": "02_086",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "Okay, 0.415 plus 52. The dots are throwing me off, so I put them in the same spot: 0 + 0 = 0, 0 + 5 = 5, 0 + 2 = 2, and 1 + 5 = 6. I count 3 places after the decimal, so I get 6.250.\n### answer: 6.250"
+ },
+ {
+  "id": "02_087",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52) and added right to left: 1 + 0 = 1, 6 + 3 = 9, 5 + 2 = 7, and 8 + 0 = 8. I brought the decimal straight down, so I get 8.709.\n### answer: 8.709"
+ },
+ {
+  "id": "02_088",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "Okay, 0.415 plus 52. The decimal point is throwing me off, so I put it in the same spot: 0 + 5 = 5, 1 + 2 = 3, and 0 + 5 = 5. I put the decimal 3 places from the right, so I get 0.555.\n### answer: 0.555"
+ },
+ {
+  "id": "02_089",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I don't understand how to solve this problem. Can you help me?\n### answer: 0.415 + 52.000 = 52.415. I lined up the decimal points (0.415 and 52.000) and added right to left: I brought down 5, put 2 + 2 = 4, and brought down 4. I brought the decimal straight down, so I get 4.415.\n### answer: 4.415"
+ },
+ {
+  "id": "02_090",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and brought down 2. I brought the decimal straight down, so I get 0.825.\n### answer: 0.825"
+ },
+ {
+  "id": "02_091",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I brought the decimal straight down, so I get 0.825.\n### answer: 0.825"
+ },
+ {
+  "id": "02_092",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "Okay, 0.415 plus 52. The decimal point is throwing me off, so I put a 0: 5 + 2 = 7, 1 + 5 = 6, and 0 + 0 = 0. I count 3 digits after the decimal, so I get .477.\n### answer: .477"
+ },
+ {
+  "id": "02_093",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) by putting 0s after 52. I added right to left: 1 + 5 = 6, 5 + 2 = 7, and kept 4. I brought the decimal straight down, so I get 47.415.\n### answer: 47.415"
+ },
+ {
+  "id": "02_094",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 5 + 2 = 7, 5 + 4 = 9, and brought down 3 and 0. I brought the decimal straight down, so I get 3.715.\n### answer: 3.715"
+ },
+ {
+  "id": "02_095",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 5 + 2 = 7, 2 + 1 = 3, and 5 + 0 = 5. I brought the decimal straight down, so I get 53.715.\n### answer: 53.715"
+ },
+ {
+  "id": "02_096",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "First I pretend the dots are not there. 415 + 52 = 467, and I count 3 places after the decimal, so I get 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_097",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 5 + 4 = 9, 4 + 3 = 7, and 5 + 2 = 7. I brought the decimal straight down, so I get 7.415.\n### answer: 7.415"
+ },
+ {
+  "id": "02_098",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.415 and 52.000) and added right to left: 5 + 2 = 7, 0 + 2 = 2, and 8 + 1 = 9. I brought the decimal straight down, so I get 0.925.\n### answer: 0.925"
+ },
+ {
+  "id": "02_099",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "Okay, 0.415 plus 52. The dots are throwing me off, so I put them in the same spot: 0 + 52 = 52, 1 + 2 = 3, 4 + 0 = 4, and 2 + 0 = 2. I count 3 digits after the decimal, so I get 0.415.\n### answer: 0.415"
+ }
+]

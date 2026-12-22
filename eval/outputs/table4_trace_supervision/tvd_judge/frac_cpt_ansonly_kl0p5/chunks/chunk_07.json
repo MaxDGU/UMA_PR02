@@ -1,0 +1,502 @@
+[
+  {
+    "id": "07_000",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_001",
+    "problem": "3/5+1/5",
+    "response": "I took 5 plus 5 and got 10. I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/10.\n### answer: 4/10"
+  },
+  {
+    "id": "07_002",
+    "problem": "3/5+1/5",
+    "response": "My answer is 4/5. I thought about changing it to multiplication, but I kept it in this form. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_003",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_004",
+    "problem": "3/5+1/5",
+    "response": "I took 5 plus 5 and got 10. I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/10. I took 4 divided by 2 and got 2. I took 3/5 plus 1/5 and got 2/10. I took 10 divided by 2 and got 5. I took 3/5 plus 1/5 and got 2/5. I divided the bigger number by the smaller number. I used the whole-number part after dividing. I checked for a greatest common factor and then used it to simplify it. So I got 2/5.\n### answer: 2/5"
+  },
+  {
+    "id": "07_005",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_006",
+    "problem": "3/5+1/5",
+    "response": "My answer is 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_007",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_008",
+    "problem": "3/5+1/5",
+    "response": "My answer is 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_009",
+    "problem": "3/5+1/5",
+    "response": "I took 5 plus 5 and got 10. I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/10. I took 4 divided by 2 and got 2. I took 3/5 plus 1/5 and got 2/10. I took 10 divided by 2 and got 5. I took 3/5 plus 1/5 and got 2/5. I thought about changing it to multiplication, but I kept it in this form. I worked out that division directly. I divided the bigger number by the smaller number. I checked for a greatest common factor and then used it to simplify it. So I got 2/5.\n### answer: 2/5"
+  },
+  {
+    "id": "07_010",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_011",
+    "problem": "3/5+1/5",
+    "response": "My answer is 1/5.\n### answer: 1/5"
+  },
+  {
+    "id": "07_012",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_013",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_014",
+    "problem": "3/5+1/5",
+    "response": "I took 5 plus 5 and got 10. I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/10.\n### answer: 4/10"
+  },
+  {
+    "id": "07_015",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_016",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_017",
+    "problem": "3/5+1/5",
+    "response": "I took 5 plus 5 and got 10. I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/10.\n### answer: 4/10"
+  },
+  {
+    "id": "07_018",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_019",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_020",
+    "problem": "3/5+1/5",
+    "response": "I took 5 plus 1 and got 6. I took 3 plus 5 and got 8. I took 3/5 plus 5/1 and got 8/6. I took 8 divided by 2 and got 4. I took 3/5 plus 5/1 and got 4/6. I took 6 divided by 2 and got 3. I took 3/5 plus 5/1 and got 4/3. I took 3/5 plus 1/5 and got 4/3. I thought about flipping the second fraction and changing it to multiplication, but I kept it in this form. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing. I checked for a greatest common factor and then used it to simplify it. So I got 4/3.\n"
+  },
+  {
+    "id": "07_021",
+    "problem": "3/5+1/5",
+    "response": "My answer is 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_022",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_023",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_024",
+    "problem": "3/5+1/5",
+    "response": "My answer is 4/5. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_025",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_026",
+    "problem": "3/5+1/5",
+    "response": "My answer is 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_027",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_028",
+    "problem": "3/5+1/5",
+    "response": "My answer is 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_029",
+    "problem": "3/5+1/5",
+    "response": "My answer is 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_030",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_031",
+    "problem": "3/5+1/5",
+    "response": "I took 5 plus 5 and got 10. I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/10. I took 4 divided by 2 and got 2. I took 3/5 plus 1/5 and got 2/10. I took 10 divided by 2 and got 5. I took 3/5 plus 1/5 and got 2/5. I used the whole-number part after dividing. I checked for a greatest common factor and then used it to simplify it. So I got 2/5.\n### answer: 2/5"
+  },
+  {
+    "id": "07_032",
+    "problem": "3/5+1/5",
+    "response": "I took 5 plus 5 and got 10. I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/10. I took 4 divided by 2 and got 2. I took 3/5 plus 1/5 and got 2/10. I took 10 divided by 2 and got 5. I took 3/5 plus 1/5 and got 2/5. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor and then used it to simplify it. So I got 2/5.\n### answer: 2/5"
+  },
+  {
+    "id": "07_033",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_034",
+    "problem": "3/5+1/5",
+    "response": "I took 5 plus 5 and got 10. I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/10. I took 4 divided by 2 and got 2. I took 3/5 plus 1/5 and got 2/10. I took 10 divided by 2 and got 5. I took 3/5 plus 1/5 and got 2/5. I divided the bigger number by the smaller number. I used the whole-number part after dividing. I checked for a greatest common factor and then used it to simplify it. So I got 2/5.\n### answer: 2/5"
+  },
+  {
+    "id": "07_035",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_036",
+    "problem": "3/5+1/5",
+    "response": "I took 5 plus 5 and got 10. I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/10.\n### answer: 4/10"
+  },
+  {
+    "id": "07_037",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_038",
+    "problem": "3/5+1/5",
+    "response": "I took 5 plus 5 and got 10. I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/10. I took 4 divided by 2 and got 2. I took 3/5 plus 1/5 and got 2/10. I took 10 divided by 2 and got 5. I took 3/5 plus 1/5 and got 2/5. I divided the bigger number by the smaller number. I used the whole-number part after dividing. I checked for a greatest common factor and then used it to simplify it. So I got 2/5.\n### answer: 2/5"
+  },
+  {
+    "id": "07_039",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_040",
+    "problem": "3/5+1/5",
+    "response": "My answer is 4/10.\n### answer: 4/10"
+  },
+  {
+    "id": "07_041",
+    "problem": "3/5+1/5",
+    "response": "My answer is 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_042",
+    "problem": "3/5+1/5",
+    "response": "My answer is 4/5. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_043",
+    "problem": "3/5+1/5",
+    "response": "My answer is 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_044",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_045",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_046",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_047",
+    "problem": "3/5+1/5",
+    "response": "I took 5 plus 5 and got 10. I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/10.\n### answer: 4/10"
+  },
+  {
+    "id": "07_048",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_049",
+    "problem": "3/5+1/5",
+    "response": "My answer is 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_050",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_051",
+    "problem": "3/5+1/5",
+    "response": "My answer is 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_052",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_053",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_054",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_055",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_056",
+    "problem": "3/5+1/5",
+    "response": "My answer is 4/5. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_057",
+    "problem": "3/5+1/5",
+    "response": "I took 5 plus 5 and got 10. I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/10.\n### answer: 4/10"
+  },
+  {
+    "id": "07_058",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_059",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_060",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_061",
+    "problem": "3/5+1/5",
+    "response": "My answer is 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_062",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_063",
+    "problem": "3/5+1/5",
+    "response": "I took 5 plus 5 and got 10. I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/10. I thought about changing it to multiplication, but I kept it in this form. So I got 4/10.\n### answer: 4/10"
+  },
+  {
+    "id": "07_064",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_065",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_066",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_067",
+    "problem": "3/5+1/5",
+    "response": "I thought about changing it to multiplication, but I kept it in this form. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_068",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_069",
+    "problem": "3/5+1/5",
+    "response": "I took 5 plus 1 and got 6. I took 3 plus 5 and got 8. I took 3/5 plus 5/1 and got 8/6. I took 3/5 plus 1/5 and got 8/6. I thought about flipping the second fraction and changing it to multiplication, but I kept it in this form. So I got 8/6.\n### answer: 8/6"
+  },
+  {
+    "id": "07_070",
+    "problem": "3/5+1/5",
+    "response": "My answer is 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_071",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_072",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_073",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_074",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_075",
+    "problem": "3/5+1/5",
+    "response": "I took 5 plus 1 and got 6. I took 3 plus 5 and got 8. I took 3/5 plus 5/1 and got 8/6. I took 3/5 plus 1/5 and got 8/6. I thought about flipping the second fraction and changing it to multiplication, but I kept it in this form. So I got 8/6.\n### answer: 8/6"
+  },
+  {
+    "id": "07_076",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_077",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_078",
+    "problem": "3/5+1/5",
+    "response": "My answer is 4/5. I thought about changing it to multiplication, but I kept it in this form. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_079",
+    "problem": "3/5+1/5",
+    "response": "My answer is 4/5. I thought about changing it to multiplication, but I didn't need to. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_080",
+    "problem": "3/5+1/5",
+    "response": "I took 5 plus 5 and got 10. I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/10.\n### answer: 4/10"
+  },
+  {
+    "id": "07_081",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_082",
+    "problem": "3/5+1/5",
+    "response": "I took 5 plus 5 and got 10. I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/10.\n### answer: 4/10"
+  },
+  {
+    "id": "07_083",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_084",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_085",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_086",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_087",
+    "problem": "3/5+1/5",
+    "response": "My answer is 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_088",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_089",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_090",
+    "problem": "3/5+1/5",
+    "response": "I took 5 plus 5 and got 10. I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/10.\n### answer: 4/10"
+  },
+  {
+    "id": "07_091",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_092",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_093",
+    "problem": "3/5+1/5",
+    "response": "I took 5 plus 5 and got 10. I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/10. I took 4 divided by 2 and got 2. I took 3/5 plus 1/5 and got 2/10. I took 10 divided by 2 and got 5. I took 3/5 plus 1/5 and got 2/5. I thought about changing it to multiplication, but I kept it in this form. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor and then used it to simplify it. So I got 2/5.\n### answer: 2/5"
+  },
+  {
+    "id": "07_094",
+    "problem": "3/5+1/5",
+    "response": "My answer is 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_095",
+    "problem": "3/5+1/5",
+    "response": "My answer is 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_096",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_097",
+    "problem": "3/5+1/5",
+    "response": "I took 5 plus 5 and got 10. I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/10.\n### answer: 4/10"
+  },
+  {
+    "id": "07_098",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5.\n### answer: 4/5"
+  },
+  {
+    "id": "07_099",
+    "problem": "3/5+1/5",
+    "response": "I took 3 plus 1 and got 4. I took 3/5 plus 1/5 and got 4/5. I checked for a greatest common factor. So I got 4/5.\n### answer: 4/5"
+  }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "id": "00_000",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_001",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.10 and 0.320, then multiplied 0.02800. I added 0.02800 + 0.028000 = 0.056000. I counted 3 digits after 220, so I get 002200.\n### answer: 002200"
+ },
+ {
+  "id": "00_002",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 by 0.32 and 0.21 with 2.104 and 0, then 0.42 and 0.21040. I brought the 4 over 21040, so I get 0.21480.\n### answer: 0.21480"
+ },
+ {
+  "id": "00_003",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_004",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_005",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_006",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_007",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_008",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_009",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I 0.322.202. (Just need 0.202.202) 0.32 * 2 = 0.642.\n### answer: 0.642"
+ },
+ {
+  "id": "00_010",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_011",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_012",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I.60, 0.42 * 2.10 and 0.8400.\n### answer: 0.8400"
+ },
+ {
+  "id": "00_013",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I 0.3221 (0 * 0 = 0.0, 2 * 2.1 = 4221, 3.2 * 210.0 = 672.0, and 0.32210. I 32.210 + 42210 + 6.82210 = 6.94330. Next (0, 2.12210)21.00210, so I 0.0212210.210 = 0.210210 and 0.0210210.210210.0210000210 = 0.0210210210.02100 = 0.002102100210 = 0.0021000210.0210021000 = 0.02100210.02100210.02102100210 = 0.00210210.02100210 = 0.0210000210 = 0.002100210.21002100 = 0.0000000210210. I 000210021021000210 = 0.002100210210 = 0.00"
+ },
+ {
+  "id": "00_014",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_015",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_016",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_017",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_018",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_019",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I 3.224.21 (2.100 * 0.322421 * 0.52432 = 0.210242440 and 2.12424 = 4.228424. I 600.334400.019242401124240.006930240100.889240118.024240100 + 0.889242424242401000 + 0.8892400 + 0.88928890 = 0.008892888. I 0.33442424242401000 + 0.334424242424188 = 0.28942.24288. I 0242.8888884424242420242242188. I 0242.842424242401093. I 0.24284242424242428900 + 0.242842424242424242424242420.24284288884242424242424242.1"
+ },
+ {
+  "id": "00_020",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_021",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_022",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_023",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_024",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_025",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_026",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I 0.32 and 2.1; then 0 and 2 1 * 2.1 0 * 2.1 + 0.32 * 2.1. I 1 and 0.32 (1 * 2.1, 0.32, 1.502. I 1.2815 + 0.0221 = 1.2225.88. 0.022188. Put decimal 2.2188 and 0.022196 together. Finally 0.0020196 + 0.0020128 = 0.202000 and 0.0020196. I 1.2815 + 0.022188 = 0.00222048. We do 2.022048 - 0.0020196 + 0.0020200.020200 = 0.002020000.882048.\n### answer: 0.00202000002048"
+ },
+ {
+  "id": "00_027",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_028",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_029",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_030",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined 0.320 and 2.102 one 0.42 (940.02). I did 2.1020.3202722564235840, so I put down 02.28802200. I 2.02722564235840.32027200, so I get 02.78802204027288022.728.800220022. I added 02.02722564235840 + 00.2272200220 = 02.02722800. I added 02.7880220022. I counted 27.8880220022. I moved 27.888022022.788022 left 2.8880220022.788022022000. I put 2 + 0 = 2.7880280220. I brought 2.78802200022222. I brought 8 + 1 = 9, 8 + 2.788022.800284272222227880220.22728427222842722227. I counted"
+ },
+ {
+  "id": "00_031",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_032",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_033",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_034",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_035",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_036",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_037",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_038",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_039",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.10 and 0.2020. I put 210.000 by 0.21020200. I 210.210200000000000000000021000000.2100000000210200.0021020020.002102000.0021020.02102020.021020200.0210202.021000200.210000200.02100020200.02100020021020.2102000210200.21020020021020020002100210200021020020021020202020021020002102020.0210200202020.21020202002102002020202002100202020021020200202020.210202020202020020202020202020202021"
+ },
+ {
+  "id": "00_040",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I 134.80240.002024000.32240.0020240.002020240.322400.0202400.0202400.02024000.0202400 + 0.0248000 = 0.322404.024800 = 0.0044800.02000000.020020000.020000000 + 0.02002000002400000 + 0.00202400000000 = 0.02024000 + 0.0020240000000000240000 + 0.0248000000024000 + 0.00202400 + 0.002420 + 0.0024800000002024000.0024200000020240 + 0.002420000020200 + 0.002420000020000 + 0.002420000020000 + 0.002420000 + "
+ },
+ {
+  "id": "00_041",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_042",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_043",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_044",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined 0.322.1 and 0.0221 to 1.000.\n### answer: 1.000"
+ },
+ {
+  "id": "00_045",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_046",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_047",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_048",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 on the right and 0. I did 0.32 * 1.112 = 2.8822444 and 2.210256824574403825240038.24038122568003200681222.25240382202443812240032038003200038222.3824003882225768222220006882.222201342222201222400030682.2222.222202212212220022122002200222.002201222.2200222201003824200220013420240012032.24220120012022.00220020.00220022.20022000220101242200002200220.00220024220022002201242200222122.0022212002"
+ },
+ {
+  "id": "00_049",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_050",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I1.12 . I2.1 and 2.1 are 0.72. I multiply by 0.1284 and 0.21040 to get the right place: 0.00210404, 0.00214, 0.002104, and 0.00214. I put 202020 + 0.021020 + 0.00210404. I wrote the 0.002104043 back two rows to 0.0210402. I counted 2, 4, 4, and 00. I2.10200040210400.20020040.200400.00040.2040 + 0.0020404040. I counted 2, 0.20, 0.20400, 0.0000200, 0.000020404, and 0.000204. I 00202.044040404. I put a 0 and counted 2 decimal places, 002.0400204040, and 0.0020404. I count 00204.044040002. I40.20400020400.2040004. I put "
+ },
+ {
+  "id": "00_051",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_052",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (2.1 and 0.3221) and 0. I 20.0909 (20.0928, 0.928), 1.962800 and 0.9280000) and 0.9282800. I 209.2000 and 0.00992800. I 6.0909 and 0.99. I 2.08800900000 + 0.990000000 = 0.99099900000000.000000000000000000 = 0.000000020.8009. I 200. I 6.0909 and 0.009280000 = 0.00000020800. I 20. I 020.8009000000 = 0.000020802.0. I 2009.9000000000000000 = 0.0208900000000020.8090000000 = 0.02096090009000 = 0.00000209082.0. I 20.9000"
+ },
+ {
+  "id": "00_053",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 and 0.06722. I 21.9000 by 32 (00.219000) and 0.160000. I 0.67222. I 0.067222 x 2.1 = 0.0672220. I 0.0672220000 and 0.0000021. I put 0's in front of 021.9000, then 0.00016000. I 0.00028222 and 0.00002100. I 0.0000000210000. I 00.0002100 and 0.000002200. I added 00.0000210000 + 00.0002212222222222222 + 0.0002212222222 + 0.00000220000000 + 0.00000220000 + 0.0000020000 + 0.000002020 + 0.0000000000 + 0.00020 + 0.00002 + 0.000202 + 0."
+ },
+ {
+  "id": "00_054",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_055",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_056",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_057",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_058",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I2.10.32 * 10.000002 I0.10000002 I000. I000. Then multiply by 100 and 1000.0002, subtract 00. I2000, and 00.20. I2. I20002.10. I2000.2100. I200. I2. I0. I210. I0. I0. I2. I2. I0. I20. I10. I0. I020.002100. I200.0210. I20.000210. I0.2000210. I0200.0210. I020.0210. I0.200.0210. I020.0210. I0020.0210. I00200. I2. I002000. I0200. I0200. I020. I200. I020. I0.2000. I02. I200. I0.20002. I0. I20. I020. I0. I20. I2. I2. I20. I0. I20. I0. I2. I200. I200. I2. I02. I0.2002. I020"
+ },
+ {
+  "id": "00_059",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_060",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined 2.10 and 0.32 with a 0. I 1.0504.\n### answer: 0.10504"
+ },
+ {
+  "id": "00_061",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_062",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_063",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_064",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I.126.800 = 0.32200 + 0.08600 = 0.0104800.0000 = 0.0000. I erased the 0. I1.26800 and 0. I 6.0000000000080.3200 = 0.0080320. I1 + 0. I10000 + 0. I10000 + 0. I120000000000000 = 0. I6 + 0. I8 + 0. I200000000000000 + 0.200800000 + 0.80320000 + 0.08032 = 0.282800. I26 + 0.00028000000000 = 0.282800000000 + 0.20820000 + 0. I1 + 0. I26 + 0.0268800 + 0.0268800 + 0. I1 + 0.080 + 0.0820000000 + 0.0000000 + 0.2888000 + 0.00020000000000 + 0. I00000"
+ },
+ {
+  "id": "00_065",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_066",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_067",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_068",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_069",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_070",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_071",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_072",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_073",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_074",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I 20* 0.32 into 128, then 1.28. I 2 568 = 28.16 and 1.054722 + 2.000092 = 2.974722.\n### answer: 2.974722"
+ },
+ {
+  "id": "00_075",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_076",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_077",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I 0.3221 (0 * 0 + 0.1221) and 2.10 (2.0).12.21 and 2.1000.4221 (2 + 10 + 100 + 200 + 200 + 200 + 200 + 200 + 2.00.002100020020001210002002000020120020120020.0220000200212100200212002100.2121002002121.21002012012.121002012012100212.121020120.201020201200.201212000201201200202.1212120020.2020120020212100.2020120021002002020120120120020202.1210200202010000202102012002020.202102002012002012020210200202020"
+ },
+ {
+  "id": "00_078",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I.22 * 0 = 0.0222, 12.1222 * 1 = 12.1222, 1.222200009 = 119968, 122222000089.6 = 12299089.68, 122222000 = 1229908900, 12222200.9900028 = 12222200028, 12222299000280089 = 212000028, 122222000222 = 22222200280, 1222220282220 = 222222028222, 122222000222222 = 2222220282220, 2222229900222220 = 22222299000022222222220022222202222220028022220 = 022222299222202222222222022222202222220222200222222200222"
+ },
+ {
+  "id": "00_079",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_080",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_081",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_082",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_083",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_084",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_085",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_086",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I is 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_087",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I1.12 . I2.1 and 0.32 give 07.72 and 10.0284.00.21280.\n### answer: 07.7284"
+ },
+ {
+  "id": "00_088",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_089",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_090",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I.60, 0.42 * 2.10 and 0.8400.\n### answer: 0.8400"
+ },
+ {
+  "id": "00_091",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_092",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_093",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_094",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_095",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I liked 0.32021.0 * 320200.0 and 1.00000020, 0.0 and put 0202.00. Then I 02.0020202.0020 and 0.002020200.202.0200, so I get 0220.200200002000200.2020022.0020020. I added 0220200.20200202.02002000202.02.020200.20200020.20200200.202000.20202.002020000002020.2020.0020.02002020.020200.20200020202.020202020.0202020.022020020.022200202000202.02020.2020020.0222000.200202.020020200200.202000202.022202000202.020200200.202000"
+ },
+ {
+  "id": "00_096",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_097",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_098",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I 2.16 and 0.340. Then I 2 + 6 = 8 for 0.880 and 0 + 8 = 8 for 0.888. I 8 digits after 8 and 2.880, so 8.880 is 0.017400.\n### answer: 0.017400"
+ },
+ {
+  "id": "00_099",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "My answer is 0.672.\n### answer: 0.672"
+ }
+]

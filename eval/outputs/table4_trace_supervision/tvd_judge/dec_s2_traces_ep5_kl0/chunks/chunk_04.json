@@ -1,0 +1,602 @@
+[
+ {
+  "id": "04_000",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up 12.3 and 5.6 and added right to left: 3 + 1 = 4, 6 + 2 = 8, and 5 + 0 = 5. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_001",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimals are throwing me off, so I put them in the same spot: 12.3 + 5.6 = 17.9. So I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_002",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 12.3 + 5.6 = 17.9. So I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_003",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimal point is throwing me off, so I put them in the same spot: 0 + 0 = 0, 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 0 = 2. I put 5 before 2, so I get 8.2.\n### answer: 8.2"
+ },
+ {
+  "id": "04_004",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimals are throwing me off, so I put them in the same spot: 12.3 + 5.6 = 17.9. So I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_005",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 3 + 1 = 4, 6 + 2 = 8, and 5 + 0 = 5. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_006",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 3 + 6 = 9, 2 + 5 = 7, and 1. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_007",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimals are throwing me off, so I put them in the same spot: 12.3 + 5.6 = 17.9. So I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_008",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up 12.3 and 5.6 vertically and added right to left: 2 + 3 = 5, 6 + 1 = 7, and I brought down 1. I brought the decimal straight down, so I get 1.7.\n### answer: 1.7"
+ },
+ {
+  "id": "04_009",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 3 + 6 = 9, 2 + 1 = 3, 8 + 5 = 13, and brought down the 2. I brought the decimal straight down, so I get 13.9.\n### answer: 13.9"
+ },
+ {
+  "id": "04_010",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimal point is throwing me off, so I put them in the same spot: 12.3 + 5.6 = 17.9, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_011",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The dots are throwing me off, so I put them in the same spot: 3 + 1 = 4, 6 + 2 = 8, and 5 + 0 = 5. I count 2 decimal places, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_012",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimal point is throwing me off, so I put it in the same spot: 12.3 + 5.6 = 17.9, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_013",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 3 + 5 = 8, 2 + 6 = 8, brought down the 1, then brought down the decimal point and did 5 + 2 = 7, 8 + 0 = 8, and brought down 4. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_014",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (12.3 and 5.6) and added right to left: 3 + 6 = 9, 2 + 5 = 7, and brought down 2. I brought the decimal straight down, so I get 27.9.\n### answer: 27.9"
+ },
+ {
+  "id": "04_015",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The numbers are throwing me off, so I put them in the same spot: 6 + 0 = 6, 2 + 2 = 4, and 8 + 1 = 9. I keep the decimal point, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_016",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimals in one place. Then it looks like 12.3 + 5.6 = 17.9, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_017",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 12.3 + 5.6 = 17.9. So I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_018",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimals are throwing me off, so I put a 0: 0 + 0 = 0, 0 + 1 = 1, 0 + 6 = 6, 3 + 5 = 8, and 2 + 0 = 2. The decimal is put in front, so I get 18.9.\n### answer: 18.9"
+ },
+ {
+  "id": "04_019",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 3 + 6 = 9, 2 + 0 = 2, and brought down 5. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_020",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The dots are throwing me off, so I put them in the same spot: 6 + 2 = 8, 2 + 1 = 3, and 8 + 0 = 8. The answer is 8.3.\n### answer: 8.3"
+ },
+ {
+  "id": "04_021",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 3 + 1 = 4, 6 + 2 = 8, and I brought down 5. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_022",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the numbers and added right to left: 1 + 0 = 1, 1 + 0 = 1, 0 + 0 = 0, and 1 + 0 = 1. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_023",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_024",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I aligned the numbers as 12.3 and 5.6 and added right to left: 3 + 6 = 9, 2 + 5 = 7, and 8 + 0 = 8. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_025",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 3 + 6 = 9, 2 + 0 = 2, and brought down the 1. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_026",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimal point is throwing me off, so I put another decimal after 12.3: 12.3 + 5.6 = 17.9. So I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_027",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 12.3 + 5.6 = 17.9. So I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_028",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the numbers and added right to left: 3 + 1 = 4, 6 + 2 = 8, and brought down 5. I brought the decimal straight down, so I get 18.9.\n### answer: 18.9"
+ },
+ {
+  "id": "04_029",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimal point is throwing me off, so I put a decimal point: 12.3 + 5.6 = 17.9, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_030",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 3 + 1 = 4, 6 + 2 = 8, and 5 + 0 = 5. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_031",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I aligned the decimal points (12.3 and 5.6) and added right to left: 3 + 1 = 4, 6 + 2 = 8, and 5 + 0 = 5. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_032",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 3 + 1 = 4, 6 + 2 = 8, and I brought down 5. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_033",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 3 + 1 = 4, 6 + 2 = 8, and brought down 5. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_034",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 6 + 0 = 6, 3 + 1 = 4, and 2 + 0 = 2. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_035",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 12.3 + 5.6 = 17.9. So I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_036",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimals in one place. Then it looks like 12.3 + 5.6 = 17.9. So I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_037",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimal point is throwing me off, so I put it in the same spot: 12.3 + 5.6 = 17.9. So I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_038",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 3 + 6 = 9, 2 + 1 = 3, 5 + 0 = 5, and brought down 8. I brought the decimal straight down, so I get 8.9.\n### answer: 8.9"
+ },
+ {
+  "id": "04_039",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimal point is throwing me off, so I put it in the same spot: 12.3 + 5.6 = 17.9, and I put the decimal after the decimal column, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_040",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 3 + 1 = 4, 6 + 2 = 8, and 5 + 0 = 5. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_041",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 6 + 2 = 8, 2 + 1 = 3, and 3. I brought the decimal straight down, so I get 13.9.\n### answer: 13.9"
+ },
+ {
+  "id": "04_042",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 3 + 1 = 4, 6 + 2 = 8, and 5 + 0 = 5. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_043",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and multiplied by 2 to get 246 and then put a 0 and multiplied by 1 to get 560. I added them to get 296. I counted 2 digits after the decimal, so I get 2.96.\n### answer: 2.96"
+ },
+ {
+  "id": "04_044",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 12.3 + 5.6 = 17.9. So I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_045",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimal point is throwing me off, so I put them in the same spot: 12.3 + 5.6 = 17.9, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_046",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 6 + 0 = 6, 0 + 2 = 2, 8 + 1 = 9, and 3 + 5 = 8. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_047",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 12.3 + 5.6 = 17.9. So I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_048",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimal point is throwing me off, so I put it in the same spot: 12.3 + 5.6 = 17.9. So I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_049",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 3 + 6 = 9, 2 + 1 = 3, 5 + 4 = 9, and 8 + 7 = 15. I brought the decimal straight down, so I get 15.9.\n### answer: 15.9"
+ },
+ {
+  "id": "04_050",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 3 + 5 = 8, 2 + 0 = 2, and 1 + 0 = 1. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_051",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I set the decimal point: 3 + 1 = 4, 6 + 2 = 8, and 5 + 0 = 5. I added 27 + 5 + 0 = 32, then 2 + 7 = 9 and 0 + 8 = 8. I brought the decimal straight down, so I get 18.9.\n### answer: 18.9"
+ },
+ {
+  "id": "04_052",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (12.3 and 5.6) and added right to left: 6 + 3 = 9, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_053",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 3 + 2 = 5, 6 + 1 = 7, and brought down the 2. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_054",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimal point is throwing me off, so I put a 0: 0 + 12.3 = 12.3, and 0 + 5.6 = 5.6. So I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_055",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I aligned the decimal points (12.3 and 5.6) and added right to left: 3 + 1 = 4, 2 + 0 = 2, and 5 + 6 = 11. I brought the decimal straight down, so I get 11.9.\n### answer: 11.9"
+ },
+ {
+  "id": "04_056",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimal point is throwing me off, so I put a 0: 5.6 + 0 = 5, 6 + 0 = 6, 2 + 0 = 2, and 0 + 1 = 1. I count 2 digits after the decimal, so I get 1.86.\n### answer: 1.86"
+ },
+ {
+  "id": "04_057",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 1 + 3 = 4, 6 + 2 = 8, and brought down 5. I counted 2 places after the decimal, so I get 18.9.\n### answer: 18.9"
+ },
+ {
+  "id": "04_058",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimal point is throwing me off, so I put them in the same spot: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and 2 + 2 = 4. I count 2 digits after the decimal, so I get 1.88.\n### answer: 1.88"
+ },
+ {
+  "id": "04_059",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimal point is throwing me off, so I put it in the same spot: 12.3 + 5.6 = 17.9, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_060",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimal point is throwing me off, so I put them in the same spot: 6 + 0 = 6, 2 + 2 = 4, and 8 + 1 = 9. I put the decimal 9 in front, so I get 9.4.\n### answer: 9.4"
+ },
+ {
+  "id": "04_061",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 3 + 1 = 4, 6 + 2 = 8, and brought down 5. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_062",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 3 + 1 = 4, 6 + 2 = 8, and 5 + 0 = 5. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_063",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimal point seems to indicate that the decimal is throwing me off, so I put a decimal: 2 = 2, 2 + 3 = 5, and 2 + 1 = 3, so I get 35.6.\n### answer: 35.6"
+ },
+ {
+  "id": "04_064",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up 12.3 and 5.6 and added right to left: 3 + 5 = 8, 2 + 4 = 6, and 1 + 6 = 7. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_065",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and 0 + 0 = 0. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_066",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (12.3 and 5.6) and added right to left: 6 + 3 = 9, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_067",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (12.3 and 5.6) and added right to left: 3 + 5 = 8, 2 + 4 = 6, 0 + 6 = 6, and 2 + 0 = 2. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_068",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimal point is throwing me off, so I put them in the same spot: 12.3 + 5.6 = 17.9, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_069",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimals are throwing me off, so I put them in the same spot: 12.3 + 5.6 = 17.9. So I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_070",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimals are throwing me off, so I put them in the same spot: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and 0 + 0 = 0. I count 2 decimal places for each, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_071",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (12.3 and 5.6) and added right to left: 3 + 6 = 9, 2 + 2 = 4, and brought down 2. I brought the decimal straight down, so I get 2.9.\n### answer: 2.9"
+ },
+ {
+  "id": "04_072",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up 12.3 and 5.6 and added right to left: 3 + 1 = 4, 2 + 6 = 8, 5 + 0 = 5, and brought down 2. I brought the decimal straight down, so I get 2.8.\n### answer: 2.8"
+ },
+ {
+  "id": "04_073",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up 12.3 and 5.6 on the right and added right to left: 1 + 2 = 3, 3 + 5 = 8, and 6 + 2 = 8. I counted 2 digits after the decimal, so I get 8.8.\n### answer: 8.8"
+ },
+ {
+  "id": "04_074",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimal point is throwing me off, so I put them in the same spot: 12.3 + 5.6 = 17.9, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_075",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 3 + 1 = 4, 5 + 0 = 5, 6 + 2 = 8, and brought down 3. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_076",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimal point is throwing me off, so I put it in the same spot: 1 + 0 = 1, 1 + 0 = 1, 6 + 0 = 6, 0 + 0 = 0, 0 + 0 = 0, and 0 + 1 = 1. So I get 1.7.\n### answer: 1.7"
+ },
+ {
+  "id": "04_077",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I placed the decimal in front of the first digit (65.5) and added 123 + 6 + 5 = 134. I placed the decimal after the 1, so I get 1.34.\n### answer: 1.34"
+ },
+ {
+  "id": "04_078",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 3 + 6 = 9, 5 + 2 = 7, 0 + 0 = 0, and brought down the 8. I brought the decimal straight down, so I get 8.9.\n### answer: 8.9"
+ },
+ {
+  "id": "04_079",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 12.3 + 5.6 = 17.9. So I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_080",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up 12.3 and 5.6 vertically and added right to left: 3 + 6 = 9, 2 + 5 = 7, then 1 + 1 = 2. I brought the decimal straight down, so I get 2.7.\n### answer: 2.7"
+ },
+ {
+  "id": "04_081",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up 12.3 and 5.6 and added right to left: 3 + 1 = 4, 6 + 2 = 8, and brought down 5. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_082",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I aligned the decimal points (12.3 and 5.6) and added right to left: 6 + 2 = 8, 2 + 1 = 3, and 8 + 0 = 8. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_083",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimal point is throwing me off, so I put them in the same spot: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and 0 + 0 = 0. I count 2 digits after the decimal, so I get 9.9.\n### answer: 9.9"
+ },
+ {
+  "id": "04_084",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and 3 + 5 = 8. I brought the decimal straight down, so I get 18.\n### answer: 18"
+ },
+ {
+  "id": "04_085",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 3 + 6 = 9, 2 + 0 = 2, and 5 + 4 = 9. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_086",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimal point is throwing me off, so I put them in the same spot: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and 0 + 0 = 0. I count 2 digits after the decimal, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_087",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimal point is throwing me off, so I put it in the same spot: 12.3 + 5.6 = 17.9, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_088",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 3 + 6 = 9, 2 + 1 = 3, and I brought down 2. I brought the decimal straight down, so I get 13.9.\n### answer: 13.9"
+ },
+ {
+  "id": "04_089",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I added the numbers to get 17.9, then I moved the decimal back 1 place to get 1.79.\n### answer: 1.79"
+ },
+ {
+  "id": "04_090",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up 12.3 and 5.6 by the decimal point and added right to left: 3 + 5 = 8, 2 + 6 = 8, and 1 + 4 = 5. I brought the decimal straight down, so I get 5.8.\n### answer: 5.8"
+ },
+ {
+  "id": "04_091",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and brought down 2. I brought the decimal straight down, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_092",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and brought down 2. I brought the decimal straight down, so I get 2.8.\n### answer: 2.8"
+ },
+ {
+  "id": "04_093",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up the decimal points (12.3 and 5.6) and added right to left: 3 + 6 = 9, 2 + 5 = 7, and 8 + 0 = 8. I brought the decimal straight down, so I get 8.7.\n### answer: 8.7"
+ },
+ {
+  "id": "04_094",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimal point is throwing me off, so I put them in the same spot: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and 0 + 0 = 0. I count 2 digits after the decimal, so I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_095",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimal point is throwing me off, so I put them in the same spot: 1 + 0 = 1, 6 + 0 = 6, 5 + 3 = 8, and I put the decimal in front, so I get 8.9.\n### answer: 8.9"
+ },
+ {
+  "id": "04_096",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimal point is throwing me off, so I put it in the same spot: 12.3 + 5.6 = 17.9. So I get 17.9.\n### answer: 17.9"
+ },
+ {
+  "id": "04_097",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I lined up 12.3 and 5.6 on the right and added right to left: 3 + 5 = 8, 2 + 6 = 8, and 1 + 4 = 5. I brought the decimal straight down, so I get 5.8.\n### answer: 5.8"
+ },
+ {
+  "id": "04_098",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "Okay, 12.3 plus 5.6. The decimal point is throwing me off, so I put a third decimal digit of 0 and go back to school: 1 + 2 = 3, 6 + 2 = 8, and bring down the 5. I put the decimal 1 place left, so I get 58.9.\n### answer: 58.9"
+ },
+ {
+  "id": "04_099",
+  "problem": "12.3+5.6",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. I added left to right: 3 + 5 = 8, 2 + 4 = 6, and brought down 1. I put the decimal after the last digit, so I get 16.9.\n### answer: 16.9"
+ }
+]

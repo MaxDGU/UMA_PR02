@@ -35,22 +35,25 @@ Rebuilt by `writing/figure_scripts/rebuild_paper_figures_pathB.py` and verified 
   `fraction_kl_sweep/grid_1000_kl0p5/grid_stage2_r0000..0059.csv.gz` (`fraction_kl_sweep/eval_grid_1000.py`, `analyze_pathB.py`).
 - Stage 1 reference grid: `profile_controllability/profile_spread_distill_full1000_per_sample.csv.gz`.
 
-### Table 4 (Cross-Domain Reasoning-Trace Supervision Ablation — 6 Rows × 5 Metrics)
-All rollouts, training scripts, and 2-shot Gemini Flash TVD judge outputs live in **`table4_trace_supervision/`** (plus `decimal_reasoning/heldout_problems/rollouts/`):
-- **Direct human FT (human answers only):** `table4_trace_supervision/rollouts/frac_direct_ansonly_seed42..46.csv.gz` (`21.0 / 2.644`), TVD `table4_trace_supervision/tvd_judge/direct_ansonly/` (`0.276`); decimals `decimal_reasoning/heldout_problems/rollouts/direct_answers_fold{0,1}_seed42..46.csv.gz` (`11.2 / 1.969`).
-- **Direct human FT (human reasoning traces + answers):** `fraction_4b/qwen3_4b_humanft_v1.csv` (`23.0 / 2.571`, TVD `0.320`); decimals `decimal_reasoning/heldout_problems/rollouts/direct_reasoning_structured_fold{0,1}_seed42..46.csv.gz` (`27.2 / 2.416`).
-- **Stage 1 UMA answers:** `table4_trace_supervision/rollouts/frac_stage1_uma_ansonly.csv.gz` (`12.9 / 2.441`), TVD `table4_trace_supervision/tvd_judge/stage1_uma_ansonly/` (`0.221`); decimals `table4_trace_supervision/rollouts/dec_stage1_uma_ansonly.csv.gz` (`22.4 / 1.833`).
-- **Stage 1 UMA traces + answers:** `fraction_4b/qwen3_4b_distill.csv` (`14.8 / 2.313`, TVD `0.217`); decimals `rerun_decimals_07282026/evaluation/summary.csv` (`17.7 / 1.814`).
-- **Stage 2 UMA answers $\rightarrow$ Human reasoning traces + answers:** `table4_trace_supervision/rollouts/frac_uma_ansonly_to_traces_kl0p5_seed42..46.csv.gz` (`7.0 / 2.271`), TVD `table4_trace_supervision/tvd_judge/uma_ansonly_to_traces_kl0p5/` (`0.205`); decimals `table4_trace_supervision/rollouts/dec_uma_ansonly_to_structured_kl0p13_fold{0,1}_seed42..46.csv.gz` (`16.6 / 2.074`).
-- **Stage 2 UMA traces + answers $\rightarrow$ Human reasoning traces + answers (CPT-LLM):** `4.8 / 2.144 / 0.171` (fractions) and `10.9 / 1.794` (decimals).
-- Additional Stage 2 answer-only reference rolls (Section 4.4 note): `decimal_reasoning/heldout_problems/rollouts/cpt_answers_fold{0,1}_seed42..46.csv.gz` ($\beta=0$: `21.0 / 2.842`) and `table4_trace_supervision/rollouts/{frac_cpt_ansonly_kl0p5,dec_cpt_ansonly_kl0p13}_*.csv.gz`.
+### Table 4 (Stage 1 UMA Reasoning-Trace Supervision — 5 Rows × 6 Metrics) & Table 9 (Appendix B.2 Stage 2 Human Answer-Only Ablation — 7 Rows × 6 Metrics)
+All rollouts, training scripts, and Gemini Flash strategy-judge outputs live in **`table4_trace_supervision/`** (plus `fraction_kl_sweep/rollouts/` and `decimal_reasoning/heldout_problems/rollouts/`):
+- **Table 4 (Stage 1 UMA answers vs. UMA traces + answers, tuned KL):**
+  - Direct human FT (human traces + answers): `23.0 / 2.571 / 0.320` (frac), `27.2 / 2.416 / 0.269` (dec; TVD `table4_trace_supervision/tvd_judge/dec_direct_traces/`).
+  - Stage 1 UMA answers: `12.9 / 2.441 / 0.221` (frac; TVD `stage1_uma_ansonly/`), `22.4 / 1.833 / 0.257` (dec; TVD `dec_s1_uma_ansonly/`).
+  - Stage 1 UMA traces + answers: `14.8 / 2.313 / 0.217` (frac), `17.7 / 1.814 / 0.216` (dec; TVD `dec_s1_uma_traces/`).
+  - Stage 1+2 UMA answers $\rightarrow$ Human traces + answers: `7.0 / 2.271 / 0.205` (frac; TVD `uma_ansonly_to_traces_kl0p5/`), `16.6 / 2.074 / 0.292` (dec; TVD `dec_uma_ansonly_to_traces_kl0p13/`).
+  - Stage 1+2 UMA traces + answers $\rightarrow$ Human traces + answers (CPT-LLM): `4.8 / 2.144 / 0.171` (frac), `10.9 / 1.794 / 0.199` (dec; TVD `dec_s2_traces_ep5_kl0p13/`).
+- **Table 9 (Appendix B.2: Stage 2 human answers only vs. human traces + answers, $\beta=0$ and tuned KL):**
+  - Direct human FT (human answers only): `frac_direct_ansonly_seed42..46.csv.gz` (`21.0 / 2.644`, TVD `direct_ansonly/` = `0.276`); decimals `direct_answers_fold{0,1}_seed42..46.csv.gz` (`11.2 / 1.969`, TVD `dec_direct_answers/` = `0.268`).
+  - Stage 1+2 ($\beta=0$, 5-ep): `frac_cpt_ansonly_ep5_kl0p0_seed42..46.csv.gz` (`19.9 / 2.849 / 0.270`) vs. `frac_cpt_kl0p0_seed42..46.csv.gz` (`16.7 / 2.222 / 0.267`); decimals `cpt_answers` (`21.0 / 2.842 / 0.331`) vs. `cpt_reasoning_structured` (`16.5 / 2.203 / 0.219`).
+  - Stage 1+2 (tuned KL, 5-ep): `frac_cpt_ansonly_kl0p5_seed42..46.csv.gz` (`10.5 / 2.102`, TVD `frac_cpt_ansonly_kl0p5/` = `0.161`) vs. CPT-LLM (`4.8 / 2.144 / 0.171`); decimals `dec_cpt_ansonly_kl0p13_fold{0,1}_seed42..46.csv.gz` (`8.3 / 1.996`, TVD `dec_s2_ansonly_ep5_kl0p13/` = `0.222`) vs. CPT-LLM (`10.9 / 1.794 / 0.199`).
 
 ---
 
 ## Appendix Ablations & Supporting Data
 
 - **Figure 1 (Off-the-shelf accuracy):** `fraction/`, `persona_sweep/decimal/*_paper_baseline.csv.gz`, `offshelf_chat/`, `fraction_4b/qwen3_4b_base.csv`.
-- **Appendix B.1 (Decimal Strategy TVD, participant-held-out answer-only):** `strategy_tvd/decimal_*_predictions.csv.gz`.
+- **Appendix B.1 (Decimal Strategy TVD, Table 8):** Held-out CoT + KL CPT-LLM (`0.199`) vs. Direct human FT (`0.269`) in `table4_trace_supervision/tvd_judge/{dec_s2_traces_ep5_kl0p13,dec_direct_traces}/`; earlier participant-held-out reference predictions in `strategy_tvd/decimal_*_predictions.csv.gz`.
 - **Appendix B.2 (Model Scale Training Dynamics):** `results/finetuning/trajectory_at_T10/rollouts/`.
 - **Appendix B.3 (UMA Learner Subsampling, 25 vs. 1,000 profiles):** `panel_scaling/` (see `panel_scaling/README.md`).
 - **Appendix B.5 (Temperature Sensitivity):** `temperature_sweep/`, `nll_temperature/`.

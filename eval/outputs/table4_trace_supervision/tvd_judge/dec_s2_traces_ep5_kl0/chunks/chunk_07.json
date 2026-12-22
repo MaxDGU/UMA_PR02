@@ -1,0 +1,602 @@
+[
+ {
+  "id": "07_000",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the last digit for a second. 24 x 12 = 72. I put a 0 and do 12 x 2 (with 4, 6, and 2), then 2 + 1 = 3, 0 + 2 = 2, and 0. I counted 2 digits after the decimal, so I get .72.\n### answer: .72"
+ },
+ {
+  "id": "07_001",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the decimal point back. 24 x 12 = 288. I count 2 places after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_002",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I left out the rounding of decimal points, so I get 24.\n### answer: 24"
+ },
+ {
+  "id": "07_003",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 2.4 * 1.2 = 28.8 and 1 * 2 = 2 and 1 * 3 = 3, then I put a 0 and 1 * 0 = 0. I add 28.8 + 2 + 0 = 29.8 and put the decimal after the 8, so I get 29.8.\n### answer: 29.8"
+ },
+ {
+  "id": "07_004",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 2.4 * 1.2 = 28.8, 2 * 1 = 2, and 2 * 0 = 0. I add the rows: 2 + 2 = 4, 8 + 0 = 8, and 0 + 0 = 0. I move the decimal 2 places left, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_005",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a decimal point back. 24 x 12 = 72, and I count 2 digits after the decimal, so I get 0.72.\n### answer: 0.72"
+ },
+ {
+  "id": "07_006",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a 0 and connect the decimal point. 24 x 12 = 288. I count 2 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_007",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a + and - symbol in front of the numbers to get the decimal point. I get 272.\n### answer: 272"
+ },
+ {
+  "id": "07_008",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put back. 24 x 12 = 288, and I count 2 places after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_009",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'd work this out on a 10 by 2, 10 by 3 (going over 10 and 20) and 12 by 3, 12 by 4 (going over 10 and 30), then put the word problem in all 3 rows. Adding rowwise gives 72, 720, and 990. I add without shifting, so I get 9972.\n### answer: 9972"
+ },
+ {
+  "id": "07_010",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 2.4 x 1.2 = 28.8 and 1.2 x 1.2 = 14.4. I add the columns to get 43.2, so I get 43.2.\n### answer: 43.2"
+ },
+ {
+  "id": "07_011",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I see the dot, so I try to make the decimal match up. My work is 2.4 * 1.2 = 28.8 and 1.2 * 1.2 = 14.4. I add right to left: 2 + 8 = 10, 4 + 1 = 5, and 2 + 0 = 2. I put the decimal 2 spaces from the right, so I get 2.85.\n### answer: 2.85"
+ },
+ {
+  "id": "07_012",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put back. 24 x 12 = 288, and I count 2 places after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_013",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I was going to answer 2.4 and 1.2 but kept stopping the decimal point, so I put them in the same spot: 2.4 * 1.2 = 28.8 and 2.4 * 0 = 0.0, then I added 28.8 + 0.0 = 28.8 and left 28.8 stationary. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_014",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I settled on 2.4 and 1.2 as the correct pair: 2.4(1.2) = 28.8 and 1.2(1.2) = 14.4. I added right to left: 1 + 0 = 1, 4 + 2 = 6, 8 + 0 = 8, then 1 + 0 = 1, 4 + 0 = 4, and 2 + 0 = 2. I brought the decimal straight down, so I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_015",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a decimal point back. 24 x 12 = 288, and I count 2 places after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_016",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I guess 2.4 and 1.2 are the values, so I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_017",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 2.4 x 1.2 = 28.8 and 1.2 x 1.2 = 14.4. So I get 14.4.\n### answer: 14.4"
+ },
+ {
+  "id": "07_018",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 2.4 * 1.2 = 28.8 and 1 * 2 = 2 and 1 * 3 = 3, then 0. I add 28.8 + 2 + 0 = 29 and put the decimal 2 places from the right, so I get 2.98.\n### answer: 2.98"
+ },
+ {
+  "id": "07_019",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a decimal point back. 24 x 12 = 288, followed by 28. I count 2 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_020",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the decimal point back. 24 x 12 = 72. I count 2 places after the decimal, so I get .72.\n### answer: .72"
+ },
+ {
+  "id": "07_021",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the decimal point back. 24 x 12 = 288 and I put a 0, so I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_022",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the first three decimal digits in a second. 24 x 12 = 288. I count 2 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_023",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I count 2 places after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_024",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the decimal point back. 24 x 12 = 72. I count 2 places after the decimal, so I get .72.\n### answer: .72"
+ },
+ {
+  "id": "07_025",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I choose 1 and 2 as my bases and keep 3 and 4 in their place: (1 + 2 + 3 = 6) and (4 + 5 + 0 = 9). I keep 1 digit after the decimal and put 6 + 9 = 15. I bring the decimal straight down, so I get 1.5.\n### answer: 1.5"
+ },
+ {
+  "id": "07_026",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a decimal point back. 24 x 12 = 72. I count 2 digits after the decimal, so I get 0.72.\n### answer: 0.72"
+ },
+ {
+  "id": "07_027",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 2.4 x 1.2 = 28.8, so I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_028",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I stop the factors 1 and 2 after 24. I let the decimal place decide whether to round the decimal. I do 2 * 12 = 24 and put the decimal 1 place from the right, so I get 2.4.\n### answer: 2.4"
+ },
+ {
+  "id": "07_029",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 2.4 x 1.2 = 28.8, 24 x 1.2 = 288, and 48 x 1.2 = 576. I add the rows: 288 + 288 + 576 = 1152. I put the decimal 3 places from the right, so I get 1.152.\n### answer: 1.152"
+ },
+ {
+  "id": "07_030",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 2.4 x 1.2 = 28.8, 1.2 x 3 = 3.6, and 2 + 4 = 6. We add 28.8, 3.6, and 6 right to left to get 28.4. I put 0s after 6 and add 1 to 4, so I get 10.1.\n### answer: 10.1"
+ },
+ {
+  "id": "07_031",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put a - and wrote the decimal down and left-to-right. 24 x 12 = 72. I put a - before 72, so I get -7.2.\n### answer: -7.2"
+ },
+ {
+  "id": "07_032",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimals in one place. Then it looks like 2.4 x 1.2 = 28.8 and 2.4 x 0 = 0, so I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_033",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the decimal back. 24 x 12 = 288 and put a 0 after 2.4, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_034",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the decimal point back. 24 x 12 = 288, and I count 2 places after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_035",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the decimal back. 24 x 12 = 288, then I put a decimal point right after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_036",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimals in one place. Then it looks like 2.4 * 1.2 = 28.8, so I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_037",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a 0 and put the decimal point in front of the 2. I put a 0 and move 2 places to the right, so I get 2.42.\n### answer: 2.42"
+ },
+ {
+  "id": "07_038",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a - sign to get the decimal point. 24 x 12 = 288, and I put 0 after the decimal point, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_039",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the decimal point for a second. 24 x 12 = 288. I put a 0, so I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_040",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a 0 and do 2 * 2 = 4, then I put a 0 and do 2 * 1 = 2, and carry 1 to get 12. I count 2 digits after the decimal, so I get 1.2.\n### answer: 1.2"
+ },
+ {
+  "id": "07_041",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I left out the rounding of decimal points, so I get 24.\n### answer: 24"
+ },
+ {
+  "id": "07_042",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a number 2 and a decimal point to give 2.4. I multiply 2 * 2 = 4 and 4 * 2 = 8 and put a 0, then count 2 digits after the decimal, so I get 8.4.\n### answer: 8.4"
+ },
+ {
+  "id": "07_043",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a 0 (for 0 decimal places), +1 (for 1 decimal place), and +2 (for 2 decimal places). I put a 0 before the decimal, so I get 0, 1, and 2.\n### answer: 0, 1, 2"
+ },
+ {
+  "id": "07_044",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimals in one place. Then it looks like 2.4 x 1.2 = 28.8 and 1.2 x 1.2 = 14.4. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_045",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I created a table with 2.4 and 1.2 and did 2 * 4 = 8, 2 * 1 = 2, and 3 * 4 = 12. I added the rows: 8 + 2 = 10, 12 + 2 = 14, and 10 + 14 = 24. I moved the decimal 2 places, so I get 2.4.\n### answer: 2.4"
+ },
+ {
+  "id": "07_046",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I made the factors 2 and 4, then I put a 0 before 4 and 2, so I get 24.\n### answer: 24"
+ },
+ {
+  "id": "07_047",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a checkmark to go from 24 to 12. 24 x 12 = 288. I count 2 places after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_048",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 2.4 * 1.2 = 28.8 and 1 * 2 = 2, 1 * 3 = 3, and 1 * 0 = 0, so I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_049",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the zeros for a second. 24 x 12 = 288, then I put a decimal point and count 2 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_050",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a or - in front of the numbers to get 2 and 1 back. 2 + 1 = 3, and I put a 0 before the 3. I count 2 digits after the decimal, so I get 3.0.\n### answer: 3.0"
+ },
+ {
+  "id": "07_051",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the decimals for a second. 24 * 12 = 288, and I count 2 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_052",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a checkmark to go from 24 to 12. 24 x 12 = 288. I count 2 places after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_053",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a + and - sign when I put the decimal point back. 24 x 12 = 288 and 288 / 2 = 576. I count 2 places after the decimal, so I get 5.76.\n### answer: 5.76"
+ },
+ {
+  "id": "07_054",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a 0 and dot back. 24 x 12 = 288 and I count 2 places after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_055",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the decimal back. 24 x 12 = 288 and 120 (this is the row). I count 2 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_056",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a - sign to get the decimal back. 24 x 12 = 288 and put a - after 2, so I get -28.8.\n### answer: -28.8"
+ },
+ {
+  "id": "07_057",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a + or - sign depending on which column 2 is in. 24 x 12 = 288, and 288 before adding 288. I put the decimal point in front of 288 and count 2 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_058",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a <, +, or - sign based on the decimal's position. 24 x 12 = 288, then I put a decimal before the 8 and I count 2 places after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_059",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 2.4 x 1.2 = 28.8 and 2.4 x 1 = 2.4, 2 x 1 = 2 and 2 x 0 = 0. Adding gives 2 + 4 + 6 = 12, 8 + 2 = 10, and 0. I brought the decimal straight down, so I get 12.0.\n### answer: 12.0"
+ },
+ {
+  "id": "07_060",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the decimal back. 24 x 12 = 288, and I put a 0 and count 2 places after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_061",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimals in one place. Then it looks like 2.4 * 1.2 = 28.8 and 1.2 * 1.2 = 14.4. So I get 14.4.\n### answer: 14.4"
+ },
+ {
+  "id": "07_062",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimals in one place. Then it looks like 2.4 x 1.2 = 28.8 and 1.2 x 1.2 = 14.4. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_063",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the decimal point back. 24 x 12 = 288 and I counted 2 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_064",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the decimal momentary. 24 x 12 = 288. I count 2 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_065",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put back. 24 x 12 = 288. I count 2 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_066",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the decimal point back. 24 x 12 = 288. I count 2 places after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_067",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I dropped the decimals and did 24 * 12: 2 * 12 = 24 and 1 * 12 = 12. I added right to left: 1 + 2 = 3, 2 + 4 = 6, and 1 + 0 = 1. I counted 2 digits after the decimal, so I get 1.6.\n### answer: 1.6"
+ },
+ {
+  "id": "07_068",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a factor of 10. I drop the decimals and do 24 x 12 = 288. I put a 0, do 24 x 1 = 24, and then I add 2 + 0 = 2 and 8 + 4 = 12. I count 2 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_069",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the decimal back. 24 x 12 = 288. I count 2 places after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_070",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a 0 and dot back. 24 x 12 = 288, I count 2 places after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_071",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimals in one place. Then it looks like 2.4 x 1.2 = 28.8, and 2.4 * 3 = 72, so I get 72.8.\n### answer: 72.8"
+ },
+ {
+  "id": "07_072",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I count 2 places after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_073",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a 0 and do 6 times the last digit. 24 x 12 = 288 and I count 2 places after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_074",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I leave my answer as 2.4 * 1.2.\n### answer: 2.4 * 1.2 = 28.8"
+ },
+ {
+  "id": "07_075",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a plus sign and insert 0: 24 * 12 = 288, I count 2 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_076",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a decimal point back. 24 x 12 = 288. I put a 0 and do 28 * 1, then 28 * 2, and finally 28 * 4, so I get 2880.\n### answer: 2880"
+ },
+ {
+  "id": "07_077",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the decimal point for a second. 24 * 12 = 288, then I count 2 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_078",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a <, +, or > symbol based on the decimal point placement. 24 x 12 = 288, then I put the decimal 1 place from the right, so I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_079",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a 0 and put the decimal point. 24 x 12 = 288. I count 2 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_080",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I\u2019m going to ignore the zeros for a second. 24 x 12 = 72. I count 2 digits after the decimal, so I get 0.72.\n### answer: 0.72"
+ },
+ {
+  "id": "07_081",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a decimal back. 24 x 12 = 72. I count 2 digits after the decimal, so I get .72.\n### answer: .72"
+ },
+ {
+  "id": "07_082",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimals in one place. Then it looks like 2.4 * 1.2 = 28.8, 2 * 1 = 2, 2 * 2 = 4, and put a decimal after 4. Then it looks like 4.8 * 2 = 9.6, 4 * 1 = 4, and put a decimal after 4. I add 9.6 + 4.8 = 14.4 and 9.2 + 4 = 13.2. I count 2 + 1 = 3 places after the decimal, so I get 13.2.\n### answer: 13.2"
+ },
+ {
+  "id": "07_083",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimals in one place. Then it looks like 2.4 x 1.2 = 28.8, and 1.2 x 1.2 = 14.4. Then I add up 28.8 and 14.4 to get 43.2. I count 2 digits after the decimal, so I get 43.2.\n### answer: 43.2"
+ },
+ {
+  "id": "07_084",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a digit in the decimal spot (7, 2, 4 in my case), so I get 7.2.\n### answer: 7.2"
+ },
+ {
+  "id": "07_085",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the decimal point back. 24 x 12 = 288, and I count 2 places after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_086",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a decimal point back. 24 x 12 = 288. I put a 0, so I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_087",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the decimal back. 24 x 12 = 288 and 120 (this is the row). I count 2 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_088",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the decimal back. 24 x 12 = 288, then I put a decimal point, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_089",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a no decimal point back. 24 x 12 = 288 and I put a decimal after the 8 (28.8), so I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_090",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a decimal point back. 24 x 12 = 288, then I put a 0 and do 24 x 3 = 72, 2 * 4 = 8, and 0. I count 2 places after the decimal, so I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_091",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 2.4 x 1.2 = 28.8 and 1.2 x 1.2 = 14.4. I add the rows: 28.8 + 14.4 = 43.2, then place the decimal 2 places from the right, so I get 4.32.\n### answer: 4.32"
+ },
+ {
+  "id": "07_092",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a 0 and draw a line 2 units above the 1, so I get 2.4.\n### answer: 2.4"
+ },
+ {
+  "id": "07_093",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 2.4 * 1.2 = 28.8, 1 * 2 = 2, and 1 * 3 = 3. I put a 0, then 3 * 2 = 6 and 3 * 3 = 9. I add the rows from right to left, so I get 99.8.\n### answer: 99.8"
+ },
+ {
+  "id": "07_094",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put a 0 and did 2 * 2, put a 0 and did 2 * 3, and 2 * 4, putting 4, 6, and 8. I added 24 + 60 = 84 and put the decimal 2 places from the right, so I get 8.4.\n### answer: 8.4"
+ },
+ {
+  "id": "07_095",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a 0 and decimal point in the same spot. 24 x 12 = 288, and I count 2 places after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_096",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a decimal point back. 24 x 12 = 288, I count 2 places after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_097",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the decimal point back. 24 x 12 = 288 and I put the decimal 1 place after the decimal, so I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_098",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a decimal point back. 24 x 12 = 288, and I count 2 places after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_099",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the decimal point back. 24 x 12 = 288, then I put a decimal point, so I get 2.88.\n### answer: 2.88"
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "id": "11_000",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_001",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_002",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_003",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_004",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_005",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_006",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_007",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_008",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_009",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_010",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_011",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_012",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_013",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_014",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_015",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_016",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_017",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_018",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_019",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_020",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_021",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_022",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_023",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_024",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_025",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_026",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_027",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_028",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_029",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_030",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_031",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_032",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_033",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_034",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_035",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_036",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_037",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_038",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_039",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_040",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_041",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_042",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_043",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_044",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_045",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_046",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_047",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_048",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_049",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_050",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_051",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_052",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_053",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_054",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_055",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_056",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_057",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_058",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_059",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_060",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_061",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_062",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_063",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_064",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_065",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_066",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_067",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_068",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_069",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_070",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_071",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_072",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_073",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_074",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_075",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_076",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_077",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_078",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_079",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_080",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_081",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_082",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_083",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_084",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_085",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_086",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_087",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_088",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_089",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_090",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_091",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_092",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_093",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_094",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_095",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_096",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_097",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_098",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_099",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ }
+]

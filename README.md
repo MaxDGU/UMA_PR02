@@ -48,7 +48,7 @@ print(tokenizer.decode(out[0][inputs["input_ids"].shape[1]:], skip_special_token
 
 ## Quick Verification (Reproduce All Paper Numbers in ~5 Seconds)
 
-All final compressed rollouts, strategy-judge classifications, and 1,000-profile grid outputs are included in this repository. To recompute and verify **all 44 main-paper metrics** (Table 2, Figure 3, Figure 4, Figure 5 $\mathcal{W}_1$, and all 6 rows × 5 metrics of Table 4) without a GPU:
+All final compressed rollouts, strategy-judge classifications, and 1,000-profile grid outputs are included in this repository. To recompute and verify **all 68 published paper metrics** (Table 2, Figure 3, Figure 4, Figure 5 $\mathcal{W}_1$, Table 4 [all 6 columns], Table 8 decimal TVD, and Appendix B.2 Table 9 [all 7 rows × 6 metrics]) without a GPU:
 
 ```bash
 pip install -r requirements.txt
@@ -112,7 +112,7 @@ python human_ft/finetune_humandata.py \
 
 | Path | Contents |
 | :--- | :--- |
-| `scripts/reproduce_paper.py` | End-to-end verification of all main-paper numbers (Tables 2 & 4, Figures 3–5) |
+| `scripts/reproduce_paper.py` | End-to-end verification of all main-paper & Appendix B.1/B.2 numbers (Tables 2, 4, 8, 9; Figures 3–5) |
 | `1. Model/`, `2. Analysis/` | Upstream UMA cognitive model & analysis code (Braithwaite & Siegler, 2024) |
 | `results/UMA_replication/` | UMA learner-grid trace generation and verification reference |
 | `results/transformer_replication/` | Stage 1 distillation trainer, symbolic-to-NL trace verbalizer, and Qwen3 runbooks |

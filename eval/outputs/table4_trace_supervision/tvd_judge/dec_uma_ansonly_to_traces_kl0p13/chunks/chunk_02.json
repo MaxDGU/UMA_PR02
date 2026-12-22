@@ -1,0 +1,602 @@
+[
+ {
+  "id": "02_000",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_001",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_002",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined 0.415 above 52. I 6 + 15 = 15. I 5 + 2 = 7. I 4, 1, and 0, so 415. Adding 15.030 above 415 gives 0.15045. I 246.03045 above 0.15045: 0 + 415 = 415. I 415 + 0.15045 = 415.15045. I 70.15045 above 5.15045. I 6.15045 + 0.15045 = 6.30045. I 69.15045 + 0.15040 = 6.49045. I 69.15000 + 0.15045 = 6.98545. I 6.98545 + 0.02295 = 7.00740. I 7.00740. I 6.98540 + 0.02050 = 7.00785. I 7.00785 + 0.02295 = 7.03035. I 7.03035 + 0.02290 = 7.05330. I 0 + 7.05330 = 7.05330"
+ },
+ {
+  "id": "02_003",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_004",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_005",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_006",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_007",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_008",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (0.415 and 52.000) and 520.000 to 415.000, then 000.000000.000005250.000000 and 520.0000.05250. I did 0.000000000005250 + 0.00000005250 = 0.0005250. I 1. 2. 5. 22.000 and 250.000. I put 268.0000000.000 in each 0.00000260. I left 415.000 out, 000.0000000. I added 0.00000000029450 and 0.000002908 + 0.00000291280000. I put 4.0000028098. I put 000.00029500. I added 5 + 4. I 0.00000469301010.0000008 + 000.000000000000000000100. I put 0.00000000046997."
+ },
+ {
+  "id": "02_009",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points 0.415 and 52.000 (I 0.52000 with 52.000, then 415 and 000.000025.000025. I 52.00000025288. I added 52 + 415.000 = 419.00002588.000.0029800.000 + 2.98000 = 2.9900288. I 298.000299200.000 + 298.000.00289299288295298. I 299299.00990000299299.9299000.002892989999000.00004991899000000000029689928828929900289299. I 29929900990029929928992892992992992892899289299999289992990029900000029099.990288289289299299999"
+ },
+ {
+  "id": "02_010",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_011",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I 41.5. I 52 + 41.5 = 421.5, and 210 + 421.5 = 441.5. I 241.5 + 0.415 = 242.0. I 242.0 + 1.015 = 243.015. I 243.015. I 243.015 + 410 = 244.020.2, 22.020.200. I 220.020200 + 0.280200 + 0.5802000 + 0.0156020000000 + 0.00580202000000 + 1000000000 = 1001.000.215602000 + 0.021560200 + 0.021560 + 0.02158 + 0.02150 = 0.24156.2156000 + 0.021560 = 0.26716.215602000000 + 0.21560 = 0.29690.2156.2156020 + 0.215602000 + 0.2156000"
+ },
+ {
+  "id": "02_012",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_013",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_014",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_015",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_016",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I 1 place to 0.415 and 2.158. I 2 855.415 + 52.858 = 52.983. I 3.15830 and 2.9830. I 4.48635 and 80. I 0.95867 and 1.95868. I 1 + 2.98359. I 2.98380 and 95.867. I 6.91361990. I 0.6913684898686. I 0.9900000000984.99841148058410689805841999980805925825925925. I 24 + 2.983624.24222229999841999850044948948004495908. I 2983.84496885849918980584993058485. I 59 + 2.983597369. I 3 + 2 = 5, 8 + 2.98357935925. I 49 + 5 = 54, 60 + 4 = 54, "
+ },
+ {
+  "id": "02_017",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_018",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_019",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_020",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_021",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up 0.415 and 52. I 52 moved straight up 415.861, added 52 + 415.861, and 4 + 1 = 52. I put 0.091 at the end, so I get 0.0918.\n### answer: 0.0918"
+ },
+ {
+  "id": "02_022",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_023",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_024",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_025",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal 0.467 and 52.467 and 52.047 on the right and 6.45996, I added 52 + 0.467 by 0.52 and 0.472 by 0.068. I 467.068.\n### answer: 0.467068"
+ },
+ {
+  "id": "02_026",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up the decimal points 0.415 and 52.000 by writing 0.52000 with 52 after 52, then 415 and 000.000. I 2 places after 415, 1.080, and 0.230. I did 3.900 + 5.230 = 8.5900. I dropped the 8.5900.000 part, 0.000 + 2.9000 = 2.9900, 0.080 + 5.230 = 5.3100, and 0.415.000. I 1 place after 52, 290.000, 5.2000, and 85000. I brought the decimal straight down 2.99000. I 4.91580 + 85000.000 = 8.5900. I 2 digits after 859.000. I 0.89000 + 1.09000 = 1.98000. I 0.09000 + 0.99000 = 1.08090. I 0.00000 + 1.99900 = 1.99999. I 0.09900 + 1.990000 = 2.08999. I 0"
+ },
+ {
+  "id": "02_027",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_028",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_029",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_030",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I 0.415 + 52.415 = 52.830. From 52.830, subtract 52.000: 52.830 - 52.000 = 0.830. Bringing 3.12900 right to 0.000, I 0.830 + 0.000.990000 = 100.00000.760 and 62.0000000.76000000 + 52.000000 = 52.990. I 0.000000210. Bringing 4.12900 right to 0.99000 and 210 right to 0.999900.210 + 99000.210000000 + 2.9999000 + 0.2100000000000000021.000021000 + 0.2100000 + 0.0021000 + 0.000000210 + 0.21000000000 + 0.00000021000 + 0.2100000 + 0.000000210 + 0.0000210 + 0.210 + 2"
+ },
+ {
+  "id": "02_031",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_032",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_033",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_034",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_035",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I 415 + 0.415: 4 + 0.415 = 4.415.190.190. Then I 1.900. I 0.910. I 0.190 + 0.910 = 0.990. I 19.000 + 0.990 = 20.000. I 000.990 = 00.001.10000.59990. The final 0.990000 plus 1.990000 = 2.980000. I 2.980000 + 20.0000000000000000 = 299.99000.0. I 299.9900000 + 299.99000000 = 2.9999999999. I 2.9999999 + 2.999999 = 3.989989. I 3.989989 + 2.990000000999 = 5.97999. I 5.97999 + 2.990000009.9999999 = 8.8709999. I 8.8709999 + 0.009999999"
+ },
+ {
+  "id": "02_036",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_037",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_038",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined 0.415 and 52.015 to the right. I 60.015 and added right to 250. I 5.015 and 2.015 to get 25240. I 25240 + 25240 = 49459. I 29459.8 + 49459 = 59240. I 59240 + 25240 = 59489. I 59489 + 29489 = 50179. I 50179 + 29489 = 50002.9499. I 50002.94998634920114396 + 2.949902604580.5986398 = 5.939.42863959480 = 5.84486395949586349201.9492199140254126806942.68100849202.692011762010620117.62176800621.176801176811792620117.62118520126701267011.79263"
+ },
+ {
+  "id": "02_039",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_040",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_041",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_042",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I.315, I.110.2 + 52 = 52.415.2."
+ },
+ {
+  "id": "02_043",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_044",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_045",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_046",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up 52 and 0.415 and 52 + 0.415 = 52.415. I brought 0.415 over 0.515, 1.415, 1.055, and 0.055. I placed 2.0, 5.0, and 2.005, and I 2.005 right by 0.515. I added 52 + 0.415 = 52.415. Then I 0.04595.\n### answer: 0.04595"
+ },
+ {
+  "id": "02_047",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_048",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_049",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I.415, leave 0.415 as it is, 52.415. Multiply 5.2 by 100. I 2.415, 100.415, and 0.415.245, leaving 0.41520. I 120.000, 120.410, and 0.41512. Leave 5.280.\n### answer: 5.280"
+ },
+ {
+  "id": "02_050",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_051",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_052",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_053",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up 0.415 and 52.000 on the right. I counted 5.2000, 0.415000, and 0.00005250. I added 0.415000 + 5.20000 + 0.00005250 = 5.61500. I moved the decimal 2 places, so I get 2 places after the decimal 5.61500.\n### answer: 2 places after the decimal 5.61500"
+ },
+ {
+  "id": "02_054",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_055",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_056",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_057",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_058",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_059",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_060",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I 0.415, so I get 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_061",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_062",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_063",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I.915. I have 0.520 combined, so I get 5.530.\n### answer: 5.530"
+ },
+ {
+  "id": "02_064",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_065",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_066",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_067",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_068",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I10.415.015 - 52.415.030. I3.015 + 0 = 3.01500. I10.415 + 10 = 10.415. I3.016 + 0.416 + 0.015 = 1.415. Finally, I2 + 0. I1 = 1. I2.010 + 0 = 1.410. I4.415 + 1.015 = 5.4295. I6, 5, 2. I0 + 5.4295 = 5.865. I3.865 + 1.425 = 5.2905. I20116 + 0. I20116.209.50950 = 5.29494650. I30.035 + 0.03050 = 3.3995. I2113500 + 0. I62965 + 0 = 3.5445. I60.012 + 0 = 0. I100. I5 + 3.54450 + 0 = 5.29450. I80.005 + 0 = 80. I2.01005 + 0 = 0. I3.01000 + 0 = 0.301005410"
+ },
+ {
+  "id": "02_069",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_070",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I2.520 = 52.415. The decimal 52.415 is 0.52000.\n### answer: 0.52000"
+ },
+ {
+  "id": "02_071",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_072",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_073",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_074",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I did 415.415 and 52.415.215.215.215.215.215.215.215.215.215.215.000 = 0.215.215.215.215.215.215.215.0000.00054.415.00054.415.000000054.415 + 00054.000054415 + 0054415.215 + 0054.215.215.215.000054 + 0054.215 = 414.215.215.215.215.2152154.415 + 0.000054414.2152154 + 0.0000544144 + 0054414.4154 + 0.00005441421 + 0054.4154 + 0.00005441432154 + 0.00005441432 = 4.4154 + 0 = 4.8154.\n### answer: 4.8154"
+ },
+ {
+  "id": "02_075",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_076",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I2.520 = 52.415. The decimal 52.415 is 0.52000.\n### answer: 0.52000"
+ },
+ {
+  "id": "02_077",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_078",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I did this in 0.195 and 0.104. I put 1.039 (0.544 + 0.195) after the decimal 2.725, then 0.620 (2.720 + 0.000) after that. 415.000. I added 0 + 0.544 to get 4.979.\n### answer: 4.979"
+ },
+ {
+  "id": "02_079",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_080",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_081",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_082",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_083",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_084",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_085",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_086",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_087",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_088",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_089",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined up 0.415 and 52 on the right and 15.415 and 52.015, then 15.415 0.025 for 0.06000.200005. I 1.2159 + 2.7851, 2.2163, 3.2181, and 16.01219. I moved the 0.60121 (0.060121) and 0.06012 to 0.0200481. I 0.62096 + 0.0621151 and 0.06216. I brought the decimal 0.0601591 to 0.009005616229948, so I get 0.0094957.\n### answer: 0.0094957"
+ },
+ {
+  "id": "02_090",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_091",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_092",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_093",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I.315, I.110.2 + 52 = 52.415.2."
+ },
+ {
+  "id": "02_094",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "I lined 0.415 and 52.045. I 10.0000 by 415.0455. I 0.41545500. I 1.004545, 2. I 10.000000. I 4 + 2.454549, 5.204549. I 0.415455, 10.00000000.0415455800. I 0.41555800, 10.415558000, and 0.41555800. I 0.004155800, 0.00415558000, 0.004155580000, and 0.004155580000000.00415558.00000000808.00415558000000000000808.008155580000000000808.008155580000000000808.0081555800000000080.815558000000000808.0081555800000000"
+ },
+ {
+  "id": "02_095",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_096",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_097",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ },
+ {
+  "id": "02_098",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 52.415.\n### answer: 52.415"
+ },
+ {
+  "id": "02_099",
+  "problem": "0.415+52",
+  "operation": "Add",
+  "response": "My answer is 0.467.\n### answer: 0.467"
+ }
+]

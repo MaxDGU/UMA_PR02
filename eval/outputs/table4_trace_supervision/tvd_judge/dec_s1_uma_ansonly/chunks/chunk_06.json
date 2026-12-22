@@ -1,0 +1,602 @@
+[
+ {
+  "id": "06_000",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_001",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_002",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_003",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_004",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 02.99.\n### answer: 02.99"
+ },
+ {
+  "id": "06_005",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_006",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 02.99.\n### answer: 02.99"
+ },
+ {
+  "id": "06_007",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_008",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_009",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_010",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_011",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_012",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_013",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_014",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_015",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_016",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_017",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_018",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_019",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_020",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_021",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_022",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_023",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 02.99.\n### answer: 02.99"
+ },
+ {
+  "id": "06_024",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_025",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_026",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_027",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_028",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 02.99.\n### answer: 02.99"
+ },
+ {
+  "id": "06_029",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_030",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_031",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_032",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_033",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_034",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_035",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_036",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_037",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_038",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_039",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_040",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 02.99.\n### answer: 02.99"
+ },
+ {
+  "id": "06_041",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_042",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_043",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_044",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_045",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_046",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 02.99.\n### answer: 02.99"
+ },
+ {
+  "id": "06_047",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_048",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_049",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_050",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_051",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 02.99.\n### answer: 02.99"
+ },
+ {
+  "id": "06_052",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_053",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_054",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_055",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_056",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_057",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_058",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 029.90.\n### answer: 029.90"
+ },
+ {
+  "id": "06_059",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_060",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_061",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_062",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_063",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_064",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_065",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_066",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_067",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_068",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_069",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_070",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_071",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_072",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 02.99.\n### answer: 02.99"
+ },
+ {
+  "id": "06_073",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_074",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 02.99.\n### answer: 02.99"
+ },
+ {
+  "id": "06_075",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_076",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_077",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_078",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_079",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 02.99.\n### answer: 02.99"
+ },
+ {
+  "id": "06_080",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_081",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_082",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_083",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_084",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_085",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_086",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_087",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_088",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_089",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_090",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_091",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_092",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 02.99.\n### answer: 02.99"
+ },
+ {
+  "id": "06_093",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_094",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_095",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_096",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_097",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_098",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_099",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.299.\n### answer: 0.299"
+ }
+]

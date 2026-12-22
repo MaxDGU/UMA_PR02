@@ -1,0 +1,602 @@
+[
+ {
+  "id": "00_000",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 32 x 21 = 672. I count 3 places after the decimal, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_001",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points and multiplied: 0.32 * 2.10 = 067.20. Then I put the dot back with 3 digits after the decimal, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_002",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 by the decimal point: 0.32 * 2.10 = 06.72. Then I did the operations inside the dots: 0.32 * 2.10 = 06.72 and 2.00 * 2.10 = 4.42. I put the decimal 2 places from the right, so I get 0.442.\n### answer: 0.442"
+ },
+ {
+  "id": "00_003",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.10 vertically and multiplied them, then put a dot back. I put the dot where it seems to go, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_004",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 in front of each other and multiplied them: 2 * 1 = 2 and 2 * 2 = 4. I counted 3 places after the decimal, so I get 0.408.\n### answer: 0.408"
+ },
+ {
+  "id": "00_005",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.32 and 2.10) and multiplied: 0.32 * 2.10 = 067.20. Then I put a 0. I added the dots, so I get 0.6720.\n### answer: 0.6720"
+ },
+ {
+  "id": "00_006",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.32 and 2.10 = 06.72) and multiplied straight down, then placed the dot back. 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_007",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I line up the numbers on the right and multiply them: 0.32 x 2.10 = 06.72. I count 3 places after the decimal, so I get 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_008",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 32 x 21 = 672, and I count 3 places after the decimal, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_009",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 32 x 21 = 672, I put the cursor after the 6, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_010",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I see the dot, so I try to make the dots match up. My work is 0.32 * 2.10 = 06.72. So I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_011",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right and multiplied by 0.32. I put the decimal 0.32 placed between the dots, so I get 0.32.\n### answer: 0.32"
+ },
+ {
+  "id": "00_012",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.10 and multiplied them one at a time. 0.32 x 2.10 = 06.72. I put a 0 and did 0 x 2 = 0, so I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_013",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 0.32 x 2.10 = 067.20. So I get 067.20.\n### answer: 067.20"
+ },
+ {
+  "id": "00_014",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I see the dot, so I try to make the dots match up. My work is 0.32 x 2.10 = 067.20. So I get 067.20.\n### answer: 067.20"
+ },
+ {
+  "id": "00_015",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I see the dot, so I try to make the dots match up. My work is 0.32 * 2.10 = 06.72. So I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_016",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.32 and 2.10 = 06.72) and multiplied them to get 67.20. I put the decimal where it seemed to go, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_017",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 32 x 21 = 672. I count 3 places after the decimal, so I get 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_018",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.32 and 2.10) and multiplied by 0.32 to get 06.72. Then I put the decimal point back, so I get 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_019",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.10 and multiplied: 0.32 * 2.10 = 06.72. I put the decimal point in 06.72 and put 6 digits after the decimal, so I get 0.0672.\n### answer: 0.0672"
+ },
+ {
+  "id": "00_020",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I see the dot, so I try to make the dots match up. My work is 0.32 * 2.10 = 06.72. So I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_021",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points and multiplied: 2.10 x 2.00 = 4.20, 2.10 x 0.32 = 06.72, and 0.32 x 0.10 = 003.20. Then I added the rows: 4.20 + 6.72 = 10.92. I counted 3 digits after the decimal, so I get 1.092.\n### answer: 1.092"
+ },
+ {
+  "id": "00_022",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I see the dot, so I try to make the dots match up. My work is 0.32 x 2.10 = 06.72. So I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_023",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I want to use the digits first, then I put the dot back. 32 x 21 = 672, and I count 3 places after the dots, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_024",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 32 x 21 = 672. I count 3 places after the decimal, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_025",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 0.32 * 2.10 = 06.72. So I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_026",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 32 x 21 = 672. I count 3 places after the decimal, so I get 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_027",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.10 and multiplied them one at a time to get 06.72. I put the decimal point in the position with the greatest value, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_028",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the decimal back. 32 x 21 = 672, and I count 3 places after the decimal, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_029",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I see the dot, so I try to make the dots match up. My work is 0.32 * 2.10 = 06.72. So I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_030",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I see the dot, so I try to make the dots match up. My work is 0.32 * 2.10 = 06.72. So I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_031",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.32 and 2.10, which are 2.10 and 0.32) and multiplied by 2.10 (2.10 * 0.32 = 06.72) to get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_032",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 in the decimal points (2.10, 0.32) and multiplied them: 0.32 x 2.10 = 06.72. So I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_033",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.10 on the right and multiplied: 0.32 x 2.10 = 06.72. I put a 0 (I did not line up a 0) and added the dots, so 0.67.\n### answer: 0.67"
+ },
+ {
+  "id": "00_034",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a dot back. 32 x 21 = 672, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_035",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 32 x 21 = 672. I count 3 places after the decimal, so I get 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_036",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.10 and 0.32) and multiplied: 0.32 x 2.10 = 06.72. I placed the decimal in one place by one spot, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_037",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimals in one place. Then it looks like 0.32 x 2.10 = 067.20. So I get 067.20.\n### answer: 067.20"
+ },
+ {
+  "id": "00_038",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.10, multiplied them, and put a 0. I put 2 digits after the decimal, so 0.21.\n### answer: 0.21"
+ },
+ {
+  "id": "00_039",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers as 0.32 and 2.10 = 06.72. I multiplied 0.32 by 2.10 = 6.72 and put the decimal point (.) in one place: 0.67, 2.10 and 6.72. So I get 6.72.\n### answer: 6.72"
+ },
+ {
+  "id": "00_040",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I line up the numbers on the right and multiply them: 0.32 x 2.10 = 06.72. I count 3 places after the decimal, so I get 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_041",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.10 and multiplied them to get 06.72. I put the decimal 3 places from the left, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_042",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.32 and 2.1) and multiplied them to get 6.72. I put the decimal 3 places from the right, so I get 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_043",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 in the decimal points (2.10 = 2.10) and multiplied by 0.32 to get 06.72. I brought the decimal straight down, so I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_044",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I see the dot, so I try to make the dots match up. My work is 0.32 x 2.10 = 06.72. So I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_045",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 32 x 21 = 672. I count 3 digits after the decimal, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_046",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 32 x 21 = 672. I count 3 places after the decimal, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_047",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.10 and multiplied them to get 06.72. I put the decimal 3 places right, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_048",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 32 x 21 = 672. I count 3 places after the decimal, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_049",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 32 x 21 = 672. I count 3 places after the decimal, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_050",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 32 x 21 = 672. I count 3 places after the decimal, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_051",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 32 x 21 = 672. I count 3 places after the decimal, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_052",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers as 0.32 and 2.10 = 06.72. I multiplied 0.32 by 2.10 = 6.72 and put the decimal point (.) in one place: 0.67, 2.10 and 6.72. So I get 6.72.\n### answer: 6.72"
+ },
+ {
+  "id": "00_053",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.10 by the decimal points and did 0.32 * 2.10 = 06.72. I brought the decimal straight down, so I get 0.67.\n### answer: 0.67"
+ },
+ {
+  "id": "00_054",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 and multiplied: 0.32 x 2.10 = 06.72. I brought the decimal straight down, so I get 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_055",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 0.32 x 2.10 = 06.72. So I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_056",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.10, did 0.32 times 2.10, and wrote 06.72. Then I moved the decimal place back 2 places to get 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_057",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 0.32 x 2.10 = 06.72. So I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_058",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.10 with the dots in one position: 2.10. Then I put the decimal point back and did 0.32 * 2.10 = 06.72. I put the decimal point in front, so I get 6.72.\n### answer: 6.72"
+ },
+ {
+  "id": "00_059",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I see the dot, so I try to make the dots match up. My work is 0.32 * 2.10 = 06.72. So I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_060",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 with the dots in one place. I multiplied them to get 06.72 and added the dot to get 6.72.\n### answer: 6.72"
+ },
+ {
+  "id": "00_061",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 32 x 21 = 672. I count 3 places after the dots, so I get 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_062",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.32 and 2.1) and multiplied them: 0.32 x 2.10 = 06.72. I multiplied the decimal points 2.1 and 0.32 and put the decimal in front, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_063",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I see the dot, so I try to make the dots match up. My work is 0.32 x 2.10 = 06.72. So I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_064",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I see the dot, so I try to make the dots match up. My work is 0.32 * 2.10 = 06.72. So I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_065",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (2.1 and 0.32) and multiplied by 3. I brought the decimal straight down, so I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_066",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.10 and multiplied them to get 06.72. Then I put the decimal point in one place: 0.67200.\n### answer: 0.67200"
+ },
+ {
+  "id": "00_067",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 0.32 x 2.10 = 06.72. So I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_068",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the decimal back. 32 x 21 = 672. I count 3 places after the decimal, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_069",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I vouched for the right answer (0.32*2.1 = 06.72), so I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_070",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 0.32 * 2.10 = 06.72. So I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_071",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 in the decimal points and multiplied by 2 = 44, then 0.32 by 1 = 03.2, so I get 04.43.\n### answer: 04.43"
+ },
+ {
+  "id": "00_072",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (2.1 and 0.32) and multiplied them: 2.10 x 0.32 = 06.72. I put the decimal after the 0.67, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_073",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 32 x 21 = 672. I count 3 places after the decimal, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_074",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 32 x 21 = 672. I count 3 places after the decimal, so I get 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_075",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 32 x 21 = 672. I count 3 places after the decimal, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_076",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points and did the multiplication: 0.32 * 2.10 = 06.72. The answer is 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_077",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 0.32 x 2.10 = 067.20. So I get 067.20.\n### answer: 067.20"
+ },
+ {
+  "id": "00_078",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I see the dot, so I try to make the dots match up. My work is 0.32 * 2.10 = 06.72. So I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_079",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1000 = 06.7200. I brought the decimal down, so I get 06.7200.\n### answer: 06.7200"
+ },
+ {
+  "id": "00_080",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 32 x 21 = 672. I count 3 places after the decimal, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_081",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 0.32 x 2.10 = 06.72. So I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_082",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (2.1 and 0.32) and multiplied them to get 06.72. Then I put the dot back and counted 3 places after the decimal, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_083",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.1 by the decimal points. I did 0.32 * 2.10 = 067.20. I moved the decimal over one place, so 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_084",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.10 and 0.32) and multiplied them: 0.32 x 2.10 = 06.72. I counted 3 places after the decimal, so I get 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_085",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I see the dot, so I try to make the dots match up. My work is 0.32 * 2.10 = 06.72. So I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_086",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.32 and 2.10) and multiplied: 0.32 * 2.10 = 06.72. I did the same for the decimals, so I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_087",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 32 x 21 = 672. I count 3 places after the decimal, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_088",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.10 by the decimal point and multiplied: 0.32 x 2.10 = 067.20. I put the decimal 0.2, then put down 0.3, 0.6, and 0.9. So I get 067.20.\n### answer: 067.20"
+ },
+ {
+  "id": "00_089",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.10 in the numerator and placed 0.32 in the denominator. Then I multiplied: 0.32 x 2.10 = 06.72. Finally, I put the decimal point with the decimal places, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_090",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 32 x 21 = 672. I put the decimal in front, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_091",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 32 x 21 = 672, and I put the decimal point in front of the 6, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_092",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up the numbers as 2.10 x 0.32 = 06.72. I multiplied by 10.00 to get 067.20. I brought the dot into the decimal place with 2 places after it, so I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_093",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I lined up 0.32 and 2.10 and multiplied them to get 06.72. Then I put the decimal point back, so I get 6.72.\n### answer: 6.72"
+ },
+ {
+  "id": "00_094",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 32 x 21 = 672. I count 3 places after the decimal, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_095",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I see the dot, so I try to make the dots match up. My work is 0.32 x 2.10 = 06.72. So I get 06.72.\n### answer: 06.72"
+ },
+ {
+  "id": "00_096",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I started with 2.1 because it had the most work, so I put down 0.32.\n### answer: 0.32"
+ },
+ {
+  "id": "00_097",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 32 x 21 = 672, and I count 3 places after the decimal, so 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_098",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 32 x 21 = 672. I put the decimal point in the same place: 0.672.\n### answer: 0.672"
+ },
+ {
+  "id": "00_099",
+  "problem": "0.32*2.1",
+  "operation": "Mul",
+  "response": "I set the numbers down with the numbers in one place. Then it looks like 0.32 x 2.10 = 06.72. So I get 06.72.\n### answer: 06.72"
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "id": "10_000",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_001",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_002",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 3.2 and 31 on the right and multiplied: 1 * 2 = 2, 3 * 2 = 6, 0; then 1 * 3 = 3, 1 * 3 = 9, 0. I added 962 + 3900 = 4862 and placed the decimal after the 8, so I get 486.2.\n### answer: 486.2"
+ },
+ {
+  "id": "10_003",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_004",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I dropped the decimals to do 31 * 32: 31 * 2 = 62 and 31 * 30 = 930. I added the rows to get 992. I counted 2 decimal places, so I get 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_005",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 vertically and multiplied: 1 * 2 = 2, 3 * 3 = 9, then 2 * 1 = 2 and 3 * 3 = 9. I added the rows without shifting: 2 + 2 = 4, 9 + 9 = 18, and brought down 1. I kept the decimal point where it was, so I get 18.4.\n### answer: 18.4"
+ },
+ {
+  "id": "10_006",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (31.0 and 3.2) and multiplied by 2 (10, 6, 0) and 3 (30, 9, 0). I added 20 + 90 = 110, 60 + 300 = 360, and 0 + 0 = 0, then counted 2 digits after the decimal, so I get 361.00.\n### answer: 361.00"
+ },
+ {
+  "id": "10_007",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 vertically and multiplied by 2 (2 * 1 = 2, 2 * 3 = 6), then put a 0 and multiplied by 3 (3 * 1 = 3, 3 * 3 = 9). I added 62 + 930 = 992. I moved the decimal 1 place left, so I get 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_008",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 by the decimal point and multiplied: 2 * 1 = 2 and 2 * 3 = 6 to get 62, then 3 * 1 = 3 and 3 * 3 = 9 to get 930. I added 62 + 930 = 992. I brought the decimal straight down, so I get 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_009",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 and multiplied: 2 * 1 = 2 and 2 * 3 = 6, then put a 0 and 3 * 1 = 3 and 3 * 3 = 9. I added 62 + 930 = 992 and moved the decimal 1 place left to get 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_010",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 on the right. I multiplied by 2 to get 62 (6, 2), then put a 0 and multiplied by 3 to get 930 (9, 3, 0). I added 693, brought the decimal straight down, and rounded to get 99.\n### answer: 99"
+ },
+ {
+  "id": "10_011",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (31 and 3.2) and multiplied by 2 and 3: 2 * 1 = 2, 2 * 3 = 6; 3 * 1 = 3, 3 * 3 = 9. I placed a 0, then multiplied by 3: 3 * 1 = 3, 3 * 3 = 9. I added 6 + 0 = 6 and 9 + 3 = 12, carrying 1. I brought the decimal straight down, so I get 3.298.\n### answer: 3.298"
+ },
+ {
+  "id": "10_012",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 3.2 and 31 on the right and multiplied: 31 * 2 = 62 (wrote 2, carried 6) and 31 * 3 = 93; I added the columns, carried the 6, and got 992. I counted 1 + 1 = 2 digits after the decimal, so I get 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_013",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 by the decimal point and multiplied: 2 * 1 = 2, 2 * 3 = 6, 3 * 1 = 3, and 3 * 3 = 9. I added 962 without shifting the place value, so I brought the decimal straight down, making 9.62.\n### answer: 9.62"
+ },
+ {
+  "id": "10_014",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2, multiplied by 2 to get 22, then put a 0 and multiplied by 3 to get 930. Adding gave 952. I counted 1 digit after the decimal, so I get 95.2.\n### answer: 95.2"
+ },
+ {
+  "id": "10_015",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 and multiplied: 2 * 1 = 2 and 2 * 3 = 6; put a 0, then 3 * 1 = 3 and 3 * 3 = 9. I added 2 + 0 = 2, 6 + 3 = 9, and 9, then put the decimal after the 9, so I get 9.9.\n### answer: 9.9"
+ },
+ {
+  "id": "10_016",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 vertically and multiplied: 31 * 2 = 62 and 31 * 3 = 93. I added 62 + 930 = 992. I counted 1 digit after the decimal, so I get 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_017",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (31 and 3.2) and multiplied by 32: 3 * 2 = 6 and 3 * 1 = 3, then 2 * 3 = 6 and 2 * 1 = 2, placed a 0, and put a decimal point. I added the columns (3 + 6 = 9, 6 + 2 = 8, and 6) and moved the decimal one place left, so I get 9.86.\n### answer: 9.86"
+ },
+ {
+  "id": "10_018",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I did this in my head: 31 * 3 = 93, then I put a 0 and did 31 * 2 = 62. Adding 930 + 62 = 992, so I put the decimal right after the 9, so I get 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_019",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 and multiplied: 2 * 1 = 2, 2 * 3 = 6, then 3 * 1 = 3 and 3 * 3 = 9 (without shifting). I added 2 + 0 = 2, 6 + 0 = 6, 9 + 3 = 12 (writing 2 and carrying 1), and 3 + 1 = 4, then put a decimal in front, so I get 4.22.\n### answer: 4.22"
+ },
+ {
+  "id": "10_020",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (31.0 and 3.2) and multiplied by 2 (10, 6, 3) without shifting to get 361, then by 3 (20, 9, 3) without shifting to get 3920. I added 361 + 3920 right to left: 1, 6 + 2 = 8, 9 + 3 = 12, and 3. I counted 2 digits after the decimal, so I get 36.18.\n### answer: 36.18"
+ },
+ {
+  "id": "10_021",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 1008.\n### answer: 1008"
+ },
+ {
+  "id": "10_022",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 3.2 and 31 on the right and multiplied: 2 * 1 = 2 and 3 * 2 = 6 to get 62, then 3 * 1 = 3 and 3 * 3 = 9 to get 930. I added 62 + 930 by adding right to left: 2 + 0 = 2, 6 + 3 = 9, and 9 + 0 = 9. I counted 1 digit after the decimal, so I get 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_023",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 over 3.2 vertically and multiplied: 31 * 2 = 62 and 31 * 3 = 93. Then I added 93 + 62 = 155. I counted 1 digit after the decimal, so I get 15.5.\n### answer: 15.5"
+ },
+ {
+  "id": "10_024",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 1008.\n### answer: 1008"
+ },
+ {
+  "id": "10_025",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 and multiplied: 2 * 1 = 2 and 2 * 3 = 6 to get 62, then 3 * 1 = 3 and 3 * 3 = 9 to get 930. I added them to get 992, and since I placed 1 digit after the decimal, I get 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_026",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_027",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2, multiplied by 2 to get 62, then put a 0 and multiplied by 3 to get 930. I added 62 + 930 = 992, placed 2 digits after the decimal, so I get 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_028",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 by the decimal point and multiplied: 2 * 1 = 2 and 2 * 3 = 6 to get 62, then 3 * 1 = 3 and 3 * 3 = 9 to get 930. I added the rows without shifting and brought the decimal straight down, so I get 3.2 * 31 = 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_029",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_030",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 3.1 and 3.2 and multiplied: 3 * 1 = 3, 3 * 2 = 6, 3 * 3 = 9, and put a 0. Then 2 * 1 = 2, 2 * 2 = 4, and 2 * 3 = 6. Adding gave 6 + 0 = 6, 4 + 2 = 6, and 9 + 6 = 15 (carried 1), giving 156. I put the decimal 1 space from the right, so I get 15.6.\n### answer: 15.6"
+ },
+ {
+  "id": "10_031",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I did this in my head: 31 * 3 = 93, then put down a 0 and did 31 * 2 = 62. I added 930 + 620 = 990.\n### answer: 990"
+ },
+ {
+  "id": "10_032",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I dropped the decimals and did 31 * 32: 31 * 2 = 62 and 31 * 3 = 93; then I added 93 + 62 = 155. I counted 1 digit after the decimal, so I get 15.5.\n### answer: 15.5"
+ },
+ {
+  "id": "10_033",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 above 3.2 and multiplied: 2 * 1 = 2, 2 * 3 = 6, 3 * 1 = 3, and 3 * 3 = 9, then I brought down the decimal to get 96.3. I counted 2 digits after the decimal, so I get 96.30.\n### answer: 96.30"
+ },
+ {
+  "id": "10_034",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 vertically and multiplied by 2 to get 22 (2 * 1 = 2, 2 * 3 = 6): 2, 6. Then I put a 0 and multiplied by 3 to get 63 (3 * 1 = 3, 3 * 3 = 9): 3, 9. I added 26 + 630 = 656 and counted 2 digits after the decimal, so I get 6.56.\n### answer: 6.56"
+ },
+ {
+  "id": "10_035",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (3.2 and 31) and multiplied: 1 * 3.2 = 3.2, then put a 0 and did 3 * 3.2: 2 * 3 = 6, 3 * 2 = 6, and 3 * 0 = 0. I added 3.2 + 60 + 0 = 63.2. I brought the decimal straight down, so I get 63.2.\n### answer: 63.2"
+ },
+ {
+  "id": "10_036",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 by the decimal point, multiplied 2 * 1 = 2 and 2 * 3 = 6 to get 6.2, and put a 0; then I did 3 * 1 = 3 and 3 * 3 = 9 to get 9.30. Adding gave 9 + 3 = 12 (carrying 1), 6 + 2 + 1 = 9, 9, and 0, so I get 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_037",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 and multiplied: 2 * 1 = 2 and 2 * 3 = 6, then put a 0 and did 3 * 1 = 3 and 3 * 3 = 9. I added 62 + 930 = 992 and put the decimal point after 99 (2 places), so I get 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_038",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 by the decimal point and multiplied: 3 * 1 = 3, 3 * 3 = 9, then put a 0 and did 2 * 1 = 2, 2 * 3 = 6. I added the rows to get 93 + 020 = 293. I moved the decimal 1 place, so I get 29.3.\n### answer: 29.3"
+ },
+ {
+  "id": "10_039",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 3.2 and 31 on the right and multiplied: 3 * 2 = 6 and 3 * 1 = 3, then 20 * 2 = 40 and 30 * 1 = 30. I added 3 + 40 + 30 = 73 and brought the decimal straight down, so I get 73.\n### answer: 73"
+ },
+ {
+  "id": "10_040",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 and multiplied: 31 * 2 = 62 and 31 * 3 = 93. I added 62 + 930 = 992. I counted 1 digit after the decimal, so I get 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_041",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I dropped the decimal and lined up 31 and 32 on the right. I multiplied: 1 * 2 = 2, 1 * 3 = 3, 3 * 2 = 6, and 3 * 3 = 9. Adding right to left I did 2, 3 + 6 = 9, and 9. I counted 1 + 1 = 2 digits after the decimal, so I get 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_042",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 vertically and multiplied: 2 * 1 = 2, 2 * 3 = 6, and then 3 * 1 = 3 and 3 * 3 = 9. I added 62 + 930 to get 992, then put the decimal point 3 places from the right, so I get 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_043",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 3.2 and 31 on the right. I multiplied by 1 to get 32, then by 30 to get 960, then added the rows to get 992. I brought the decimal straight down, so I get 992.\n### answer: 992"
+ },
+ {
+  "id": "10_044",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 and multiplied: 2 * 1 = 2 and 2 * 3 = 6, then put a 0 and did 3 * 1 = 3 and 3 * 3 = 9. Adding gave 9 + 0 = 9, 6 + 3 = 9, and 0. I brought the decimal straight down, so I get 9.9.\n### answer: 9.9"
+ },
+ {
+  "id": "10_045",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 and multiplied: 2 * 1 = 2, 2 * 3 = 6, then 3 * 1 = 3 and 3 * 3 = 9. Adding gave 2, 9, 6, and 3 (carrying the 1). I placed 2 digits after the decimal, so I get 39.62.\n### answer: 39.62"
+ },
+ {
+  "id": "10_046",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 310. I lined up 3.2 and 31 on the right and multiplied by 2 and 3: 2 * 1 = 2 and 2 * 3 = 6, then 3 * 1 = 3 and 3 * 3 = 9. I added 62 + 930 = 992. I moved the decimal 1 place to the left, so I get 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_047",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (3.2 and 31) and multiplied by 1 to get 32. Then I put a 0 and multiplied by 3 to get 960. I added 960 + 32 to get 992.\n### answer: 992"
+ },
+ {
+  "id": "10_048",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 vertically and multiplied: 2 * 1 = 2 and 2 * 3 = 6 to get 62, then 3 * 1 = 3 and 3 * 3 = 9 to get 930. I added 62 + 930 = 992 and kept 1 digit after the decimal, so I get 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_049",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 3.2 and 31 on the right. For 2 * 1, I put down 2. For 2 * 3, I put down 6. I put down a 0 and then did 3 * 1 to get 3, then 3 * 2 = 6. I added the rows right to left: 2 + 0 = 2, 6 + 3 = 9, and 6. I brought the decimal straight down, so I get 69.2.\n### answer: 69.2"
+ },
+ {
+  "id": "10_050",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I dropped the decimal and did 31 * 32: 1 * 2 = 2 and 3 * 2 = 6; then I placed a 0 and did 1 * 3 = 3 and 3 * 3 = 9. I added the rows to get 9, 9, and 2, and put the decimal in, so I get 29.9.\n### answer: 29.9"
+ },
+ {
+  "id": "10_051",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 by the decimal point and multiplied: 1 * 2 = 2, 3 * 3 = 9, then put a 0 and did 3 * 1 = 3, 2 * 3 = 6, and 3 * 3 = 9. I added 92 + 930 = 1022. I put the decimal 2 places from the right, so I get 10.22.\n### answer: 10.22"
+ },
+ {
+  "id": "10_052",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 over 3.2 and multiplied: 2 * 1 = 2 and 2 * 3 = 6 to get 62, then I wrote a 0 and did 3 * 1 = 3 and 3 * 3 = 9, getting 930. I added 62 + 930 = 992. I counted 1 digit after the decimal, so I get 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_053",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 vertically and multiplied right to left: 2 * 1 = 2 and 2 * 3 = 6, then 2 * 1 = 2. I brought down the 3 and 3 * 3 = 9, then 3 * 1 = 3. I moved the decimal 1 place, so I get 9.62.\n### answer: 9.62"
+ },
+ {
+  "id": "10_054",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 and multiplied: 2 * 1 = 2 and 2 * 3 = 6, then I put a 0 and did 3 * 1 = 3 and 3 * 3 = 9. I added 6 + 0 = 6 and 2 + 3 + 9 = 14, writing down 4 and carrying 1, so I get 942. I counted 1 digit after the decimal, so I get 94.2.\n### answer: 94.2"
+ },
+ {
+  "id": "10_055",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (3.2 and 31) and multiplied: 1 * 2 = 2, 1 * 3 = 3; put a 0, then 3 * 2 = 6, 3 * 3 = 9. I added 32 + 960 = 992. I counted 1 digit after the decimal, so I get 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_056",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 3.2 and 31 on the right and multiplied: 2 * 1 = 2, 2 * 3 = 6, then 3 * 1 = 3, 3 * 3 = 9. I added 62 + 930 = 992, and moved the decimal 2 places left, so I get 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_057",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 3.2 and 31 on the right and multiplied: 1 * 2 = 2 and 1 * 3 = 3, then put a 0 and multiplied by 3 (3 * 2 = 6, 3 * 3 = 9). I added 32 + 960 = 992. I counted 1 digit after the decimal, so I get 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_058",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 by the decimal point and multiplied: 1 * 2 = 2, 1 * 3 = 3, then put a 0 and did 3 * 3 = 9 and 3 * 1 = 3. Adding gave 392. I counted 1 digit after the decimal, so I get 39.2.\n### answer: 39.2"
+ },
+ {
+  "id": "10_059",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 296.8.\n### answer: 296.8"
+ },
+ {
+  "id": "10_060",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 by the decimal point and multiplied: 1 * 2 = 2, 1 * 3 = 3, then put a 0 and did 3 * 3 = 9 and 3 * 1 = 3. Adding gave 392. I counted 1 digit after the decimal, so I get 39.2.\n### answer: 39.2"
+ },
+ {
+  "id": "10_061",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 3.2 and 31 vertically and multiplied: 1 * 2 = 2 and 1 * 3 = 3, then 3 * 2 = 6 and 3 * 3 = 9. I added 93 + 2 = 95, brought the decimal straight down, and counted 2 digits after the decimal, so I get 9.50.\n### answer: 9.50"
+ },
+ {
+  "id": "10_062",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 and multiplied by 2 to get 62, then put a 0 and put a 00, and added them to get 80 + 10 = 90 + 2 = 92.\n### answer: 92"
+ },
+ {
+  "id": "10_063",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 vertically and multiplied: 2 * 1 = 2, 2 * 3 = 6; put a 0, then 3 * 1 = 3, 3 * 3 = 9. I added the rows (6 + 0 = 6, 3 + 2 = 5) and placed a decimal point (5.6), so I get 5.6.\n### answer: 5.6"
+ },
+ {
+  "id": "10_064",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 and multiplied: 1 * 2 = 2, 3 * 2 = 6, then 30 * 2 = 60; next 1 * 3 = 3, 3 * 3 = 9, then 30 * 3 = 900. I added 62 + 930 = 992. I counted 1 digit after the decimal, so I get 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_065",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I did this in my head: 3 * 10 = 30, 2 * 3 = 6, so I put a decimal point in front to get 3.06. I did 3 * 3 = 9 and 30 * 2 = 60, put a decimal point in front to get 6.00. Adding 6.00 + 3.06 = 9.06.\n### answer: 9.06"
+ },
+ {
+  "id": "10_066",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 3.2 and 31 vertically and multiplied: 1 * 2 = 2 and 1 * 3 = 3, then 3 * 2 = 6 and 3 * 3 = 9. I added 93 + 620 by adding the 3rd digits (9 + 0 = 9), the 2nd digits (2 + 6 = 8), and the 1st digit (0 + 0 = 0). I put a decimal after the 9 and counted 2 places, so I get 9.80.\n### answer: 9.80"
+ },
+ {
+  "id": "10_067",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 992.\n### answer: 992"
+ },
+ {
+  "id": "10_068",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_069",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 and multiplied by 2: 2 * 1 = 2 and 2 * 3 = 6, then put a 0 and multiplied by 3: 3 * 1 = 3 and 3 * 3 = 9. I added 62 + 930 = 992. I put the decimal after the 9 (9.92), so I get 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_070",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I did this in my head by splitting it up: 31 * 3 = 93, then 31 * .2 = 6.2. I added 93 + 6.2 = 99.2. I brought the decimal straight down, so I get 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_071",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I dropped the decimal and multiplied 31 * 32: 1 * 2 = 2 and 3 * 2 = 6; then I placed a 0 and did 1 * 3 = 3 and 3 * 3 = 9. I added the rows to get 962. I counted 2 digits after the decimal, so I get 9.62.\n### answer: 9.62"
+ },
+ {
+  "id": "10_072",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 3.2 and 31 on the right and multiplied: 1 * 3 = 3 and 2 * 3 = 6, then put a 0 and did 3 * 2 = 6 and 1 * 3 = 3. I added 3 + 0 = 3, 6 + 6 = 12 (carrying 1), and 3 + 1 = 4, so I get 4.23.\n### answer: 4.23"
+ },
+ {
+  "id": "10_073",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_074",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (31.0 and 3.2), multiplied by 2 to get 620, and then by 3 to get 9300. Adding 9300 + 620 gave 9920, and I brought the decimal straight down, so I get 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_075",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I dropped the decimal and lined up 31 and 32 on the right. I multiplied: 1 * 2 = 2, 1 * 3 = 3, 3 * 2 = 6, and 3 * 3 = 9 to get 963. I counted 1 digit after the decimal, so I get 96.3.\n### answer: 96.3"
+ },
+ {
+  "id": "10_076",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I dropped the decimal and lined up 31 and 32 on the right. I multiplied: 1 * 2 = 2, 1 * 3 = 3, 3 * 2 = 6, and 3 * 3 = 9 to get 963. I counted 1 digit after the decimal, so I get 96.3.\n### answer: 96.3"
+ },
+ {
+  "id": "10_077",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 and multiplied: 2 * 1 = 2, 2 * 3 = 6, then I wrote a 0 and did 3 * 1 = 3, 3 * 3 = 9. I added 62 + 930: 2 + 0 = 2, 6 + 3 = 9, and 9. I brought the decimal straight down, so I get 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_078",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (31.0 and 3.2) and multiplied by 2 (10, 6, 0), then put a 0 and multiplied by 3 (9, 9, 0). I added 9 + 1 = 10, 9 + 6 = 15, and put 0 + 0 = 0, keeping 1 for 10. I brought the decimal straight down, so I get 10.50.\n### answer: 10.50"
+ },
+ {
+  "id": "10_079",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up the numbers (31 and 3.2) on the right and multiplied: 3 * 1 = 3, then 3 * 3 = 9, then put a 0 and did 2 * 1 = 2 and 2 * 3 = 6. I added 93 + 620 = 713. I counted 1 digit after the decimal, so I get 71.3.\n### answer: 71.3"
+ },
+ {
+  "id": "10_080",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I dropped the decimal and did 31 * 32: 1 * 2 = 2 and 3 * 2 = 6; then I placed a 0 and did 1 * 3 = 3 and 3 * 3 = 9. I added the rows to get 962. I counted 1 decimal place, so I get 96.2.\n### answer: 96.2"
+ },
+ {
+  "id": "10_081",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (3.2 and 31) and multiplied: 3 * 2 = 6 and 3 * 3 = 9, then 1 * 2 = 2 and 1 * 3 = 3. I added a 0 and did 3 * 1 = 3 and 2 * 1 = 2. I added right to left: 6, 2 + 9 = 11 (wrote down 1, carried 1), 2 + 3 + 1 = 4. I brought the decimal straight down, so I get 4.16.\n### answer: 4.16"
+ },
+ {
+  "id": "10_082",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 and multiplied: 1 * 2 = 2 and 3 * 2 = 6, then put a 0 and did 1 * 3 = 3 and 3 * 3 = 9. I added 6 + 0 = 6 and 2 + 3 = 5 to get 56. I moved the decimal 2 places to the left, so I get 0.56.\n### answer: 0.56"
+ },
+ {
+  "id": "10_083",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I did this in my head: 1 * 32 = 32, 2 * 32 = 64, and 3 * 32 = 96. Adding gives 192, then I moved the decimal 1 place right to get 19.2.\n### answer: 19.2"
+ },
+ {
+  "id": "10_084",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I dropped the decimals and lined up 31 and 32 on the right. I multiplied: 2 * 1 = 2 and 2 * 3 = 6; put a 0, then 3 * 1 = 3 and 3 * 3 = 9. I added 62 + 930 = 992. I counted 2 digits after the decimal, so I get 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_085",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31.0 and 3.2 vertically and multiplied: 2 * 0 = 0 and 2 * 1 = 2, then put a 0 and did 3 * 0 = 0 and 3 * 1 = 3. I added 20 + 300 = 320. I brought the decimal straight down, so I get 32.0.\n### answer: 32.0"
+ },
+ {
+  "id": "10_086",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 and multiplied: 2 * 1 = 2 and 2 * 3 = 6; put down a 0, then 3 * 1 = 3 and 3 * 3 = 9. I added 62 + 930 = 992 and put the decimal after the 9, so I get 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_087",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 and multiplied: 1 * 2 = 2, 1 * 3 = 3, then 3 * 2 = 6 and 3 * 3 = 9 (putting a 0 for 30s place). I added the rows to get 932 and put 2 digits after the decimal, so I get 93.2.\n### answer: 93.2"
+ },
+ {
+  "id": "10_088",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (31 and 3.2) and multiplied: 2 * 1 = 2, 2 * 3 = 6, then 3 * 1 = 3, 3 * 3 = 9. I added the rows right to left (2, 6 + 3 = 9, 9) and put the decimal point 2 places from the right, so I get 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_089",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_090",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 by the decimal point and multiplied: 2 * 1 = 2 and 2 * 3 = 6 to get 62, then 3 * 1 = 3 and 3 * 3 = 9 to get 930. I added 62 + 930 = 992. I brought the decimal straight down, so I get 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_091",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I dropped the decimals and did 31 * 32: 31 * 2 = 62 and 31 * 3 = 93; then I added 93 + 62 = 155. I counted 1 digit after the decimal, so I get 15.5.\n### answer: 15.5"
+ },
+ {
+  "id": "10_092",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I dropped the decimal and multiplied 31 * 32: 1 * 2 = 2, 1 * 3 = 3, put a 0, then 3 * 2 = 6 and 3 * 3 = 9. I added 32 + 960 = 992. I moved the decimal 2 places left, so I get 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_093",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 3.2 and 31 on the right and multiplied: 31 * 2 = 62 and 31 * 3 = 93. I added 93 + 62 = 155. I brought the decimal straight down, so I get 155.\n### answer: 155"
+ },
+ {
+  "id": "10_094",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 vertically and multiplied: 2 * 1 = 2, 2 * 3 = 6, then 3 * 1 = 3 and 3 * 3 = 9. I added right to left: 2, 6 + 3 = 9, and 9. Bringing the decimal straight down, I get 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_095",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_096",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 3.2 and 31 on the right and multiplied: 31 * 2 = 62 and 31 * 3 = 93. I added 930 + 62 = 992. I counted 1 digit after the decimal, so I get 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_097",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 31 and 3.2 and multiplied without shifting right: 2 * 1 = 2 and 3 * 1 = 3. Next row, I put a 0 and did 2 * 3 = 6 and 3 * 3 = 9. Adding gives 9, 9, and 2. I counted 2 digits after the decimal, so I get 29.9.\n### answer: 29.9"
+ },
+ {
+  "id": "10_098",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I lined up 3.2 and 31 on the right and multiplied: 3 * 2 = 6 and 3 * 3 = 9 to get 96, then I put a 0 and did 20, 30, and 60 to get 690. I added 690 + 96 = 786.\n### answer: 786"
+ },
+ {
+  "id": "10_099",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "My answer is 99.2.\n### answer: 99.2"
+ }
+]

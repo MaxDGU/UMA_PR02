@@ -1,0 +1,502 @@
+[
+  {
+    "id": "04_000",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_001",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_002",
+    "problem": "3/5*1/4",
+    "response": "My answer is 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_003",
+    "problem": "3/5*1/4",
+    "response": "My answer is 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_004",
+    "problem": "3/5*1/4",
+    "response": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 times 5 and got 10. I took 12 times 5 and got 60. I worked out that division directly. I used the whole-number part after dividing. So I got 60/20.\n### answer: 60/20"
+  },
+  {
+    "id": "04_005",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_006",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_007",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_008",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20. I checked for a greatest common factor. So I got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_009",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_010",
+    "problem": "3/5*1/4",
+    "response": "My answer is 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_011",
+    "problem": "3/5*1/4",
+    "response": "My answer is 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_012",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_013",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_014",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20. I checked for a greatest common factor. So I got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_015",
+    "problem": "3/5*1/4",
+    "response": "My answer is 3/20. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor and then used it to simplify it. So I got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_016",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_017",
+    "problem": "3/5*1/4",
+    "response": "My answer is 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_018",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 times 5 and got 10. I took 5 plus 1 and got 6. I took 12 times 5 and got 60. I took 12/20 times 5/20 and got 60/20. I worked out that division directly. I divided the bigger number by the smaller number. I checked for a greatest common factor and then used it to simplify it. So I got 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "04_019",
+    "problem": "3/5*1/4",
+    "response": "My answer is 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_020",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 4 times 5 and got 20. I took 3 times 1 and got 3. I took 3/20 times 1/20 and got 3/20. I took 3/5 times 1/4 and got 3/20. I changed the bottom numbers and kept the top numbers the same. So I got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_021",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_022",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20. I checked for a greatest common factor. So I got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_023",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20. I checked for a greatest common factor. So I got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_024",
+    "problem": "3/5*1/4",
+    "response": "My answer is 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_025",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 times 5 and got 10. I took 5 plus 1 and got 6. I took 12 times 5 and got 60. I took 12/20 times 5/20 and got 60/20. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor and then used it to simplify it. So I got 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "04_026",
+    "problem": "3/5*1/4",
+    "response": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 times 5 and got 10. I took 12 times 5 and got 60. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor and then used it to simplify it. So I got 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "04_027",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_028",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 4 times 5 and got 20. I took 3 times 1 and got 3. I took 3/20 times 1/20 and got 3/20. I took 3/5 times 1/4 and got 3/20. I changed the bottom numbers and kept the top numbers the same. So I got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_029",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20. I checked for a greatest common factor. So I got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_030",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20. I checked for a greatest common factor. So I got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_031",
+    "problem": "3/5*1/4",
+    "response": "My answer is 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_032",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20. I checked for a greatest common factor. So I got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_033",
+    "problem": "3/5*1/4",
+    "response": "My answer is 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_034",
+    "problem": "3/5*1/4",
+    "response": "My answer is 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_035",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 times 5 and got 10. I took 5 plus 1 and got 6. I took 12 times 5 and got 60. I took 12/20 times 5/20 and got 60/20.\n### answer: 60/20"
+  },
+  {
+    "id": "04_036",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_037",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_038",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 times 5 and got 10. I took 5 plus 1 and got 6. I took 12 times 5 and got 60. I took 12/20 times 5/20 and got 60/20.\n### answer: 60/20"
+  },
+  {
+    "id": "04_039",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20. I checked for a greatest common factor. So I got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_040",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 times 5 and got 10. I took 5 plus 1 and got 6. I took 12 times 5 and got 60. I took 12/20 times 5/20 and got 60/20.\n### answer: 60/20"
+  },
+  {
+    "id": "04_041",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 times 5 and got 10. I took 5 plus 1 and got 6. I took 12 times 5 and got 60. I took 12/20 times 5/20 and got 60/20. I worked out that division directly. I checked for a greatest common factor and then used it to simplify it. So I got 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "04_042",
+    "problem": "3/5*1/4",
+    "response": "My answer is 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_043",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20. I checked for a greatest common factor. So I got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_044",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_045",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_046",
+    "problem": "3/5*1/4",
+    "response": "My answer is 3/4. I thought about changing the bottom numbers and keeping the top numbers, but I thought about changing the top numbers and keeping the bottom numbers. I thought about changing it to multiplication, but I thought about keeping it in this form. I divided the bigger number by the smaller number and kept only the whole-number part. I checked for a greatest common factor and then used it to simplify it. So I got 3/4.\n### answer: 3/4"
+  },
+  {
+    "id": "04_047",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 4 times 5 and got 20. I took 3 times 1 and got 3. I took 3/20 times 1/20 and got 3/20. I took 3/5 times 1/4 and got 3/20. I changed the bottom numbers and kept the top numbers the same. So I got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_048",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20. I checked for a greatest common factor. So I got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_049",
+    "problem": "3/5*1/4",
+    "response": "My answer is 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_050",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 times 5 and got 10. I took 5 plus 1 and got 6. I took 12 times 5 and got 60. I took 12/20 times 5/20 and got 60/20.\n### answer: 60/20"
+  },
+  {
+    "id": "04_051",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_052",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_053",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_054",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_055",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_056",
+    "problem": "3/5*1/4",
+    "response": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 times 5 and got 10. I took 12 times 5 and got 60. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing. I checked for a greatest common factor and then used it to simplify it. So I got 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "04_057",
+    "problem": "3/5*1/4",
+    "response": "My answer is 3/20. I checked for a greatest common factor. So I got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_058",
+    "problem": "3/5*1/4",
+    "response": "My answer is 4/15.\n### answer: 4/15"
+  },
+  {
+    "id": "04_059",
+    "problem": "3/5*1/4",
+    "response": "My answer is 3/20. I thought about changing it to multiplication, but I kept it in this form. I checked for a greatest common factor. So I got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_060",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20. I checked for a greatest common factor. So I got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_061",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_062",
+    "problem": "3/5*1/4",
+    "response": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 times 5 and got 10. I took 12 times 5 and got 60. I worked out that division directly. So I got 60/20.\n### answer: 60/20"
+  },
+  {
+    "id": "04_063",
+    "problem": "3/5*1/4",
+    "response": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 times 5 and got 10. I took 12 times 5 and got 60. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 60/20.\n### answer: 60/20"
+  },
+  {
+    "id": "04_064",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20. I checked for a greatest common factor. So I got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_065",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_066",
+    "problem": "3/5*1/4",
+    "response": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 times 5 and got 10. I took 12 times 5 and got 60. I worked out that division directly. So I got 60/20.\n### answer: 60/20"
+  },
+  {
+    "id": "04_067",
+    "problem": "3/5*1/4",
+    "response": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 times 5 and got 10. I took 12 times 5 and got 60. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing. I checked for a greatest common factor and then used it to simplify it. So I got 3/1.\n### answer: 3/1"
+  },
+  {
+    "id": "04_068",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 times 5 and got 10. I took 5 plus 1 and got 6. I took 12 times 5 and got 60. I took 12/20 times 5/20 and got 60/20.\n### answer: 60/20"
+  },
+  {
+    "id": "04_069",
+    "problem": "3/5*1/4",
+    "response": "My answer is 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_070",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20. I thought about changing it to multiplication, but I kept it in this form. So I got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_071",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 4 and got 12. I took 4 times 5 and got 20. I took 1 times 5 and got 5. I took 2 times 5 and got 10. I took 5 plus 1 and got 6. I took 12 times 5 and got 60. I took 12/20 times 5/20 and got 60/20.\n### answer: 60/20"
+  },
+  {
+    "id": "04_072",
+    "problem": "3/5*1/4",
+    "response": "My answer is 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_073",
+    "problem": "3/5*1/4",
+    "response": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 times 5 and got 10. I took 12 times 5 and got 60. I worked out that division directly. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 60/20.\n### answer: 60/20"
+  },
+  {
+    "id": "04_074",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_075",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_076",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_077",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_078",
+    "problem": "3/5*1/4",
+    "response": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 times 5 and got 10. I took 12 times 5 and got 60. I divided the bigger number by the smaller number and kept only the whole-number part. So I got 60/20.\n### answer: 60/20"
+  },
+  {
+    "id": "04_079",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_080",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20. I checked for a greatest common factor. So I got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_081",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_082",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20. I checked for a greatest common factor. So I got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_083",
+    "problem": "3/5*1/4",
+    "response": "My answer is 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_084",
+    "problem": "3/5*1/4",
+    "response": "My answer is 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_085",
+    "problem": "3/5*1/4",
+    "response": "My answer is 3/5.\n### answer: 3/5"
+  },
+  {
+    "id": "04_086",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20. I thought about changing it to multiplication, but I kept it in this form. I checked for a greatest common factor. So I got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_087",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_088",
+    "problem": "3/5*1/4",
+    "response": "I took 20 divided by 5 and got 4. I took 3 plus 3 and got 6. I took 6 plus 3 and got 9. I took 9 plus 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I worked out that division directly. I divided the bigger number by the smaller number. So I got 60/20.\n### answer: 60/20"
+  },
+  {
+    "id": "04_089",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20. I thought about changing it to multiplication, but I kept it in this form. I checked for a greatest common factor. So I got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_090",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_091",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_092",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_093",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_094",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20. I checked for a greatest common factor. So I got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_095",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_096",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20. I checked for a greatest common factor. So I got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_097",
+    "problem": "3/5*1/4",
+    "response": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 2 times 5 and got 10. I took 12 times 5 and got 60. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. So I got 60/20.\n### answer: 60/20"
+  },
+  {
+    "id": "04_098",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  },
+  {
+    "id": "04_099",
+    "problem": "3/5*1/4",
+    "response": "I took 5 times 4 and got 20. I took 3 times 1 and got 3. I took 3/5 times 1/4 and got 3/20.\n### answer: 3/20"
+  }
+]

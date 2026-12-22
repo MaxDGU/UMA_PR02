@@ -1,0 +1,602 @@
+[
+ {
+  "id": "03_000",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is .946.\n### answer: .946"
+ },
+ {
+  "id": "03_001",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and added right to left: 6 + 2 = 8, 2 + 1 = 3, and 8 + 0 = 8. I brought the decimal straight down, so I get 8.38.\n### answer: 8.38"
+ },
+ {
+  "id": "03_002",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I dropped the decimals and lined up 0.826 and 0.12 on the right. I brought down 6, 2, 8, and put down a 1. I added right to left and brought the decimal straight down, so I get 1.946.\n### answer: 1.946"
+ },
+ {
+  "id": "03_003",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down the 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_004",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is .946.\n### answer: .946"
+ },
+ {
+  "id": "03_005",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_006",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and added right to left: 6 + 2 = 8, 8 + 1 = 9, and I brought down 8. I brought the decimal straight down, so I get 0.948.\n### answer: 0.948"
+ },
+ {
+  "id": "03_007",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I did this in my head by multiplying 0.826 by 10 (dropping the decimal point) and 0.12 by 10 (also dropping the decimal point), adding 826 + 12 = 838, and then putting the decimal back 3 places from the right, so I get 0.0838.\n### answer: 0.0838"
+ },
+ {
+  "id": "03_008",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and added right to left: 6 + 2 = 8, 2 + 1 = 3, and 8 + 0 = 8. I brought the decimal straight down, so I get 0.948.\n### answer: 0.948"
+ },
+ {
+  "id": "03_009",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up 0.826 and 0.12 on the right and added: 6 + 2 = 8, 2 + 1 = 3, and 8 + 0 = 8. I brought down the decimal point, so I get 0.838.\n### answer: 0.838"
+ },
+ {
+  "id": "03_010",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and added right to left: 6 + 2 = 8, 2 + 1 = 3, and brought down 0 and 8. I brought the decimal straight down, so I get 0.838.\n### answer: 0.838"
+ },
+ {
+  "id": "03_011",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down the decimal point. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_012",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down the 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_013",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and added right to left: 6 + 2 = 8, 8 + 2 = 10 (wrote 0, carried 1), and 1 + 1 + 8 = 10 (wrote 0, carried 1) followed by the 1. I brought the decimal straight down, so I get 1.008.\n### answer: 1.008"
+ },
+ {
+  "id": "03_014",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 9.46.\n### answer: 9.46"
+ },
+ {
+  "id": "03_015",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and added right to left: I brought down 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_016",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) by adding 00 after 0.12: 0.826 + 0.120. I added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and 0 + 0 = 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_017",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: I brought down 6, 2 + 0 = 2, 8 + 1 = 9, and brought the decimal straight down, so I get 9.26.\n### answer: 9.26"
+ },
+ {
+  "id": "03_018",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 9.46.\n### answer: 9.46"
+ },
+ {
+  "id": "03_019",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and added right to left: 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 9.46.\n### answer: 9.46"
+ },
+ {
+  "id": "03_020",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) by adding extra zeros after the decimal point (0.826 and 0.120), then added right to left: 6 + 0 = 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 9.46.\n### answer: 9.46"
+ },
+ {
+  "id": "03_021",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 9.46.\n### answer: 9.46"
+ },
+ {
+  "id": "03_022",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and added right to left: I brought down 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 9.46.\n### answer: 9.46"
+ },
+ {
+  "id": "03_023",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and added right to left: 6 + 2 = 8, 2 + 1 = 3, and brought down 8. I brought the decimal straight down, so I get 0.938.\n### answer: 0.938"
+ },
+ {
+  "id": "03_024",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and added right to left: 6 + 0 = 6, 2 + 1 = 3, and 8 + 0 = 8. I brought the decimal straight down, so I get 8.36.\n### answer: 8.36"
+ },
+ {
+  "id": "03_025",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 9.46.\n### answer: 9.46"
+ },
+ {
+  "id": "03_026",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_027",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_028",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) by putting 0 after 12: 0.826 + 0.120 = 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_029",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: I brought down 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 9.46.\n### answer: 9.46"
+ },
+ {
+  "id": "03_030",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) by putting 0.826 above 0.12 and added right to left: 6 + 2 = 8, 2 + 1 = 3, and 8 + 0 = 8. I brought the decimal straight down, so I get 8.38.\n### answer: 8.38"
+ },
+ {
+  "id": "03_031",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I did this in my head. I did 8 + 1 = 9, put 2 after the decimal, and put 6 after that. I kept the decimal point between 9 and 2, so I get .926.\n### answer: .926"
+ },
+ {
+  "id": "03_032",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down the decimal point. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_033",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_034",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (0.12 and 0.826) and added 6 + 2 = 8, 2 + 1 = 3, and 8 + 0 = 8. I brought the decimal straight down, so I get 8.38.\n### answer: 8.38"
+ },
+ {
+  "id": "03_035",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I dropped the decimals, did 826 + 12, and brought the decimal straight down, so I get 8.38.\n### answer: 8.38"
+ },
+ {
+  "id": "03_036",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_037",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and 0 + 0 = 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_038",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 9.46.\n### answer: 9.46"
+ },
+ {
+  "id": "03_039",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I did this in my head: I dropped the .00 and added 826 + 12. I added 12 + 6 = 18 and brought the 8 down. I added 8 + 2 = 10 and brought the 1 down. I brought the 0 and 1 down, so I get 1018.\n### answer: 1018"
+ },
+ {
+  "id": "03_040",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_041",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and added right to left: 6 + 2 = 8, 2 + 1 = 3, and 8 + 0 = 8. I brought the decimal straight down, so I get 0.948.\n### answer: 0.948"
+ },
+ {
+  "id": "03_042",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 1 = 3, 8 + 1 = 9, and 0 + 0 = 0. I brought the decimal straight down, so I get 0.936.\n### answer: 0.936"
+ },
+ {
+  "id": "03_043",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added: 0 + 6 = 6, 2 + 2 = 4, 1 + 8 = 9, and I brought down 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_044",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down the 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_045",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 9.46.\n### answer: 9.46"
+ },
+ {
+  "id": "03_046",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and added right to left: 6 + 2 = 8, 2 + 1 = 3, and 8 + 0 = 8. I brought the decimal straight down, so I get 8.38.\n### answer: 8.38"
+ },
+ {
+  "id": "03_047",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I dropped the decimals and did 826 + 12. I brought the decimal straight down, so I get .838.\n### answer: .838"
+ },
+ {
+  "id": "03_048",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I dropped the decimals and added 826 + 12, which gave me 838. I counted 3 digits after the decimal, so I get .838.\n### answer: .838"
+ },
+ {
+  "id": "03_049",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_050",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 0 + 6 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down the 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_051",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: I brought down 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 9.46.\n### answer: 9.46"
+ },
+ {
+  "id": "03_052",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 9.46.\n### answer: 9.46"
+ },
+ {
+  "id": "03_053",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_054",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_055",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up 0.826 and 0.12 on the right and added right to left: 6 + 2 = 8, 2 + 1 = 3, and 8 + 0 = 8. I brought the decimal straight down, so I get 0.838.\n### answer: 0.838"
+ },
+ {
+  "id": "03_056",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and added right to left: 6 + 2 = 8, 2 + 1 = 3, 8 + 0 = 8, then brought down the 0. I brought the decimal straight down, so I get 0.948.\n### answer: 0.948"
+ },
+ {
+  "id": "03_057",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_058",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_059",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) by writing 0 before the 1 and a 0 after the 6. I added each column right to left: 6 + 0 = 6, 2 + 0 = 2, 8 + 1 = 9, and brought down 0. I brought the decimal straight down, so I get 0.926.\n### answer: 0.926"
+ },
+ {
+  "id": "03_060",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I dropped the decimals and added 826 + 12, which gave me 838. I counted 3 digits after the decimal, so I get .838.\n### answer: .838"
+ },
+ {
+  "id": "03_061",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and 0 + 0 = 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_062",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 1 = 3, and 8 + 1 = 9. I brought the decimal straight down, so I get 9.36.\n### answer: 9.36"
+ },
+ {
+  "id": "03_063",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 9.46.\n### answer: 9.46"
+ },
+ {
+  "id": "03_064",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_065",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and added right to left: 6 + 2 = 8, 2 + 1 = 3, and brought down 8. I brought the decimal straight down, so I get 83.8.\n### answer: 83.8"
+ },
+ {
+  "id": "03_066",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 0 + 6 = 6, 2 + 8 = 10, brought down 1, and brought down 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_067",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and added right to left: 2 + 6 = 8, 8 + 2 = 10 (0, 1), and 1 + 0 = 1. I brought the decimal straight down, so I get 1.08.\n### answer: 1.08"
+ },
+ {
+  "id": "03_068",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_069",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) by putting 0 after 12: 0826 and 0120. I added right to left: 0 + 6 = 6, 2 + 0 = 2, 8 + 1 = 9, and 0 + 0 = 0. I counted 3 digits after the decimal, so I get 0.926.\n### answer: 0.926"
+ },
+ {
+  "id": "03_070",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and added right to left: brought down 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 9.46.\n### answer: 9.46"
+ },
+ {
+  "id": "03_071",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 1 = 3, and 8 + 1 = 9. I brought the decimal straight down, so I get 9.36.\n### answer: 9.36"
+ },
+ {
+  "id": "03_072",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 1 = 3, 8 + 2 = 10 (wrote 0, carried 1), and 0 + 1 + 1 = 2. I brought the decimal straight down, so I get 2.036.\n### answer: 2.036"
+ },
+ {
+  "id": "03_073",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down the 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_074",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down the 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_075",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) by adding 00 after 0.12, then added right to left: 6 + 0 = 6, 2 + 0 = 2, 8 + 1 = 9, and 0 + 0 = 0. I brought the decimal straight down, so I get 0.926.\n### answer: 0.926"
+ },
+ {
+  "id": "03_076",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down the decimal point. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_077",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 1 = 3, and 8 + 0 = 8. I brought the decimal straight down, so I get 0.836.\n### answer: 0.836"
+ },
+ {
+  "id": "03_078",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and brought the decimal straight down: .826 + .12. I added right to left: 6 + 2 = 8, 2 + 1 = 3, 8 + 0 = 8, and brought down 0. I brought the decimal straight down, so I get 0.948.\n### answer: 0.948"
+ },
+ {
+  "id": "03_079",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) by adding a 0 after 0.12 (0.120), then added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_080",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_081",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and added right to left: I brought down 6, did 2 + 2 = 4, and brought down 8. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_082",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added 6 + 0 = 6, 2 + 2 = 4, and 8 + 1 = 9 right of the decimal. I brought the decimal straight down, so I get 9.46.\n### answer: 9.46"
+ },
+ {
+  "id": "03_083",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and brought the decimal straight down, so I get .946.\n### answer: .946"
+ },
+ {
+  "id": "03_084",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down the 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_085",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and I brought down 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_086",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_087",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is .946.\n### answer: .946"
+ },
+ {
+  "id": "03_088",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_089",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and added right to left, bringing down 6, 2, 8, and 1. I brought the decimal straight down, so I get 1.946.\n### answer: 1.946"
+ },
+ {
+  "id": "03_090",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and added right to left: 6 + 2 = 8, 2 + 1 = 3, and 8 + 0 = 8. I brought the decimal straight down, so I get 8.38.\n### answer: 8.38"
+ },
+ {
+  "id": "03_091",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I dropped the decimals and lined up 12 and 826 on the right. I brought down 2, 6, and 2, and did 1 + 8 = 9. I brought the decimal straight down, so I get 9.226.\n### answer: 9.226"
+ },
+ {
+  "id": "03_092",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and added right to left: 6 + 2 = 8, 2 + 1 = 3, and 8 + 0 = 8. I brought the decimal straight down, so I get 8.38.\n### answer: 8.38"
+ },
+ {
+  "id": "03_093",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and added right to left: 6 + 2 = 8, 2 + 1 = 3, and 8 + 0 = 8. I brought the decimal straight down, so I get 0.838.\n### answer: 0.838"
+ },
+ {
+  "id": "03_094",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_095",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and brought down the 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_096",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I did this in my head. I added 0.8 + 0.1 = 0.9 and 0.02 + 0.06 = 0.08. I combined the digits 9 and 8, so I get 0.98.\n### answer: 0.98"
+ },
+ {
+  "id": "03_097",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.12) and added right to left: I brought down 6, 2 + 2 = 4, and 8 + 1 = 9. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_098",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "My answer is 0.946.\n### answer: 0.946"
+ },
+ {
+  "id": "03_099",
+  "problem": "0.826+0.12",
+  "operation": "Add",
+  "response": "I lined up the decimal points (0.826 and 0.120) and added right to left: 6 + 0 = 6, 2 + 2 = 4, 8 + 1 = 9, and I brought down the 0. I brought the decimal straight down, so I get 0.946.\n### answer: 0.946"
+ }
+]

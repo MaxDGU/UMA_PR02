@@ -1,0 +1,502 @@
+[
+ {
+  "id": "11_000",
+  "problem": "3/5:1/5",
+  "response": "I got 3/1 because you don't change the 5 because it's the same denominator and the numerators are 3 and 1 and you don't put 3/5 because that would be wrong. And then that would be in lowest terms because there are no common factors.\n### answer: 3/1"
+ },
+ {
+  "id": "11_001",
+  "problem": "3/5:1/5",
+  "response": "For trial 601, I figured out that the common denominator is 5 and I just kept the 5 as it is, I kept the 5 there as the denominator and I just added 3 plus 1 to get 4 for the numerator.\n### answer: 4/5"
+ },
+ {
+  "id": "11_002",
+  "problem": "3/5:1/5",
+  "response": "Since the denominators were both 5s and since 5 and 1 are equal, you divided them together and your answer was 0,15.\n### answer: 0,15"
+ },
+ {
+  "id": "11_003",
+  "problem": "3/5:1/5",
+  "response": "I did 3 divided by 1 equals 3\n### answer: 3/5"
+ },
+ {
+  "id": "11_004",
+  "problem": "3/5:1/5",
+  "response": "For trial 402, I divided 3 by 1 to get 1, and 3/5 divided by 1/5 is 1/5.\n### answer: 1/5"
+ },
+ {
+  "id": "11_005",
+  "problem": "3/5:1/5",
+  "response": "First, you multiply 5 times 5 to get 25, then 3 times 1 to get 3, so it would be 3/25\n### answer: 3/25"
+ },
+ {
+  "id": "11_006",
+  "problem": "3/5:1/5",
+  "response": "I thought it'd be 1.5/2.5 but after I checked it, I figured it was 2/5.\n### answer: 2/5"
+ },
+ {
+  "id": "11_007",
+  "problem": "3/5:1/5",
+  "response": "I took 3 divided by 1 equals 3, and 5 divided by 5 equals 1.\n### answer: 3/1"
+ },
+ {
+  "id": "11_008",
+  "problem": "3/5:1/5",
+  "response": "Trial 602. I knew that that should equal 3 because of the denominator, and I just multiplied the top numbers.\n### answer: 3"
+ },
+ {
+  "id": "11_009",
+  "problem": "3/5:1/5",
+  "response": "I picked this because since 5, 5 it was gonna come out whole and 3/5 and 1/5 are the same as 1/1 or 1.\n### answer: 1"
+ },
+ {
+  "id": "11_010",
+  "problem": "3/5:1/5",
+  "response": "I put it as trial 301 because 3 over 5 and 1 over 5, uh you can put that in a common denominator and it would then equal 2 over 1\n### answer: 2/1"
+ },
+ {
+  "id": "11_011",
+  "problem": "3/5:1/5",
+  "response": "I chose 3 because I knew that if I divided I'd get that you would keep the denominator the same and just divide the numerators which gave me 3 over 5\n### answer: 3/5"
+ },
+ {
+  "id": "11_012",
+  "problem": "3/5:1/5",
+  "response": "This one I did it on trial 601. Trial 601 is for 701 of the practice test.\n### answer: 15/25"
+ },
+ {
+  "id": "11_013",
+  "problem": "3/5:1/5",
+  "response": "Trial 401. I put 3/5 because the other one's denominator was 5 and 3/5 it's 5 as well.\n### answer: 3/5"
+ },
+ {
+  "id": "11_014",
+  "problem": "3/5:1/5",
+  "response": "I chose 4/25 because when multiplying fractions, I found the numerator and the denominator. To find the numerator of 3/5, which is the dividend, and 1/5, which is the divisor, I multiplied 3 by 1 and got 3, and the denominators 5 and 5, which would normally would multiply out to 25, but since the denominator are the same, I just left it as a 5. That made the answer 3/5.\n### answer: 3/5"
+ },
+ {
+  "id": "11_015",
+  "problem": "3/5:1/5",
+  "response": "For trial 601, I divided 3 by 1 and I got 3 for the top. And I was like, 5 divided by 5, I don't even know. I just blanked out. I said 1 but I don't know, cause I don't think you can put 5 divided by 5 as a fraction, so like if you put like a decimal in there, it'd be 1.0 or something. I don't know.\n### answer: 3/1"
+ },
+ {
+  "id": "11_016",
+  "problem": "3/5:1/5",
+  "response": "I didn\u2019t know if I was supposed to flip the bottom one. I thought it was just 3/1. So that was my answer.\n### answer: 3/1"
+ },
+ {
+  "id": "11_017",
+  "problem": "3/5:1/5",
+  "response": "I was guessing because I got lost at that point. I just got the answer out of my head\n### answer: 1/1"
+ },
+ {
+  "id": "11_018",
+  "problem": "3/5:1/5",
+  "response": "I got 3 because I took the 1 away from the 3 because 5 minus 5 equals 0 and 5/1 equals 5.\n### answer: 3"
+ },
+ {
+  "id": "11_019",
+  "problem": "3/5:1/5",
+  "response": "I thought that if the denominators were the same you could add the numerator directly and divide by the denominator which was 5 for this case\n### answer: 4/5"
+ },
+ {
+  "id": "11_020",
+  "problem": "3/5:1/5",
+  "response": "For trial 701, I subtracted 5 from 5 to get 0 and 1 from 3 to get 2.\n### answer: 2/0"
+ },
+ {
+  "id": "11_021",
+  "problem": "3/5:1/5",
+  "response": "I tried the problem because it was a word problem.\n### answer: 3/1"
+ },
+ {
+  "id": "11_022",
+  "problem": "3/5:1/5",
+  "response": "This one just like this one the other one, you cross multiplied across the fractions. So you would do 5 times 5, and 3 times 1, which equals 5 over 5, which equals 1\n### answer: 1"
+ },
+ {
+  "id": "11_023",
+  "problem": "3/5:1/5",
+  "response": "I divided 3 by 1 and got 1 for the top number, and 5 by 5 and got 1 for the bottom number. I just like my number, but then I divided and made my denominator 1.\n### answer: 1/1"
+ },
+ {
+  "id": "11_024",
+  "problem": "3/5:1/5",
+  "response": "I found the least common denominator, 10 and 15. It is a trick problem. I guess there is no need to change the numbers, and I got 1 because 3 divided by 1 equals 1.\n### answer: 1"
+ },
+ {
+  "id": "11_025",
+  "problem": "3/5:1/5",
+  "response": "I knew that I had to change it from a mixed number to a improper fraction but then I thought about multiplying and dividing.\n### answer: 3/1"
+ },
+ {
+  "id": "11_026",
+  "problem": "3/5:1/5",
+  "response": "I knew that I had to flip the second fraction, so I flipped it to get 5/1, then I multiplied 3/5 times 5/1 and got 15/5.\n### answer: 15/5"
+ },
+ {
+  "id": "11_027",
+  "problem": "3/5:1/5",
+  "response": "I know it's 3 because I did 3 divided by 1 to get 3\n### answer: 3"
+ },
+ {
+  "id": "11_028",
+  "problem": "3/5:1/5",
+  "response": "I thought 3 divided by 1 equals 3 because 3 goes into 1, you know, 3 times and 5 times 5 is 25\n### answer: 3/25"
+ },
+ {
+  "id": "11_029",
+  "problem": "3/5:1/5",
+  "response": "I divided 5 by 5 and 3 divided by 1. And 5 cannot be divided by 5 to get 0 so I put a 0.\n### answer: 1/0"
+ },
+ {
+  "id": "11_030",
+  "problem": "3/5:1/5",
+  "response": "I would times 5 times 5 and 3 times 1 and that would equal the numerator. And the denominator would be 25 because 5 times 5 equals 25. And then I would put the wrong denominator because I'm not sure what that would equal.\n### answer: 421/25"
+ },
+ {
+  "id": "11_031",
+  "problem": "3/5:1/5",
+  "response": "I guessed, and the number is smaller, so I picked that.\n### answer: 3/1"
+ },
+ {
+  "id": "11_032",
+  "problem": "3/5:1/5",
+  "response": "If you divide the denominators and leave the numerators the same I got 3/1\n### answer: 3/1"
+ },
+ {
+  "id": "11_033",
+  "problem": "3/5:1/5",
+  "response": "For trial 701, 5 divided by 5 is 1. 3 divided by 1 is 3. 3/1 divided by 1/1 equals 3/1, 3 divided by 5 is 1. 3/5 divided by 1/5 equals 3/1.\n### answer: 3/1"
+ },
+ {
+  "id": "11_034",
+  "problem": "3/5:1/5",
+  "response": "I just multiplied across 3/5 times 5/1 and got 15/5.\n### answer: 15/5"
+ },
+ {
+  "id": "11_035",
+  "problem": "3/5:1/5",
+  "response": "I multiplied the bottom numbers to get the bottom number and multiplied the top number to get the top number.\n### answer: 225"
+ },
+ {
+  "id": "11_036",
+  "problem": "3/5:1/5",
+  "response": "Trial 502. 3 divided by 1 equals 1. And 3/5 divided by 1/5 is equals to 1/5 because they're both equal denominators.\n### answer: 1/5"
+ },
+ {
+  "id": "11_037",
+  "problem": "3/5:1/5",
+  "response": "I did 5 divided by 5 and got 1 and 3 divided by 1 and got 3\n### answer: 3/1"
+ },
+ {
+  "id": "11_038",
+  "problem": "3/5:1/5",
+  "response": "I just did 3 divided by 1 and that would be 3\n### answer: 3/5"
+ },
+ {
+  "id": "11_039",
+  "problem": "3/5:1/5",
+  "response": "Um that would be um, I'd say 2/5, or 1/2\n### answer: 2/5"
+ },
+ {
+  "id": "11_040",
+  "problem": "3/5:1/5",
+  "response": "I turned 3/5 into an improper fraction and I got 1 2/5, which turned into 7/5, and then 1/5 became 5/1, and then I multiplied across and got 35/5, and then I turned it into a mixed number and got 7\n### answer: 7"
+ },
+ {
+  "id": "11_041",
+  "problem": "3/5:1/5",
+  "response": "For trial 702, the answer is 15 over 5.\n### answer: 15/5"
+ },
+ {
+  "id": "11_042",
+  "problem": "3/5:1/5",
+  "response": "I took 5 divided by 5 and got 1 and 3 divided by 1 and got 3 so the answer would be 3/1.\n### answer: 3/1"
+ },
+ {
+  "id": "11_043",
+  "problem": "3/5:1/5",
+  "response": "I took the least common denominator of 3/5 and 1/5 which was 5 and then i divided the fractions 3/5 and 1/5 and got 3 which was my answer.\n### answer: 3"
+ },
+ {
+  "id": "11_044",
+  "problem": "3/5:1/5",
+  "response": "Trial 502. I divided the 3/5 by the 1/5 and I got the same answer as the other one because I know that you can't have a fraction in the middle of anything, and I knew that it was a whole so I changed the 1/5 to a whole and made the answer a whole.\n### answer: 1 1/5"
+ },
+ {
+  "id": "11_045",
+  "problem": "3/5:1/5",
+  "response": "I did the 5 times 5 and then 3 times 1. I just didn't know the answer\n### answer: 4/1"
+ },
+ {
+  "id": "11_046",
+  "problem": "3/5:1/5",
+  "response": "I just figured that 5 would be the denominator and 3 would be the numerator of the first part.\n### answer: 3/5"
+ },
+ {
+  "id": "11_047",
+  "problem": "3/5:1/5",
+  "response": "I divided 5 by 5 and got 1. 3 divided by 1 is 3\n### answer: 1/3"
+ },
+ {
+  "id": "11_048",
+  "problem": "3/5:1/5",
+  "response": "I turned that into a multiplication problem\n### answer: 3/5"
+ },
+ {
+  "id": "11_049",
+  "problem": "3/5:1/5",
+  "response": "I did 1/5 times 5/3 and I got 5/3. I did 3/5 times 1/5 and got 3/1 and then I did 3/1 times 5/3 and got 15/3.\n### answer: 15/3"
+ },
+ {
+  "id": "11_050",
+  "problem": "3/5:1/5",
+  "response": "I divided the 3rd grade equivalent fraction into the 5th grade equivalent fraction.\n### answer: 2/5"
+ },
+ {
+  "id": "11_051",
+  "problem": "3/5:1/5",
+  "response": "Um I multiplied, 3 times 1 is 3 and 5 times 5 is 25, and 3/5 and 1/5 equals 3/25\n### answer: 3/25"
+ },
+ {
+  "id": "11_052",
+  "problem": "3/5:1/5",
+  "response": "I got 1/2.5 or 1/1 because 5 divided by 5 equals 1, and 3 divided by 1 equals 3, and then 3 divided by 3 equals 1\n### answer: 1/2.5"
+ },
+ {
+  "id": "11_053",
+  "problem": "3/5:1/5",
+  "response": "I thought about 5 but I thought about 1 so I guess 1\n### answer: 1"
+ },
+ {
+  "id": "11_054",
+  "problem": "3/5:1/5",
+  "response": "For trial 502, um 3/5 and 1/5 so that would be um 3/1, so it would be 3 and 1/5.\n### answer: 3 1/5"
+ },
+ {
+  "id": "11_055",
+  "problem": "3/5:1/5",
+  "response": "I put 3 as my answer because when you divide, 3 divided by 1 is 3, and 5 divided by 5 is 1.\n### answer: 3"
+ },
+ {
+  "id": "11_056",
+  "problem": "3/5:1/5",
+  "response": "I multiplied 3 over 5 by 1 over 5 and got 3 over 5 because um 5 over 5 would be 1, so I just left it as 3 over 5\n### answer: 3/5"
+ },
+ {
+  "id": "11_057",
+  "problem": "3/5:1/5",
+  "response": "I just divided, or did 3 divided by 1 equals 3 so that's the whole number part and the 5 and 5 just cancelled out each other\n### answer: 3/1"
+ },
+ {
+  "id": "11_058",
+  "problem": "3/5:1/5",
+  "response": "For trial 401, I multiplied the 5 by 5 to get 25, then I multiplied 3 by 1 to get 3 so I got 3/25.\n### answer: 3/25"
+ },
+ {
+  "id": "11_059",
+  "problem": "3/5:1/5",
+  "response": "I chose this answer because I divided the numerators to find my answer.\n### answer: 1/1"
+ },
+ {
+  "id": "11_060",
+  "problem": "3/5:1/5",
+  "response": "I figured that 5 divided by 5 would be 1 and 3 divided by 1 would be 3.\n### answer: 3/1"
+ },
+ {
+  "id": "11_061",
+  "problem": "3/5:1/5",
+  "response": "I took 5 times 1 is 5, and 3 times 5 is 15, because it is a multiplication fraction.\n### answer: 5/15"
+ },
+ {
+  "id": "11_062",
+  "problem": "3/5:1/5",
+  "response": "I don't know\n### answer: 1/3"
+ },
+ {
+  "id": "11_063",
+  "problem": "3/5:1/5",
+  "response": "I did 1 over 3. I'm like really guessing here.\n### answer: 1/1"
+ },
+ {
+  "id": "11_064",
+  "problem": "3/5:1/5",
+  "response": "For trial 601, I took 3 divided by 1 equals 1 and 5 divided by 5 equals 1 so it would be 1 over 1.\n### answer: 1/1"
+ },
+ {
+  "id": "11_065",
+  "problem": "3/5:1/5",
+  "response": "I decided that for the answer I put 1 because when you have a fraction that's equal and you divide it, the answer is always one and the other part is always 0.\n### answer: 1"
+ },
+ {
+  "id": "11_066",
+  "problem": "3/5:1/5",
+  "response": "I got 6 because I multiplied 5 times 1 which equals 5 and 5 times 3 equals 15 and if I divided it it would be 6.\n### answer: 6"
+ },
+ {
+  "id": "11_067",
+  "problem": "3/5:1/5",
+  "response": "This one I really, I thought I knew how to do the answer, but I'm not totally, like, 100% positive, like, what would 3 divided by 1 would be, I think it would be 3, and then 5 divided by 5 would be 1. So I got 3/1 and I tried to make it into a mixed number, like 3\n### answer: 3/1"
+ },
+ {
+  "id": "11_068",
+  "problem": "3/5:1/5",
+  "response": "I don't know, I need help with this. I don't know what to do here with the fractions. I know I could do something for trial 801, I could change them to decimals, but I just don't know what to do here with the fractions\n### answer: 1/5"
+ },
+ {
+  "id": "11_069",
+  "problem": "3/5:1/5",
+  "response": "Um for trial 502, I divided 3 and 1 to get 1 and 5 and 5 and then i got 1 1/5.\n### answer: 1 1/5"
+ },
+ {
+  "id": "11_070",
+  "problem": "3/5:1/5",
+  "response": "For trial 401, the numerator was multiplied by the denominator.\n### answer: 1/25"
+ },
+ {
+  "id": "11_071",
+  "problem": "3/5:1/5",
+  "response": "I didn't really know how to do it. The problem was 3/5 divided by 1/5. I didn't really know how to do it.\n### answer: 3/5"
+ },
+ {
+  "id": "11_072",
+  "problem": "3/5:1/5",
+  "response": "I figured this out by multiplying both fractions by 5, and then 5 and 3 become 15 and 5 and 1 become 5.\n### answer: 15/5"
+ },
+ {
+  "id": "11_073",
+  "problem": "3/5:1/5",
+  "response": "I decided that I had to multiply 5 times 5 to get the denominator and I had to multiply 3 times 1 to get the numerator. I got 15/25. Then I had to change 15/25 into a mixed number and it was 1 1/25.\n### answer: 1 1/25"
+ },
+ {
+  "id": "11_074",
+  "problem": "3/5:1/5",
+  "response": "I divided 3/5 by 1/5 and got the anwer 1.5/5\n### answer: 1.5/5"
+ },
+ {
+  "id": "11_075",
+  "problem": "3/5:1/5",
+  "response": "For trial 502, the answer would be 1. I divided 3 divided by 1 and got 1 and 5 divided by 5 and got 1 and I kept the denominator the same.\n### answer: 1"
+ },
+ {
+  "id": "11_076",
+  "problem": "3/5:1/5",
+  "response": "For trial 602, since it was already a fraction and it had the same common denominator and then I would have to do 3 divided by 1 and 5 divided by 5 to get the answer for the trial 602 which was 3/1\n### answer: 3/1"
+ },
+ {
+  "id": "11_077",
+  "problem": "3/5:1/5",
+  "response": "First I subtracted 3 minus 1 and 5 minus 5 and I got 2 over 0 because 5 minus 5 is 0.\n### answer: 2/0"
+ },
+ {
+  "id": "11_078",
+  "problem": "3/5:1/5",
+  "response": "I thought that 3/5 and 1/5 were the same because they're both fifth\n### answer: 1/5"
+ },
+ {
+  "id": "11_079",
+  "problem": "3/5:1/5",
+  "response": "I decided to do this trial by trial because I got that the denominators were the same.\n### answer: 2"
+ },
+ {
+  "id": "11_080",
+  "problem": "3/5:1/5",
+  "response": "First trial 5 because the denominators are the same and then I divided 3 by 1.\n### answer: 5"
+ },
+ {
+  "id": "11_081",
+  "problem": "3/5:1/5",
+  "response": "I put 5/6, but I don't think that's correct\n### answer: 5/6"
+ },
+ {
+  "id": "11_082",
+  "problem": "3/5:1/5",
+  "response": "Okay I had to think for a second here but I divided them to get 6 over 5.\n### answer: 6/5"
+ },
+ {
+  "id": "11_083",
+  "problem": "3/5:1/5",
+  "response": "First, I did the trial 501 and I got 2/5 because they have the same denominator.\n### answer: 2/5"
+ },
+ {
+  "id": "11_084",
+  "problem": "3/5:1/5",
+  "response": "I divided my 5's and made a 5 and my 3 divided by 1 is 3 so it's a 3 over a 5\n### answer: 3/5"
+ },
+ {
+  "id": "11_085",
+  "problem": "3/5:1/5",
+  "response": "I did that by dividing 3 by 1 and 5 by 5.\n### answer: 2"
+ },
+ {
+  "id": "11_086",
+  "problem": "3/5:1/5",
+  "response": "I took 3 divided by 1 and got 3 and 5 divided by 5 is just 1\n### answer: 3/1"
+ },
+ {
+  "id": "11_087",
+  "problem": "3/5:1/5",
+  "response": "For trial 501, since 5 divided by 5 is 1, and 3 divided by 1 equals 3, then my answer would be 3.\n### answer: 3"
+ },
+ {
+  "id": "11_088",
+  "problem": "3/5:1/5",
+  "response": "I didn't really remember how to do fractions, but I guessed that I would take 3 divided by 1 to get the whole number, and 5 would still be 5\n### answer: 3/5"
+ },
+ {
+  "id": "11_089",
+  "problem": "3/5:1/5",
+  "response": "I chose 3/1 for my answer because 3 divided by 1 equals 3.\n### answer: 3/1"
+ },
+ {
+  "id": "11_090",
+  "problem": "3/5:1/5",
+  "response": "I chose 3/5 because I kept the denominator the same.\n### answer: 3/5"
+ },
+ {
+  "id": "11_091",
+  "problem": "3/5:1/5",
+  "response": "I decided that if the 5's are equal, then that can just be the 2nd number\n### answer: 4/5"
+ },
+ {
+  "id": "11_092",
+  "problem": "3/5:1/5",
+  "response": "I chose 3/5 because I divided 3 by 1 to get 3 and 5 divided by 5 to get 1, and when you divide, you use the smaller number as the denominator and the bigger number as the numerator\n### answer: 3/5"
+ },
+ {
+  "id": "11_093",
+  "problem": "3/5:1/5",
+  "response": "Um. 5 goes into 3 zero times and then if you take 3/5 and 1/5 then they can be reduced to 1/5\n### answer: 1/5"
+ },
+ {
+  "id": "11_094",
+  "problem": "3/5:1/5",
+  "response": "3/5 divided by 1/5 is 15/25. because 3 divided by 1 equals 1 and 5 divided by 5 equals 1 so 5/1 equals 15/25.\n### answer: 15/25"
+ },
+ {
+  "id": "11_095",
+  "problem": "3/5:1/5",
+  "response": "I got 5/25 because you do 3 times 1 and 5 times 5, and that equals 5 over 25.\n### answer: 5/25"
+ },
+ {
+  "id": "11_096",
+  "problem": "3/5:1/5",
+  "response": "I chose that because for trial 701, I forgot that fractions don't have any denominators and I forgot that the numerators for that problem were 3 and 1.\n### answer: 1/1"
+ },
+ {
+  "id": "11_097",
+  "problem": "3/5:1/5",
+  "response": "My answer is 1 and 5/5. I got 5/5 because that's my denominator, and I got 5 because my numerator was 5.\n### answer: 5/5"
+ },
+ {
+  "id": "11_098",
+  "problem": "3/5:1/5",
+  "response": "3/5 divided by 1/5 equals 1/1 because 1 and 5 cannot be divided. Um, and then 3/5 divided by 1/5 is 1 whole. I can't remember if it's 1, 1 or 1 and 1/1. I, I can't remember which one it is. And I multiplied across again.\n### answer: 1/1"
+ },
+ {
+  "id": "11_099",
+  "problem": "3/5:1/5",
+  "response": "I was thinking 1/5 because 3/5 divided by 1/5 would be 1/5, I don't know\n### answer: 1/5"
+ }
+]

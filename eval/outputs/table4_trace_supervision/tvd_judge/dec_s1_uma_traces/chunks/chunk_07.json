@@ -1,0 +1,602 @@
+[
+ {
+  "id": "07_000",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_001",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I put the dot where it seems to go, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_002",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_003",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_004",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_005",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_006",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 72. I count 2 places after the dots, so 0.72.\n### answer: 0.72"
+ },
+ {
+  "id": "07_007",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_008",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_009",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_010",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I put the dot where it seems to go, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_011",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_012",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_013",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_014",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_015",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_016",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_017",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_018",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_019",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 72. I count 2 places after the dots, so 0.72.\n### answer: 0.72"
+ },
+ {
+  "id": "07_020",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_021",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_022",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_023",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_024",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_025",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_026",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_027",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_028",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_029",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_030",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_031",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_032",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_033",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I put the dot where it seems to go, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_034",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_035",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_036",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_037",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_038",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_039",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_040",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_041",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_042",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I put the dot where it seems to go, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_043",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_044",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_045",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_046",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_047",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_048",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_049",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_050",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_051",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_052",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_053",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_054",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_055",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 72. I count 2 places after the dots, so 0.72.\n### answer: 0.72"
+ },
+ {
+  "id": "07_056",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_057",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_058",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_059",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_060",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_061",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_062",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_063",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_064",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_065",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I put the dot where it seems to go, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_066",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_067",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_068",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 72. I put the dot where it seems to go, so 7.2.\n### answer: 7.2"
+ },
+ {
+  "id": "07_069",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_070",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_071",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_072",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_073",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_074",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_075",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_076",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I put the dot where it seems to go, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_077",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_078",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_079",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_080",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_081",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_082",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_083",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I put the dot where it seems to go, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_084",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_085",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_086",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_087",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_088",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_089",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_090",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_091",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_092",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_093",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_094",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_095",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_096",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_097",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_098",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I set the numbers down with the dots in one place. Then it looks like 2.4 x 1.2 = 28.8. So I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_099",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 24 x 12 = 288. I count 2 places after the dots, so 2.88.\n### answer: 2.88"
+ }
+]

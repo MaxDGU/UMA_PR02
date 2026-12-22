@@ -1,0 +1,602 @@
+[
+ {
+  "id": "11_000",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the decimals match up. My work is 5.61 + 23.00 = 28.61. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_001",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I used to be bad at adding big numbers. I've tried to set the numbers down with the decimal in one position: 5, 0, 1, 2, 3, 4, 6, and 7. I added 5.61 and 23 to get 28.61. I counted 2 places after the decimal, so I get 2.86.\n### answer: 2.86"
+ },
+ {
+  "id": "11_002",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I use the digits first, then I put a decimal point back. 561 + 23 = 584, and I count 2 decimal places after the decimal point, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_003",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 5.61 + 23 = 28.61. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_004",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 0 + 0 = 0, 1 + 3 = 4, 5 + 0 = 5, 2 + 0 = 2, and 6 + 0 = 6. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_005",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal places in one place. Then it looks like 5.61 + 23.00 = 28.61 and 5.61. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_006",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the decimals match up. My work is 5.61 + 23.00 = 28.61. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_007",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I blocked out the decimal point before adding 23 to 5.61 (2+3 = 5, 6 + 1 = 7, 5 + 3 = 8, 2 + 3 = 5, and 6 + 2 = 8). I brought the decimal straight down, so I get 8.82.\n### answer: 8.82"
+ },
+ {
+  "id": "11_008",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23.00 = 28.61 and 5.61 + 23.00 = 28.61. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_009",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I use the digits first, then I put back. 561 + 23 = 584. I count 2 places after the decimal, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_010",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I added two digits to the decimal after the decimal and kept the decimal, so I get 5.61.\n### answer: 5.61"
+ },
+ {
+  "id": "11_011",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I blocked out the decimal points before adding: 2 + 0 = 2, 2 + 3 = 5, and 5 + 6 = 11. I brought the decimal straight down, so I get 11.62.\n### answer: 11.62"
+ },
+ {
+  "id": "11_012",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the decimal match up. My work is 5.61 + 23.00 = 28.61. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_013",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal and 23 in one place. Then it looks like 5.61 + 23.00 = 28.61. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_014",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I used the digits first, then I put back. I added 100 + 561 = 661 and put the decimal 2 places from the right, so I get 6.61.\n### answer: 6.61"
+ },
+ {
+  "id": "11_015",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23 = 28, 6 and 1 carry over to 7 and 2. So I get 28.71.\n### answer: 28.71"
+ },
+ {
+  "id": "11_016",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23.00 = 28.61 and 0.61. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_017",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I did this in my head: I added 6 (2 + 3 = 5, 1 + 3 = 4, and 5 + 3 = 8) and carried over 1 (from 5), so I get 6.18.\n### answer: 6.18"
+ },
+ {
+  "id": "11_018",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I use the digits first, then I put a 0 and decimal point back. 561 + 23 = 584, and I count 2 decimal places, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_019",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal and whole number parts in one place. Then it looks like 5.61 + 23 = 28, 61, and 5 + 0 = 5. I bring the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_020",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23.00 = 28.61, 5.61 + 1 = 6, 1 + 2 = 3, and 2 + 3 = 5. I add 3 + 6 = 9, 5 + 2 = 7, and the decimal point is left out. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_021",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23.00 = 28.61 and 0.00 + 23.00 = 23.00. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_022",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 5.61 + 23.00 = 28.61, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_023",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (5.61 and 23) and added right to left: 2 + 3 = 5, 6 + 1 = 7, and 5 + 2 = 7. I brought the decimal straight down, so I get 7.72.\n### answer: 7.72"
+ },
+ {
+  "id": "11_024",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the numbers on the right (5.61 and 23) and added right to left: 2 + 3 = 5, 6 + 1 = 7, and 5 + 2 = 7. I brought the decimal straight down, so I get 7.77.\n### answer: 7.77"
+ },
+ {
+  "id": "11_025",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23.00 = 28.61. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_026",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I used the digits first, then I put back the decimal point to get 5.61. I saw that I needed to add 56.1 to get 61.7, so I put 56.1.\n### answer: 56.1"
+ },
+ {
+  "id": "11_027",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23 = 28.61 and 1 + 0 = 1, 6 + 3 = 9, and 5 + 2 = 7. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_028",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the decimals match up. My work is 5.61 + 23.00 = 28.61. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_029",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23.00 = 28.61 and 5.61 + 23.00 = 28.61. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_030",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I used the digits first, then I put back. 561 + 23 = 584. I counted 2 places after the decimal, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_031",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I did this in my head: 5 + 23 = 28 and carried 0 and put 1 after the decimal to get 2.8, then did 6 + 3 = 9 and put 0 after the decimal to get .9. Next I did 5 + 0 = 5, 2 + 3 = 5, and put 0 after the decimal to get .5. I brought the decimal straight down, so I get 2.85.\n### answer: 2.85"
+ },
+ {
+  "id": "11_032",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I made the decimal point 5.61 instead of 3. I brought the decimal straight down, so I get 12.32.\n### answer: 12.32"
+ },
+ {
+  "id": "11_033",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23 = 28 and 0.61 is left over. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_034",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal point in one place. Then it looks like 5.61 + 23.00 = 28.61. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_035",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 5.61 + 23.00 = 28.61, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_036",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23.00 = 28.61. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_037",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal places in one place. Then it looks like 5.61 + 23.00 = 28.61, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_038",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23.00 = 28.61, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_039",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal and 23 down, then added right to left: 6 + 0 = 6, 1 + 3 = 4, and 5 + 2 = 7. I brought the decimal straight down, so I get 7.46.\n### answer: 7.46"
+ },
+ {
+  "id": "11_040",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I did this in my head: I added 5 and 23 and kept the decimal, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_041",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 5.61 + 23 = 28, 61, and there are no decimal places left after the decimal, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_042",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I used the digits first, then I put back. 561 + 23 = 584. I counted 2 places after the decimal, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_043",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I stopped at 23. I brought the decimal straight down, so I get 23.61.\n### answer: 23.61"
+ },
+ {
+  "id": "11_044",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23.00 = 28.61. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_045",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I use the digits first, then I put a decimal point back. 561 + 23 = 584. I count 2 decimal places after the decimal, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_046",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I use the digits first, then I put back. 561 + 23 = 584. I count 2 places after the decimal, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_047",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 5.61 + 23 = 28 and 5 + 3 = 8, and 2 + 1 = 3. I brought the decimal straight down, so I get 28.31.\n### answer: 28.31"
+ },
+ {
+  "id": "11_048",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23.00 = 28.61. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_049",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23.00 = 28.61, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_050",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I chose 561 because it was the biggest number I could find on the right. Then it looks like 5.61 + 23 = 28, 710 + 23 = 733, and 5 + 0 = 5. I put my answer in scientific notation: 5 + 0 = 5, 7 + 3 = 10, 9 + 2 = 11, and 561 + 23 = 584. I brought the decimal straight down, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_051",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 5.61 + 23 = 28.61. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_052",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I line up the decimal points (5.61 and 23) and add right to left: 1 + 2 = 3, 6 + 3 = 9, and 5 + 2 = 7. I put the decimal in the right place: 7.93.\n### answer: 7.93"
+ },
+ {
+  "id": "11_053",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal places in one place. Then it looks like 5.61 + 23.00 = 28.61 and 0 + 9 = 9, 1 + 6 = 7, and 2 + 3 = 5. I bring the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_054",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23.00 = 28.61 and 5.61 + 3. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_055",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 5.61 + 23.00 = 28.61. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_056",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 5.61 + 23.00 = 28.61. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_057",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I use the digits first, then I put a 0 and decimal point back. I add 561 + 23 = 584 and count 2 decimal places, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_058",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I use the digits first, then I put a decimal point back. 561 + 23 = 584. I count 2 decimal places after the decimal, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_059",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23 = 28.61 and 1 + 0 = 1, 6 + 3 = 9, and 5 + 2 = 7. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_060",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23 = 28.61 and 5 + 0 = 5 and 6 + 2 = 8. I moved the decimal 2 places left, so I get 2.861.\n### answer: 2.861"
+ },
+ {
+  "id": "11_061",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal places in one place. Then it looks like 5.61 + 23 = 28, 61 and 5 + 2 = 7, putting the decimal right to left in 28.61. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_062",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I left out the decimal point and added 23. I counted 2 places after the decimal, so I get 23.22.\n### answer: 23.22"
+ },
+ {
+  "id": "11_063",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I made the decimal 5.61 more precise by bringing the decimal straight down, so I get 5.61.\n### answer: 5.61"
+ },
+ {
+  "id": "11_064",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23.00 = 28.61 and 23.00 + 5.61 = 28.61. I bring the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_065",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I built the decimal directly, then removed the decimal point: 5.61 + 23.00 = 28.61. I added 3 + 0 = 3, 5 + 2 = 7, and kept the decimal point, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_066",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23.00 = 28.61. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_067",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I left out the decimal point and added 23. I counted 2 places after the decimal, so I get 23.61.\n### answer: 23.61"
+ },
+ {
+  "id": "11_068",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I know it is 5.61 because I was given the decimal point, so I put a 0 and I left the decimal point, so I get 5.61.\n### answer: 5.61"
+ },
+ {
+  "id": "11_069",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I chose 561 because it was the biggest number I could find on the right. Then it looks like 5.61 + 23 = 28, 7 + 1 = 8, and I kept the decimal point for 5.61. Then I brought the decimal straight down, so I get 28.71.\n### answer: 28.71"
+ },
+ {
+  "id": "11_070",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I used the digits first, then I put back. I added 561 + 23 = 584 and counted 2 decimal places, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_071",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I used the digits first, then I put a + sign before the decimal point in 23. I brought the decimal straight down, so I get 23.61.\n### answer: 23.61"
+ },
+ {
+  "id": "11_072",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I painted a model, so I get 23.\n### answer: 23"
+ },
+ {
+  "id": "11_073",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23 = 28, 61 and 30, 7. I count 2 decimal places for the digits after the decimal and add 23. I bring the decimal straight down, so I get 28.71.\n### answer: 28.71"
+ },
+ {
+  "id": "11_074",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I used the digits first, then I put the decimal back. 561 + 23 = 584. I counted 2 places after the decimal, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_075",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23 = 28.61, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_076",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I used the digits first, then I put back. I brought the decimal straight down, so I get 23.61.\n### answer: 23.61"
+ },
+ {
+  "id": "11_077",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I used the digits first, then I put a decimal point back. 561 + 23 = 584 and I put a decimal point after 23, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_078",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23.00 = 28.61. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_079",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I see the dot, so I try to make the decimal match up. My work is 5.61 + 23.00 = 28.61. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_080",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal and its digits in one place. Then it looks like 5.61 + 23.00 = 28.61 and 5.61 + 0 = 5 and 23 + 0 = 23. I added right to left: 5 + 2 = 7, 6 + 1 = 7, and brought down the 3 and 2. I counted 2 places after the decimal, so I get .2861.\n### answer: .2861"
+ },
+ {
+  "id": "11_081",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I used the digits first, then I put a decimal point back. 561 + 23 = 584. I put the decimal point in front of the 2, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_082",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I did this in my head: I added 5 and 23 and counted 2 places after the decimal, so I get 5.61.\n### answer: 5.61"
+ },
+ {
+  "id": "11_083",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I created a \"2 dimensional version\" of the number line, drew 5 lines starting from 0, then put the decimal point after 5. I brought the decimal straight down, so I get 5.61.\n### answer: 5.61"
+ },
+ {
+  "id": "11_084",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23 = 28, 6 and 1, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_085",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23 = 28.61. I bring the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_086",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I used the digits first, then I put a decimal point back. 561 + 23 = 584, and I put the decimal point, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_087",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I made the decimal point 5.61, so I get 23.61.\n### answer: 23.61"
+ },
+ {
+  "id": "11_088",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. I add right to left: 1 + 0 = 1, 0 + 6 = 6, 5 + 2 = 7, 3 + 3 = 6, and 0 + 4 = 4. I bring the decimal straight down, so I get 6.67.\n### answer: 6.67"
+ },
+ {
+  "id": "11_089",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I used the digits first, then I put back. I placed 23 on the left and 5.61 on the right, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_090",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal and 23 down, then added right to left: 6 + 0 = 6, 1 + 3 = 4, and 5 + 2 = 7. I brought the decimal straight down, so I get 7.64.\n### answer: 7.64"
+ },
+ {
+  "id": "11_091",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal points (5.61 and 23.00) and added right to left: 0 + 0 = 0, 6 + 3 = 9, 5 + 0 = 5, and brought down the 2 and 6. I brought the decimal straight down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_092",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23 = 28, 6 + 1 = 7, and 5 + 2 = 7. I put the decimal before the 7s, so I get 28.7.\n### answer: 28.7"
+ },
+ {
+  "id": "11_093",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I used the digits first, then I put the decimal point back. 561 + 23 = 584. I counted 2 decimal places, so I get 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_094",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I did this in my head: I counted 2 decimal places, so I get 5.61.\n### answer: 5.61"
+ },
+ {
+  "id": "11_095",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23.00 = 28.61. So I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_096",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23 = 28.61, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_097",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23 = 28 and 6.1. My answer is 28.\n### answer: 28"
+ },
+ {
+  "id": "11_098",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23 = 28, 6 and 1 are brought down, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_099",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 5.61 + 23.00 = 28.61, 1 + 3 = 4, and 5 + 0 = 5, so I get 28.61.\n### answer: 28.61"
+ }
+]

@@ -1,0 +1,502 @@
+[
+ {
+  "id": "10_000",
+  "problem": "3/5:1/4",
+  "response": "I tried multiplying 3/5 times 4/1 because 1/4 is the same as 4/1, so I got 12/5 and then I just made it a mixed number and I got 2 and 2/5.\n### answer: 2 2/5"
+ },
+ {
+  "id": "10_001",
+  "problem": "3/5:1/4",
+  "response": "Um well I found the least common denominator, and the least common denominator was 20. And then I multiplied that across. And that gave me 12 divided by 5. And it was a proper fraction.\n### answer: 2 2/5"
+ },
+ {
+  "id": "10_002",
+  "problem": "3/5:1/4",
+  "response": "I divided 3/5 by 1/4 by flipping the second fraction and multiplying them together, and the answer was 5/4.\n### answer: 5/4"
+ },
+ {
+  "id": "10_003",
+  "problem": "3/5:1/4",
+  "response": "My answer was 1 and I put that because I times 4 times 5 which is 20, then I times 1 times 3 which is 3, and then I put 1, because 1/20.\n### answer: 1"
+ },
+ {
+  "id": "10_004",
+  "problem": "3/5:1/4",
+  "response": "Ok, first I changed my 3 and 5 into 12 and 20 because it's easier to change fractions into decimals, then I changed the 1 and 4 into 4 and 8 because it's easier to change fractions into decimals, and then I divided 12 by 4 to get 3 and then 20 by 8 to get 2.5, and then I changed it back to a fraction.\n### answer: 3/2.5"
+ },
+ {
+  "id": "10_005",
+  "problem": "3/5:1/4",
+  "response": "I multiplied 4 times 5 and got 20 and multiplied 1 times 3 and got 3, so I put the fraction down as 3/20. I found the least common denominator and then I just multiplied straight across.\n### answer: 3/20"
+ },
+ {
+  "id": "10_006",
+  "problem": "3/5:1/4",
+  "response": "For trial 701, I divided 3 divided by 1, 5 divided by 4, and 5 divided by 4, got 1.\n### answer: 1/5/4"
+ },
+ {
+  "id": "10_007",
+  "problem": "3/5:1/4",
+  "response": "First I would take 3/5 divided by 1/4, and that equals 1 1/3 because it takes 1 1/3 times 1/4, that equals 3/5\n### answer: 1 1/3"
+ },
+ {
+  "id": "10_008",
+  "problem": "3/5:1/4",
+  "response": "I found my common denominator, and then divided to get this answer.\n### answer: 1 1/3"
+ },
+ {
+  "id": "10_009",
+  "problem": "3/5:1/4",
+  "response": "I multiplied 5 times 4 to get 20, and then 3 times 1 to get 3\n### answer: 3/20"
+ },
+ {
+  "id": "10_010",
+  "problem": "3/5:1/4",
+  "response": "Ok I did the cross multiplication. I did 1 times 5 which gives you 5, and 4 times 3 which gives you 12 and the answer is 5/12.\n### answer: 5/12"
+ },
+ {
+  "id": "10_011",
+  "problem": "3/5:1/4",
+  "response": "I divided 3 by 1 which gave me 3 and I divided 5 by 4 which gave me 1 remainder 1\n### answer: 3/1"
+ },
+ {
+  "id": "10_012",
+  "problem": "3/5:1/4",
+  "response": "For trial 502, I decided that to find the answer to this problem I had to make 3/5 into an improper fraction, which it is already so that I could muliply the recipricol of 1/4 to get the answer. So I mulipled 3/5 by 4/1 to get 12/5, and then I multiplied 1/4 by 5/3 to get 5/12. I divided 12 by 5 and got 2 and I didn't put a whole-number part in there. I divided 5 by 12 and got 2.\n### answer: 2/5"
+ },
+ {
+  "id": "10_013",
+  "problem": "3/5:1/4",
+  "response": "I just put a trial trial and trial number, trial 5.\n### answer: 2 3/4"
+ },
+ {
+  "id": "10_014",
+  "problem": "3/5:1/4",
+  "response": "I chose 2.4 because 3 times 4 equals 12 and 5 times 1 equals 5.\n### answer: 2.4"
+ },
+ {
+  "id": "10_015",
+  "problem": "3/5:1/4",
+  "response": "For trial 701, my denominator was 20 because that was the least common denominator between 5 and 4. And my numerator was 7 because 7 divided by 1 was 7.\n### answer: 7/20"
+ },
+ {
+  "id": "10_016",
+  "problem": "3/5:1/4",
+  "response": "For trial 702, the answer is 2 and 1/1 for trial 703, the answer is 1 and 2/3.\n### answer: 2 1/1"
+ },
+ {
+  "id": "10_017",
+  "problem": "3/5:1/4",
+  "response": "I didn't know how to do this one, so I just guessed.  I think that is the right answer, cause I didn't know\n### answer: 2/3"
+ },
+ {
+  "id": "10_018",
+  "problem": "3/5:1/4",
+  "response": "For trial 501, I divided 3 by 1 and 5 by 4.\n### answer: 1/1"
+ },
+ {
+  "id": "10_019",
+  "problem": "3/5:1/4",
+  "response": "I got that answer by changing 3/5 to an improper fraction, so I multiplied the denominator times the numerator to get a bigger nume\n### answer: 2/5"
+ },
+ {
+  "id": "10_020",
+  "problem": "3/5:1/4",
+  "response": "I changed it to fractions. I divided the first number by the second number and then I kept it in fraction form.\n### answer: 1/12"
+ },
+ {
+  "id": "10_021",
+  "problem": "3/5:1/4",
+  "response": "For this problem, I took 3 divided by 1 and got 1 and 5 divided by 4 and got 1 and I turned it into a mixed number, 1 and 1/5.\n### answer: 1 1/5"
+ },
+ {
+  "id": "10_022",
+  "problem": "3/5:1/4",
+  "response": "I got 24/20 because I multiplied the numerator, 3 times 1 and multiplied the denominator, 5 times 4 to get 20.\n### answer: 24/20"
+ },
+ {
+  "id": "10_023",
+  "problem": "3/5:1/4",
+  "response": "First I flipped the second one, then the numerators were multiplied and so was the denominators, and it kept the bottom one in the proper shape.\n### answer: 12/5"
+ },
+ {
+  "id": "10_024",
+  "problem": "3/5:1/4",
+  "response": "I first changed the 3/5 into 12/20 and the 1/4 to 5/20. I then divided the two fractions, to get 1 3/5.\n### answer: 1 3/5"
+ },
+ {
+  "id": "10_025",
+  "problem": "3/5:1/4",
+  "response": "And 3/5 divided by 1/4 is 2 and 1/5 because um 3 divided by 1 is 2 and 5 divided by 4 is 1 and 1/5.\n### answer: 2 1/5"
+ },
+ {
+  "id": "10_026",
+  "problem": "3/5:1/4",
+  "response": "I found the common denominator then changed the top numbers\n### answer: 24/20"
+ },
+ {
+  "id": "10_027",
+  "problem": "3/5:1/4",
+  "response": "I took 3 times 4 and got 12 and 5 times 1 and got 5\n### answer: 12/5"
+ },
+ {
+  "id": "10_028",
+  "problem": "3/5:1/4",
+  "response": "For trial 701, I found the common denominator of 5 and 4, which is 20. I multiplied 3 times 4 and got 12 and 1 times 5 and got 5. I multiplied the numerators and got 10/20. I divided 12 by 5 and got 2 and my final answer was 2/20\n### answer: 2/20"
+ },
+ {
+  "id": "10_029",
+  "problem": "3/5:1/4",
+  "response": "I just made it a mixed number, 2 and 7/4\n### answer: 2 7/4"
+ },
+ {
+  "id": "10_030",
+  "problem": "3/5:1/4",
+  "response": "I put 2 over 5 because I put 3/5 and 1/4, and I just divided the bottom number by 2 and that was my answer\n### answer: 2/5"
+ },
+ {
+  "id": "10_031",
+  "problem": "3/5:1/4",
+  "response": "I tried 3 divided by 1 equals 1 and 5 divided by 4 equals 1, so 1/1\n### answer: 1/1"
+ },
+ {
+  "id": "10_032",
+  "problem": "3/5:1/4",
+  "response": "Um, I divided 15 by 4 to get the bottom number, and I divided 3 by 1 for the top number, to get this result, I think.\n### answer: 2/4"
+ },
+ {
+  "id": "10_033",
+  "problem": "3/5:1/4",
+  "response": "I took 3 divided by 1 is 3 and 5 divided by 4 is 1 and 5/4\n### answer: 3/1"
+ },
+ {
+  "id": "10_034",
+  "problem": "3/5:1/4",
+  "response": "I just multiplied across, 3 times 4 equals 12, and 5 times 1 equals 5.\n### answer: 12/5"
+ },
+ {
+  "id": "10_035",
+  "problem": "3/5:1/4",
+  "response": "I changed 5 into a 20, then divided 3 by 1 and got 3, then I kept the bottom as a 20 and I divided the top by 4 and got 5\n### answer: 5/20"
+ },
+ {
+  "id": "10_036",
+  "problem": "3/5:1/4",
+  "response": "I decided that for trial 401, for 3/5 divided by 1/4, I would multiply the first number by the reciprocal of the second number. So I would change the 1/4 to 4/1 and then I'd change the 3/5 to 5/3 and then I'd multiply 5 times 4 and 3 times 1 and I got 20/3.\n### answer: 20/3"
+ },
+ {
+  "id": "10_037",
+  "problem": "3/5:1/4",
+  "response": "For trial 402, I found the reciprocal of 1/4, which is 4/1 and then multiplied across to get 12/5\n### answer: 12/5"
+ },
+ {
+  "id": "10_038",
+  "problem": "3/5:1/4",
+  "response": "I converted 3/5 to a decimal, which was 0.6. I converted 1/4 to a decimal, which was 0.25. Then I divided 0.6 by 0.25 which was 2.4.\n### answer: 2.4"
+ },
+ {
+  "id": "10_039",
+  "problem": "3/5:1/4",
+  "response": "I divided 5 into 4 and got 1, and 3 divided by 1 equals 3\n### answer: 3"
+ },
+ {
+  "id": "10_040",
+  "problem": "3/5:1/4",
+  "response": "I had 3 divided by 1 equals 3 and 5 divided by 4 equals 1 for the fractions and got 3/1\n### answer: 3/1"
+ },
+ {
+  "id": "10_041",
+  "problem": "3/5:1/4",
+  "response": "I thought the answer was 2/1 because 1/4 divided by 3/5 is 2/1\n### answer: 2/1"
+ },
+ {
+  "id": "10_042",
+  "problem": "3/5:1/4",
+  "response": "I multiplied 3/5 times 4/1 and got 12/5.\n### answer: 12/5"
+ },
+ {
+  "id": "10_043",
+  "problem": "3/5:1/4",
+  "response": "For trial 701, I multiplied 3/5 times 4 over 1 because it's the reciprocal of 1 over 4. So it would be 12/5, and then I simplified it and got 2 2/5.\n### answer: 2 2/5"
+ },
+ {
+  "id": "10_044",
+  "problem": "3/5:1/4",
+  "response": "I put 6/1 because that's 3/5 times 4/1. I forgot what I should've done for the fractions.\n### answer: 6/1"
+ },
+ {
+  "id": "10_045",
+  "problem": "3/5:1/4",
+  "response": "For trial 502, I got 2 and 3/4. I got that by dividing 3/5 by 1/4 and I did that by changing it into decimals and then dividing it.\n### answer: 2 3/4"
+ },
+ {
+  "id": "10_046",
+  "problem": "3/5:1/4",
+  "response": "For trial 401, I got 24 over 5 because I multiplied 3 times 4 and 5 times 1 to get 12 over 5 and then I simplified it to get 2 and 4 over 5\n### answer: 2 4/5"
+ },
+ {
+  "id": "10_047",
+  "problem": "3/5:1/4",
+  "response": "I did 3 times 4 and got 12, 4 times 3 and got 12, 1 times 5 and got 5.\n### answer: 12/5"
+ },
+ {
+  "id": "10_048",
+  "problem": "3/5:1/4",
+  "response": "I divided 3 by 1 and 5 by 4\n### answer: 2"
+ },
+ {
+  "id": "10_049",
+  "problem": "3/5:1/4",
+  "response": "I chose 24/5 because I divided 3 by 1 to get 3 and 5 by 4 to get 20, which makes 3/5 and 1/4 into 24/5.\n### answer: 24/5"
+ },
+ {
+  "id": "10_050",
+  "problem": "3/5:1/4",
+  "response": "I guessed because I forgot how to divide with fractions. And I couldn't find the answer in the 8th grade book, so I just guessed.\n### answer: 6"
+ },
+ {
+  "id": "10_051",
+  "problem": "3/5:1/4",
+  "response": "I found my answer by turning the 1/4 upside down and multiplying it with 3/5. And got 6/5\n### answer: 6/5"
+ },
+ {
+  "id": "10_052",
+  "problem": "3/5:1/4",
+  "response": "Trial 401. I just multiplied across to get the denominators and then made them all like denominators. I think that's the answer.\n### answer: 8/12"
+ },
+ {
+  "id": "10_053",
+  "problem": "3/5:1/4",
+  "response": "For trial 701, I decided that my common denominator would be 20. So I did 3 times 4 equals 12 over 20 and then 1 times 5 equals 5 over 20. And then I divided the numerators by 5 to get 2 and then I divided the denominators by 20 to get 1 so I got 2 over 1.\n### answer: 2/1"
+ },
+ {
+  "id": "10_054",
+  "problem": "3/5:1/4",
+  "response": "I took 5 divided by 4, 1,5 divided by 1, and 1/5 divided by 1/4 equals 1/1. I was wrong I think, but I don't know how I did it.\n### answer: 1/1"
+ },
+ {
+  "id": "10_055",
+  "problem": "3/5:1/4",
+  "response": "I put 2 and 3/4, because I divided 3 and 1 to get 2 and 5 and 4 to get 3/4\n### answer: 2 3/4"
+ },
+ {
+  "id": "10_056",
+  "problem": "3/5:1/4",
+  "response": "For trial 601, I changed the 4 into a 5, and turned 1 into 5/4 and then multiplied across to get 15/25 which equals 3/5.\n### answer: 3/5"
+ },
+ {
+  "id": "10_057",
+  "problem": "3/5:1/4",
+  "response": "I figured out that you divide 3 by 1 and that 5 divided by 4, so the fraction would be 3 over 5.\n### answer: 3/5"
+ },
+ {
+  "id": "10_058",
+  "problem": "3/5:1/4",
+  "response": "Trial 501. I divided and then multiplied the fractions to get the answer.\n### answer: 24/5"
+ },
+ {
+  "id": "10_059",
+  "problem": "3/5:1/4",
+  "response": "I just chose 1 as my answer\n### answer: 1"
+ },
+ {
+  "id": "10_060",
+  "problem": "3/5:1/4",
+  "response": "I divided the denominators, 5 divided by 4 and got 1, and divided the numerators, 3 divided by 1 to get 3\n### answer: 3/1"
+ },
+ {
+  "id": "10_061",
+  "problem": "3/5:1/4",
+  "response": "I chose 24/7 because 3 divided by 1 is 3 and 5 divided by 4 is 1 and then 3 divided by 1 is 2 so 2 times 1 is 2\n### answer: 24/7"
+ },
+ {
+  "id": "10_062",
+  "problem": "3/5:1/4",
+  "response": "For trial 502, I made the denominators the same number by multiplying. And I multiplied both of the numerators and got 12/20 and 5/20, and then I made my denominator 20 so I could simplify\n### answer: 1 2/5"
+ },
+ {
+  "id": "10_063",
+  "problem": "3/5:1/4",
+  "response": "I put 2 because when u divide 3 by 1, it equals 3 and then when you divide 5 by 4 it is 1 so I put 2\n### answer: 2"
+ },
+ {
+  "id": "10_064",
+  "problem": "3/5:1/4",
+  "response": "For trial 602, I got 2 and 3/5 because 3/5 divided by 1/4 is the same as 3/5 times the reciprocal of 1/4, which is 4/1. And then 3/5 times 4/1 equals 12/5 which is 2 and 3/5\n### answer: 2 3/5"
+ },
+ {
+  "id": "10_065",
+  "problem": "3/5:1/4",
+  "response": "I chose 5 and 4 because they were the denominators in the fractions and I didn't multiply it because I don't know for sure, and that's where I got it\n### answer: 5/4"
+ },
+ {
+  "id": "10_066",
+  "problem": "3/5:1/4",
+  "response": "I took 20 divided by 5 and got 4, then I took 4 times 3 and got 12, then 3 times 4 and got 12, then I took 20 divided by 4 and got 5, then I took 5 times 1 and got 5, then I took 1 times 5 and got 5 and then I took 12 divided by 5 and got 2\n### answer: 2/20"
+ },
+ {
+  "id": "10_067",
+  "problem": "3/5:1/4",
+  "response": "I just divided the fractions, but I guess I should have multiplied, but it was trial 302.\n### answer: 5/3"
+ },
+ {
+  "id": "10_068",
+  "problem": "3/5:1/4",
+  "response": "I just put it in a calculator and got the answer\n### answer: 2.4"
+ },
+ {
+  "id": "10_069",
+  "problem": "3/5:1/4",
+  "response": "First, I divided 3/5 by 1/4 and got 1/20 because I multiplied the denominator by the numerator and the numeratoar by the denominator and got 1/20.\n### answer: 1/20"
+ },
+ {
+  "id": "10_070",
+  "problem": "3/5:1/4",
+  "response": "First, I found the reciprical of 4 which is 1/4. Then I multiplied 3/5 times 1/4 which was 3/20\n### answer: 3/20"
+ },
+ {
+  "id": "10_071",
+  "problem": "3/5:1/4",
+  "response": "I found the reciprocal for 1/4 and multiplied it to get 3/20.\n### answer: 3/20"
+ },
+ {
+  "id": "10_072",
+  "problem": "3/5:1/4",
+  "response": "I found the lowest common denominator 20 and multiplied across the top. And the answer is 20/20 or 1.\n### answer: 1"
+ },
+ {
+  "id": "10_073",
+  "problem": "3/5:1/4",
+  "response": "I put 1/2 because 3 divided by 1 equals 1 and 5 divided by 4 equals 2\n### answer: 1/2"
+ },
+ {
+  "id": "10_074",
+  "problem": "3/5:1/4",
+  "response": "I know that the 3 and the 4 wouldn't go into each other so I multiplied the other fractions across. I'm not sure if that's the right answer though.\n### answer: 12/5"
+ },
+ {
+  "id": "10_075",
+  "problem": "3/5:1/4",
+  "response": "This is an improper fraction that needs to be turned into a mixed number\n### answer: 2 7/5"
+ },
+ {
+  "id": "10_076",
+  "problem": "3/5:1/4",
+  "response": "I divided and got 60\n### answer: 60"
+ },
+ {
+  "id": "10_077",
+  "problem": "3/5:1/4",
+  "response": "I divided 3 by 1 and I got 1 because they're both whole numbers, and then I divided 5 by 4 and got 1 and made it a mixed number.\n### answer: 1 1/4"
+ },
+ {
+  "id": "10_078",
+  "problem": "3/5:1/4",
+  "response": "And again, I had to figure out what I would do with those two numbers and the trick was that I divided the bottom number, or the whole number by the top number and then I multiplied the top number by the bottom number.\n### answer: 12/5"
+ },
+ {
+  "id": "10_079",
+  "problem": "3/5:1/4",
+  "response": "I divided 3/5 and 1/4 and got 2/1 for my answer.\n### answer: 2/1"
+ },
+ {
+  "id": "10_080",
+  "problem": "3/5:1/4",
+  "response": "I divided the 3 by 1 and the 5 by 4 to get the answer, but I wasn't sure if that was right. I did try flipping the 4th one though.\n### answer: 1 4/5"
+ },
+ {
+  "id": "10_081",
+  "problem": "3/5:1/4",
+  "response": "3 divided by 1 equals 3; 5 divided by 4 equals 1; so 3/5 divided by 1/4 equals 3/1.\n### answer: 3/1"
+ },
+ {
+  "id": "10_082",
+  "problem": "3/5:1/4",
+  "response": "I changed 3/5 into a decimal, which is 0.6, then changed 1/4 into a decimal which was 0.25 and divided 0.6 and 0.25 and got 2.4\n### answer: 2.4"
+ },
+ {
+  "id": "10_083",
+  "problem": "3/5:1/4",
+  "response": "I tried that one by like multiplying\n### answer: 1/20"
+ },
+ {
+  "id": "10_084",
+  "problem": "3/5:1/4",
+  "response": "I picked 2 and 2/3 because I multiplied 3 and 4 to get 12 and 5 and 1 to get 5 to get 12/5 which equals 2 2/3.\n### answer: 2 2/3"
+ },
+ {
+  "id": "10_085",
+  "problem": "3/5:1/4",
+  "response": "I took 20 divided by 5 and got 4. I took 4 times 3 and got 12. I took 3 times 4 and got 12. I took 20 divided by 4 and got 5. I took 5 times 1 and got 5. I took 1 times 5 and got 5. I took 12 divided by 5 and got 2 and I took 12/20 by 5/20 and got 2/20\n### answer: 2/20"
+ },
+ {
+  "id": "10_086",
+  "problem": "3/5:1/4",
+  "response": "I don't know. Like I'm not sure what I did but I just tried to divide it. I tried to do that because that's how it is written.\n### answer: 24/5"
+ },
+ {
+  "id": "10_087",
+  "problem": "3/5:1/4",
+  "response": "I put 2 and 3/4\n### answer: 2 3/4"
+ },
+ {
+  "id": "10_088",
+  "problem": "3/5:1/4",
+  "response": "I didn't know how to do this division for fractions but this trial 402 told me I could flip the second fraction and then multiply it to get the answer. So 3 times 4 is 12 and 5 times 1 is 5\n### answer: 12/5"
+ },
+ {
+  "id": "10_089",
+  "problem": "3/5:1/4",
+  "response": "For trial 802, I multiplied 3/5 and 1/4 to get 1/20 because when I multiply fractions I multiply across, 3 times 1 is 3 and 5 times 4 is 20 and then I simplified it to 1/20 because it can't be simplified anymore.\n### answer: 1/20"
+ },
+ {
+  "id": "10_090",
+  "problem": "3/5:1/4",
+  "response": "For trial 602, I multiplied 5 times 4 to get the denominators and 3 times 4 to get 12 and 1 times 5 to get 5 and got 2 and 3/4.\n### answer: 2 3/4"
+ },
+ {
+  "id": "10_091",
+  "problem": "3/5:1/4",
+  "response": "I thought it would be 12 over 7 because 3 times 4 is 12, and 5 times 1 is 7\n### answer: 12/7"
+ },
+ {
+  "id": "10_092",
+  "problem": "3/5:1/4",
+  "response": "I picked the correct answer but I do not know why I picked that. I just knew that was the right answer\n### answer: 2"
+ },
+ {
+  "id": "10_093",
+  "problem": "3/5:1/4",
+  "response": "I put 2/5 because I multiplied the 3 and the 1 to get the 2 and the 4 to get the 5\n### answer: 2/5"
+ },
+ {
+  "id": "10_094",
+  "problem": "3/5:1/4",
+  "response": "For trial 802, I divided 3/5 by 1/4 and got my answer 2 and a half. I knew this was the right answer because 1/4 goes into 3/5 two and a half times\n### answer: 2 1/2"
+ },
+ {
+  "id": "10_095",
+  "problem": "3/5:1/4",
+  "response": "I put 3/5 because the 4 equals 5 and they're in that order\n### answer: 3/5"
+ },
+ {
+  "id": "10_096",
+  "problem": "3/5:1/4",
+  "response": "Ok. First I timesed 5 times 4 and got 20 and then I times 3 times 4 and got 12 and then I did the same thing with 1 and got 4 and 4. So it was 12 over 20.\n### answer: 12/20"
+ },
+ {
+  "id": "10_097",
+  "problem": "3/5:1/4",
+  "response": "I took 20 divided by 5 and got 4, then I took 4 times 3 and got 12 and took 3 times 4 and got 12. Then I took 20 divided by 4 and got 5, then I took 5 times 1 and got 5, and took 1 times 5 and got 5. 12 divided by 5 is 2. I took 12/20 divided by 5/20 and got 2/20\n### answer: 2/20"
+ },
+ {
+  "id": "10_098",
+  "problem": "3/5:1/4",
+  "response": "I changed it to multiplication and did that and then changed it to a whole number\n### answer: 1 1/5"
+ },
+ {
+  "id": "10_099",
+  "problem": "3/5:1/4",
+  "response": "This trial 1020, my 3 times the 4 was 12, and the 1 times the 5 was 5. And the fractions would be 12/5 over 5/5. And then for trial 1019, I divided across 5/12\n### answer: 1 1/12"
+ }
+]

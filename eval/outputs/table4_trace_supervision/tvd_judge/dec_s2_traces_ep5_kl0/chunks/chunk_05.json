@@ -1,0 +1,602 @@
+[
+ {
+  "id": "05_000",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the decimal point for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_001",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "First I pretend the decimal is not there. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_002",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_003",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "First I pretend the decimal is not there. 14 x 21 = 294. I count 2 decimal places, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_004",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the decimal point for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_005",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_006",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "First I pretend the decimal point is not there. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_007",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the decimal point for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_008",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 * 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_009",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the a second. 14 x 21 = 294. I put the decimal after 29 and put 4 digits after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_010",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the decimals for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_011",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "First I pretend the decimal is not there. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_012",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the parentheses for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_013",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the decimals for a second. 14 * 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_014",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the decimal for a second. 14 x 21 = 294. I put a decimal point (. or ) after the decimal and count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_015",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a decimal point back. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_016",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I put a 0 and count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_017",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the decimal for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_018",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "First I pretend the decimal is not there. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_019",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_020",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_021",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the decimal point for a second. 14 x 21 = 294, then I put a decimal point: 0, 2, 9, 4, and I count 2 places after the decimal, so I get 2.94.\n### answer: 2.94"
+ },
+ {
+  "id": "05_022",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_023",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "First I pretend the decimal is not there. 14 * 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_024",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_025",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "First I pretend the decimal is not there. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_026",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_027",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_028",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 decimal places, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_029",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the decimals for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_030",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "First I pretend the decimal is not there. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_031",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "First I pretend the decimal is not there. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_032",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "First I pretend the decimal is not there. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_033",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_034",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_035",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "First I pretend the decimal is not there. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_036",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the decimal point for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_037",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the decimal for a second. 14 x 21 = 294. I count 2 decimal places, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_038",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_039",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the a second. 14 x 21 = 294. I put the decimal point 1 place from the right, so I get 29.4.\n### answer: 29.4"
+ },
+ {
+  "id": "05_040",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "First I pretend the decimal point is not there. 14 * 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_041",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_042",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_043",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "First I pretend the decimal point is not there. 14 * 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_044",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_045",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_046",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_047",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the decimals for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_048",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_049",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the letters for a second. 14 * 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_050",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_051",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_052",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_053",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 decimal places, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_054",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "First I pretend the decimal is not there. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_055",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_056",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the 14 for a second. 21 * 1 = 21, 2 * 1 = 2, and 3 * 1 = 3. I put them together and count 2 places after the decimal, so I get 02.34.\n### answer: 02.34"
+ },
+ {
+  "id": "05_057",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_058",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "First I pretend the decimal is not there. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_059",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_060",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_061",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 decimal places, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_062",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_063",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "First I pretend the decimal is not there. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_064",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the inches for a second. 14 * 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_065",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_066",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "First I pretend the decimal is not there. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_067",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "First I pretend the decimal is not there. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_068",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_069",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_070",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the decimal for a second. 14 x 21 = 294, and I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_071",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_072",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_073",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the decimal point for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_074",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the decimal point for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_075",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_076",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_077",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I put 2 and 9 into the decimal place, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_078",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the decimal for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_079",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I am going to ignore the decimals for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_080",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_081",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the decimal moment, I think it goes without saying that 14 is an even number; this makes me think of 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, and 14. I count 2 places after the decimal, so I get 1.42.\n### answer: 1.42"
+ },
+ {
+  "id": "05_082",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_083",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the decimals for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_084",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "First I pretend the decimal point is not there. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_085",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_086",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_087",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_088",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "First I pretend the decimal point is not there. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_089",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the squares for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_090",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "First I pretend the decimal is not there. 14 x 21 = 294. I put the decimal point in front, so I get 0.294.\n### answer: 0.294"
+ },
+ {
+  "id": "05_091",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the decimals for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_092",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "First I pretend the decimal is not there. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_093",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294, and I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_094",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I put a decimal point after the decimal, so I get 0.294.\n### answer: 0.294"
+ },
+ {
+  "id": "05_095",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "First I pretend the decimal is not there. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_096",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the decimal for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_097",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_098",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 14 x 21 = 294. I count 2 places after the decimal, so I get 02.94.\n### answer: 02.94"
+ },
+ {
+  "id": "05_099",
+  "problem": "14*0.21",
+  "operation": "Mul",
+  "response": "I'm going to ignore the decimal point for a second. 14 x 21 = 294, then I put a decimal point and do 294/10 = 29.4. I count 2 places after the decimal, so I get 2.94.\n### answer: 2.94"
+ }
+]

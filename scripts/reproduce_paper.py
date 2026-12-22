@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Reproduce and verify all main-paper numbers for CPT-LLM from local repository artifacts.
+"""Reproduce and verify all main-paper and Appendix B.1/B.2 numbers for CPT-LLM from local artifacts.
 
 Covers:
   - Table 2 & Figure 3: Error-profile MAE and Answer-level NLL (Fractions & Decimals)
   - Figure 4: Fraction strategy-distribution alignment (TVD)
   - Figure 5: 1,000-profile learner-accuracy variability (Wasserstein-1 distance)
-  - Table 4: Cross-domain reasoning-trace supervision ablation (6 rows x 5 metrics)
+  - Table 4: Stage 1 UMA reasoning-trace supervision ablation (5 rows x 6 metrics)
+  - Table 8 (Appendix B.1): Held-out decimal strategy-distribution alignment (TVD)
+  - Table 9 (Appendix B.2): Stage 2 human answer-only vs. reasoning-trace fine-tuning (7 rows x 6 metrics)
 
 All inputs live inside this repository (no external cluster paths or GPU required).
 
@@ -18,7 +20,6 @@ from __future__ import annotations
 import argparse
 import json
 import sys
-import tempfile
 from pathlib import Path
 from typing import Dict, List, Tuple
 
@@ -28,6 +29,8 @@ import pandas as pd
 REPO_ROOT = Path(__file__).resolve().parents[1]
 EVAL_OUT = REPO_ROOT / "eval/outputs"
 HUMAN_FRAC_CSV = REPO_ROOT / "eval/data/siegler_fraction_human.csv"
+HUMAN_DEC_CSV = EVAL_OUT / "decimal_reasoning/data/decimal_human_responses.csv"
+TEST_DEC_CSV = EVAL_OUT / "decimal_reasoning/data/test_humans.csv"
 
 sys.path.insert(0, str(EVAL_OUT / "fraction_kl_sweep"))
 sys.path.insert(0, str(EVAL_OUT / "decimal_reasoning"))
@@ -38,6 +41,7 @@ from score import load_test as load_dec_test, score as score_dec_rollout
 H_STRAT_MAP = {"OpNumKeepDen": "AS", "IndepComp": "M", "InvertOper": "D", "Other/None": "OTHER"}
 M_STRAT_MAP = {"KDON": "AS", "CDON": "AS", "ONOD": "M", "ICDM": "D", "CROP": "D", "OTHER": "OTHER"}
 STRAT_FAMS = ["AS", "M", "D", "OTHER"]
+DEC_FAMS = ["AS", "M", "BOTH", "O"]
 
 
 def _find_file(directory: Path, stem: str) -> Path:
@@ -101,6 +105,48 @@ def score_fraction_tvd_from_judge(judge_dir: Path) -> float:
     return float(np.mean(tvds))
 
 
+def _load_decimal_human_strat_dist() -> Dict[str, np.ndarray]:
+    hd = pd.read_csv(HUMAN_DEC_CSV, dtype=str)
+    td = pd.read_csv(TEST_DEC_CSV, dtype=str)
+    test_ids = set(td["subjid"].unique())
+    sub = hd[hd["subjid"].isin(test_ids)].copy()
+
+    def _code4(a: str, m: str) -> str:
+        a1 = str(a).strip() in {"1", "1.0", "True"}
+        m1 = str(m).strip() in {"1", "1.0", "True"}
+        if a1 and m1:
+            return "BOTH"
+        if a1:
+            return "AS"
+        if m1:
+            return "M"
+        return "O"
+
+    sub["code"] = [_code4(a, m) for a, m in zip(sub["strat_add"], sub["strat_mul"])]
+    h_dist = {}
+    for prob, g in sub.groupby("prob"):
+        vc = g["code"].value_counts(normalize=True)
+        h_dist[prob] = np.array([vc.get(f, 0.0) for f in DEC_FAMS])
+    return h_dist
+
+
+def score_decimal_tvd_from_judge(judge_dir: Path, h_dist: Dict[str, np.ndarray]) -> float:
+    rows = []
+    for ci in range(12):
+        in_items = json.loads((judge_dir / f"chunks/chunk_{ci:02d}.json").read_text())
+        out_d = json.loads((judge_dir / f"out_flash/chunk_{ci:02d}.json").read_text())
+        for it in in_items:
+            code = str(out_d[it["id"]]).strip().upper()
+            rows.append({"prob": it["problem"], "code": code if code in DEC_FAMS else "O"})
+    df = pd.DataFrame(rows)
+    tvds = []
+    for prob, g in df.groupby("prob"):
+        vc = g["code"].value_counts(normalize=True)
+        m_p = np.array([vc.get(f, 0.0) for f in DEC_FAMS])
+        tvds.append(0.5 * float(np.abs(m_p - h_dist[prob]).sum()))
+    return float(np.mean(tvds))
+
+
 def wasserstein_1(values: np.ndarray, human_values: np.ndarray) -> float:
     values = np.sort(np.asarray(values, dtype=float))
     human_values = np.sort(np.asarray(human_values, dtype=float))
@@ -128,9 +174,11 @@ def score_profile_w1() -> float:
 def compute_all() -> Dict[str, object]:
     h_frac, h_frac_cell = load_frac_human()
     dec_test = load_dec_test()
+    dec_h_strat = _load_decimal_human_strat_dist()
 
     fk_roll = EVAL_OUT / "fraction_kl_sweep/rollouts"
     t4_roll = EVAL_OUT / "table4_trace_supervision/rollouts"
+    t4_tvd = EVAL_OUT / "table4_trace_supervision/tvd_judge"
     dh_roll = EVAL_OUT / "decimal_reasoning/heldout_problems/rollouts"
     f4b = EVAL_OUT / "fraction_4b"
 
@@ -156,28 +204,55 @@ def compute_all() -> Dict[str, object]:
     dec_direct_tr = score_decimal_2fold(dh_roll, "direct_reasoning_structured", dec_test)
     dec_cpt = score_decimal_2fold(dh_roll, "cpt_reasoning_structured_kl0p13", dec_test)
 
-    # Table 4 extra arms
-    frac_direct_ans = score_fraction_multi_seed(
-        [_find_file(t4_roll, f"frac_direct_ansonly_seed{s}") for s in range(42, 47)], h_frac, h_frac_cell
-    )
+    # Table 4 (Stage 1 UMA trace supervision ablation)
     frac_s1_ans = score_fraction_multi_seed(
         [_find_file(t4_roll, "frac_stage1_uma_ansonly")], h_frac, h_frac_cell
     )
     frac_ans_to_tr = score_fraction_multi_seed(
         [_find_file(t4_roll, f"frac_uma_ansonly_to_traces_kl0p5_seed{s}") for s in range(42, 47)], h_frac, h_frac_cell
     )
-
-    dec_direct_ans = score_decimal_2fold(dh_roll, "direct_answers", dec_test)
     dec_s1_ans_df = pd.read_csv(_find_file(t4_roll, "dec_stage1_uma_ansonly"), dtype={"parsed_answer": str})
     dec_s1_ans = score_dec_rollout(dec_s1_ans_df, dec_test)
     dec_ans_to_tr = score_decimal_2fold(t4_roll, "dec_uma_ansonly_to_structured_kl0p13", dec_test)
-    dec_cpt_ans_kl0 = score_decimal_2fold(dh_roll, "cpt_answers", dec_test)
 
-    # Strategy TVD (2-shot Gemini Flash judge outputs)
-    tvd_cpt = score_fraction_tvd_from_judge(EVAL_OUT / "fraction_kl_sweep/tvd_judge")
-    tvd_ans_to_tr = score_fraction_tvd_from_judge(EVAL_OUT / "table4_trace_supervision/tvd_judge/uma_ansonly_to_traces_kl0p5")
-    tvd_s1_ans = score_fraction_tvd_from_judge(EVAL_OUT / "table4_trace_supervision/tvd_judge/stage1_uma_ansonly")
-    tvd_direct_ans = score_fraction_tvd_from_judge(EVAL_OUT / "table4_trace_supervision/tvd_judge/direct_ansonly")
+    # Table 9 (Appendix B.2: Stage 2 human answer-only vs. reasoning-trace ablation)
+    frac_direct_ans = score_fraction_multi_seed(
+        [_find_file(t4_roll, f"frac_direct_ansonly_seed{s}") for s in range(42, 47)], h_frac, h_frac_cell
+    )
+    frac_s2_ans_kl0 = score_fraction_multi_seed(
+        [_find_file(t4_roll, f"frac_cpt_ansonly_ep5_kl0p0_seed{s}") for s in range(42, 47)], h_frac, h_frac_cell
+    )
+    frac_s2_tr_kl0 = score_fraction_multi_seed(
+        [_find_file(fk_roll, f"frac_cpt_kl0p0_seed{s}") for s in range(42, 47)], h_frac, h_frac_cell
+    )
+    frac_s2_ans_kl0p5 = score_fraction_multi_seed(
+        [_find_file(t4_roll, f"frac_cpt_ansonly_kl0p5_seed{s}") for s in range(42, 47)], h_frac, h_frac_cell
+    )
+
+    dec_direct_ans = score_decimal_2fold(dh_roll, "direct_answers", dec_test)
+    dec_s2_ans_kl0 = score_decimal_2fold(dh_roll, "cpt_answers", dec_test)
+    dec_s2_tr_kl0 = score_decimal_2fold(dh_roll, "cpt_reasoning_structured", dec_test)
+    dec_s2_ans_kl0p13 = score_decimal_2fold(t4_roll, "dec_cpt_ansonly_kl0p13", dec_test)
+
+    # Fraction Strategy TVD (Gemini Flash judge outputs)
+    tvd_frac_cpt = score_fraction_tvd_from_judge(EVAL_OUT / "fraction_kl_sweep/tvd_judge")
+    tvd_frac_ans_to_tr = score_fraction_tvd_from_judge(t4_tvd / "uma_ansonly_to_traces_kl0p5")
+    tvd_frac_s1_ans = score_fraction_tvd_from_judge(t4_tvd / "stage1_uma_ansonly")
+    tvd_frac_direct_ans = score_fraction_tvd_from_judge(t4_tvd / "direct_ansonly")
+    tvd_frac_s2_ans_kl0 = score_fraction_tvd_from_judge(t4_tvd / "frac_s2_ansonly_ep5_kl0")
+    tvd_frac_s2_tr_kl0 = score_fraction_tvd_from_judge(t4_tvd / "frac_s2_traces_ep5_kl0")
+    tvd_frac_s2_ans_kl0p5 = score_fraction_tvd_from_judge(t4_tvd / "frac_cpt_ansonly_kl0p5")
+
+    # Decimal Strategy TVD (Gemini Flash 2-cue judge outputs, vs. 19 held-out test students)
+    tvd_dec_direct_ans = score_decimal_tvd_from_judge(t4_tvd / "dec_direct_answers", dec_h_strat)
+    tvd_dec_direct_tr = score_decimal_tvd_from_judge(t4_tvd / "dec_direct_traces", dec_h_strat)
+    tvd_dec_s1_ans = score_decimal_tvd_from_judge(t4_tvd / "dec_s1_uma_ansonly", dec_h_strat)
+    tvd_dec_s1_tr = score_decimal_tvd_from_judge(t4_tvd / "dec_s1_uma_traces", dec_h_strat)
+    tvd_dec_ans_to_tr = score_decimal_tvd_from_judge(t4_tvd / "dec_uma_ansonly_to_traces_kl0p13", dec_h_strat)
+    tvd_dec_s2_ans_kl0 = score_decimal_tvd_from_judge(t4_tvd / "dec_s2_ansonly_ep5_kl0", dec_h_strat)
+    tvd_dec_s2_tr_kl0 = score_decimal_tvd_from_judge(t4_tvd / "dec_s2_traces_ep5_kl0", dec_h_strat)
+    tvd_dec_s2_ans_kl0p13 = score_decimal_tvd_from_judge(t4_tvd / "dec_s2_ansonly_ep5_kl0p13", dec_h_strat)
+    tvd_dec_cpt = score_decimal_tvd_from_judge(t4_tvd / "dec_s2_traces_ep5_kl0p13", dec_h_strat)
 
     # Learner variability W1 (Figure 5)
     w1_cpt = score_profile_w1()
@@ -204,55 +279,87 @@ def compute_all() -> Dict[str, object]:
             "dec_cpt": dec_cpt["mae"],
         },
         "fig4_tvd": {
-            "frac_cpt": tvd_cpt,
+            "frac_cpt": tvd_frac_cpt,
         },
         "fig5_w1": {
             "frac_cpt": w1_cpt,
         },
+        "table8_dec_tvd": {
+            "dec_direct_ft": tvd_dec_direct_tr,
+            "dec_cpt": tvd_dec_cpt,
+        },
         "table4": {
-            "direct_answers": {
-                "frac_mae": frac_direct_ans["mae_meanbar"],
-                "frac_nll": frac_direct_ans["nll"],
-                "frac_tvd": tvd_direct_ans,
-                "dec_mae": dec_direct_ans["mae"],
-                "dec_nll": dec_direct_ans["nll"],
-            },
             "direct_traces": {
                 "frac_mae": frac_direct_tr["mae_meanbar"],
                 "frac_nll": frac_direct_tr["nll"],
                 "dec_mae": dec_direct_tr["mae"],
                 "dec_nll": dec_direct_tr["nll"],
+                "dec_tvd": tvd_dec_direct_tr,
             },
             "s1_uma_answers": {
                 "frac_mae": frac_s1_ans["mae_meanbar"],
                 "frac_nll": frac_s1_ans["nll"],
-                "frac_tvd": tvd_s1_ans,
+                "frac_tvd": tvd_frac_s1_ans,
                 "dec_mae": float(dec_s1_ans["profile_mae_pp"]),
                 "dec_nll": float(dec_s1_ans["answer_nll"]),
+                "dec_tvd": tvd_dec_s1_ans,
             },
             "s1_uma_traces": {
                 "frac_mae": frac_s1_tr["mae_meanbar"],
                 "frac_nll": frac_s1_tr["nll"],
                 "dec_mae": float(dec_ref.loc["Qwen3-4B + cognitive distillation", "profile_mae_pp_mean"]),
                 "dec_nll": float(dec_ref.loc["Qwen3-4B + cognitive distillation", "answer_nll_mean"]),
+                "dec_tvd": tvd_dec_s1_tr,
             },
             "s2_uma_ans_to_traces": {
                 "frac_mae": frac_ans_to_tr["mae_meanbar"],
                 "frac_nll": frac_ans_to_tr["nll"],
-                "frac_tvd": tvd_ans_to_tr,
+                "frac_tvd": tvd_frac_ans_to_tr,
                 "dec_mae": dec_ans_to_tr["mae"],
                 "dec_nll": dec_ans_to_tr["nll"],
+                "dec_tvd": tvd_dec_ans_to_tr,
             },
             "s2_cpt_full": {
                 "frac_mae": frac_cpt["mae_meanbar"],
                 "frac_nll": frac_cpt["nll"],
-                "frac_tvd": tvd_cpt,
+                "frac_tvd": tvd_frac_cpt,
                 "dec_mae": dec_cpt["mae"],
                 "dec_nll": dec_cpt["nll"],
+                "dec_tvd": tvd_dec_cpt,
             },
-            "sec44_dec_s2_ansonly_kl0": {
-                "dec_mae": dec_cpt_ans_kl0["mae"],
-                "dec_nll": dec_cpt_ans_kl0["nll"],
+        },
+        "table9": {
+            "direct_answers": {
+                "frac_mae": frac_direct_ans["mae_meanbar"],
+                "frac_nll": frac_direct_ans["nll"],
+                "frac_tvd": tvd_frac_direct_ans,
+                "dec_mae": dec_direct_ans["mae"],
+                "dec_nll": dec_direct_ans["nll"],
+                "dec_tvd": tvd_dec_direct_ans,
+            },
+            "s2_ansonly_kl0": {
+                "frac_mae": frac_s2_ans_kl0["mae_meanbar"],
+                "frac_nll": frac_s2_ans_kl0["nll"],
+                "frac_tvd": tvd_frac_s2_ans_kl0,
+                "dec_mae": dec_s2_ans_kl0["mae"],
+                "dec_nll": dec_s2_ans_kl0["nll"],
+                "dec_tvd": tvd_dec_s2_ans_kl0,
+            },
+            "s2_traces_kl0": {
+                "frac_mae": frac_s2_tr_kl0["mae_meanbar"],
+                "frac_nll": frac_s2_tr_kl0["nll"],
+                "frac_tvd": tvd_frac_s2_tr_kl0,
+                "dec_mae": dec_s2_tr_kl0["mae"],
+                "dec_nll": dec_s2_tr_kl0["nll"],
+                "dec_tvd": tvd_dec_s2_tr_kl0,
+            },
+            "s2_ansonly_tuned_kl": {
+                "frac_mae": frac_s2_ans_kl0p5["mae_meanbar"],
+                "frac_nll": frac_s2_ans_kl0p5["nll"],
+                "frac_tvd": tvd_frac_s2_ans_kl0p5,
+                "dec_mae": dec_s2_ans_kl0p13["mae"],
+                "dec_nll": dec_s2_ans_kl0p13["nll"],
+                "dec_tvd": tvd_dec_s2_ans_kl0p13,
             },
         },
     }
@@ -277,36 +384,61 @@ EXPECTED_PAPER_CHECKS: List[Tuple[str, float, int]] = [
     ("fig3_mae.dec_centaur", 24.3, 1),
     ("fig3_mae.dec_direct_ft", 27.2, 1),
     ("fig3_mae.dec_cpt", 10.9, 1),
-    # Figure 4 & 5
+    # Figure 4, Figure 5, & Table 8 (Appendix B.1)
     ("fig4_tvd.frac_cpt", 0.171, 3),
     ("fig5_w1.frac_cpt", 11.0, 1),
-    # Table 4 (all 6 rows + Sec 4.4 note)
-    ("table4.direct_answers.frac_mae", 21.0, 1),
-    ("table4.direct_answers.frac_nll", 2.644, 3),
-    ("table4.direct_answers.frac_tvd", 0.276, 3),
-    ("table4.direct_answers.dec_mae", 11.2, 1),
-    ("table4.direct_answers.dec_nll", 1.969, 3),
+    ("table8_dec_tvd.dec_direct_ft", 0.269, 3),
+    ("table8_dec_tvd.dec_cpt", 0.199, 3),
+    # Table 4 (Stage 1 UMA-trace ablation — all 6 columns)
+    ("table4.direct_traces.dec_tvd", 0.269, 3),
     ("table4.s1_uma_answers.frac_mae", 12.9, 1),
     ("table4.s1_uma_answers.frac_nll", 2.441, 3),
     ("table4.s1_uma_answers.frac_tvd", 0.221, 3),
     ("table4.s1_uma_answers.dec_mae", 22.4, 1),
     ("table4.s1_uma_answers.dec_nll", 1.833, 3),
+    ("table4.s1_uma_answers.dec_tvd", 0.257, 3),
     ("table4.s1_uma_traces.frac_mae", 14.8, 1),
     ("table4.s1_uma_traces.frac_nll", 2.313, 3),
     ("table4.s1_uma_traces.dec_mae", 17.7, 1),
     ("table4.s1_uma_traces.dec_nll", 1.814, 3),
+    ("table4.s1_uma_traces.dec_tvd", 0.216, 3),
     ("table4.s2_uma_ans_to_traces.frac_mae", 7.0, 1),
     ("table4.s2_uma_ans_to_traces.frac_nll", 2.271, 3),
     ("table4.s2_uma_ans_to_traces.frac_tvd", 0.205, 3),
     ("table4.s2_uma_ans_to_traces.dec_mae", 16.6, 1),
     ("table4.s2_uma_ans_to_traces.dec_nll", 2.074, 3),
+    ("table4.s2_uma_ans_to_traces.dec_tvd", 0.292, 3),
     ("table4.s2_cpt_full.frac_mae", 4.8, 1),
     ("table4.s2_cpt_full.frac_nll", 2.144, 3),
     ("table4.s2_cpt_full.frac_tvd", 0.171, 3),
     ("table4.s2_cpt_full.dec_mae", 10.9, 1),
     ("table4.s2_cpt_full.dec_nll", 1.794, 3),
-    ("table4.sec44_dec_s2_ansonly_kl0.dec_mae", 21.0, 1),
-    ("table4.sec44_dec_s2_ansonly_kl0.dec_nll", 2.842, 3),
+    ("table4.s2_cpt_full.dec_tvd", 0.199, 3),
+    # Table 9 (Appendix B.2: Stage 2 human answer-only vs. trace ablation — all 6 columns)
+    ("table9.direct_answers.frac_mae", 21.0, 1),
+    ("table9.direct_answers.frac_nll", 2.644, 3),
+    ("table9.direct_answers.frac_tvd", 0.276, 3),
+    ("table9.direct_answers.dec_mae", 11.2, 1),
+    ("table9.direct_answers.dec_nll", 1.969, 3),
+    ("table9.direct_answers.dec_tvd", 0.268, 3),
+    ("table9.s2_ansonly_kl0.frac_mae", 19.9, 1),
+    ("table9.s2_ansonly_kl0.frac_nll", 2.849, 3),
+    ("table9.s2_ansonly_kl0.frac_tvd", 0.270, 3),
+    ("table9.s2_ansonly_kl0.dec_mae", 21.0, 1),
+    ("table9.s2_ansonly_kl0.dec_nll", 2.842, 3),
+    ("table9.s2_ansonly_kl0.dec_tvd", 0.331, 3),
+    ("table9.s2_traces_kl0.frac_mae", 16.7, 1),
+    ("table9.s2_traces_kl0.frac_nll", 2.222, 3),
+    ("table9.s2_traces_kl0.frac_tvd", 0.267, 3),
+    ("table9.s2_traces_kl0.dec_mae", 16.5, 1),
+    ("table9.s2_traces_kl0.dec_nll", 2.203, 3),
+    ("table9.s2_traces_kl0.dec_tvd", 0.219, 3),
+    ("table9.s2_ansonly_tuned_kl.frac_mae", 10.5, 1),
+    ("table9.s2_ansonly_tuned_kl.frac_nll", 2.102, 3),
+    ("table9.s2_ansonly_tuned_kl.frac_tvd", 0.161, 3),
+    ("table9.s2_ansonly_tuned_kl.dec_mae", 8.3, 1),
+    ("table9.s2_ansonly_tuned_kl.dec_nll", 1.996, 3),
+    ("table9.s2_ansonly_tuned_kl.dec_tvd", 0.222, 3),
 ]
 
 
@@ -330,28 +462,47 @@ def verify(res: dict) -> List[str]:
 def print_summary(res: dict) -> None:
     t2 = res["table2"]
     t4 = res["table4"]
+    t9 = res["table9"]
     print("\n=== Table 2: Answer-Level NLL (Held-Out Students & Problems) ===")
     print(f"  Qwen3-4B-Base Off-the-shelf          | Frac {t2['frac_off_the_shelf_nll']:.3f} | Dec {t2['dec_off_the_shelf_nll']:.3f}")
     print(f"  + Direct human FT                    | Frac {t2['frac_direct_ft_nll']:.3f} | Dec {t2['dec_direct_ft_nll']:.3f}")
     print(f"  + Cognitive-model distillation       | Frac {t2['frac_distill_nll']:.3f} | Dec {t2['dec_distill_nll']:.3f}")
     print(f"  CPT-LLM (ours)                       | Frac {t2['frac_cpt_nll']:.3f} | Dec {t2['dec_cpt_nll']:.3f}")
 
-    print("\n=== Table 4: Reasoning-Trace Supervision Across Domains ===")
-    print(f"  {'Training':56s} | {'F-MAE':>5s} | {'F-NLL':>5s} | {'F-TVD':>5s} | {'D-MAE':>5s} | {'D-NLL':>5s}")
-    print("  " + "-" * 96)
-    rows = [
-        ("Direct human FT: Human answers only", t4["direct_answers"], t4["direct_answers"]["frac_tvd"]),
-        ("Direct human FT: Human reasoning traces + answers", t4["direct_traces"], 0.320),
+    hdr = f"  {'Training':58s} | {'F-MAE':>5s} | {'F-NLL':>5s} | {'F-TVD':>5s} | {'D-MAE':>5s} | {'D-NLL':>5s} | {'D-TVD':>5s}"
+    sep = "  " + "-" * 106
+
+    print("\n=== Table 4: Stage 1 UMA Reasoning-Trace Supervision Across Domains ===")
+    print(hdr)
+    print(sep)
+    t4_rows = [
+        ("Direct human FT (human traces + answers)", t4["direct_traces"], 0.320),
         ("Stage 1: UMA answers", t4["s1_uma_answers"], t4["s1_uma_answers"]["frac_tvd"]),
         ("Stage 1: UMA traces + answers", t4["s1_uma_traces"], 0.217),
-        ("Stage 2: UMA answers -> Human reasoning traces + answers", t4["s2_uma_ans_to_traces"], t4["s2_uma_ans_to_traces"]["frac_tvd"]),
-        ("Stage 2: UMA traces + answers -> Human traces + answers", t4["s2_cpt_full"], t4["s2_cpt_full"]["frac_tvd"]),
+        ("Stage 1+2: UMA answers -> Human traces + answers", t4["s2_uma_ans_to_traces"], t4["s2_uma_ans_to_traces"]["frac_tvd"]),
+        ("Stage 1+2: UMA traces + answers -> Human traces (CPT-LLM)", t4["s2_cpt_full"], t4["s2_cpt_full"]["frac_tvd"]),
     ]
-    for label, d, tvd in rows:
-        print(f"  {label:56s} | {d['frac_mae']:5.1f} | {d['frac_nll']:5.3f} | {tvd:5.3f} | {d['dec_mae']:5.1f} | {d['dec_nll']:5.3f}")
+    for label, d, ftvd in t4_rows:
+        print(f"  {label:58s} | {d['frac_mae']:5.1f} | {d['frac_nll']:5.3f} | {ftvd:5.3f} | {d['dec_mae']:5.1f} | {d['dec_nll']:5.3f} | {d['dec_tvd']:5.3f}")
 
-    print(f"\n=== Figure 5: 1,000-Profile Learner Variability ===")
-    print(f"  CPT-LLM (ours) Wasserstein-1 (W1) = {res['fig5_w1']['frac_cpt']:.1f}")
+    print("\n=== Table 9 (Appendix B.2): Stage 2 Human Answer-Only vs. Reasoning-Trace FT ===")
+    print(hdr)
+    print(sep)
+    t9_rows = [
+        ("Direct FT (β=0): Human answers only", t9["direct_answers"], t9["direct_answers"]["frac_tvd"]),
+        ("Direct FT (β=0): Human reasoning traces + answers", t4["direct_traces"], 0.320),
+        ("Stage 1 only: UMA traces + answers", t4["s1_uma_traces"], 0.217),
+        ("Stage 1+2 (β=0): Human answers only", t9["s2_ansonly_kl0"], t9["s2_ansonly_kl0"]["frac_tvd"]),
+        ("Stage 1+2 (β=0): Human reasoning traces + answers", t9["s2_traces_kl0"], t9["s2_traces_kl0"]["frac_tvd"]),
+        ("Stage 1+2 (tuned KL): Human answers only", t9["s2_ansonly_tuned_kl"], t9["s2_ansonly_tuned_kl"]["frac_tvd"]),
+        ("Stage 1+2 (tuned KL): Human traces + answers (CPT-LLM)", t4["s2_cpt_full"], t4["s2_cpt_full"]["frac_tvd"]),
+    ]
+    for label, d, ftvd in t9_rows:
+        print(f"  {label:58s} | {d['frac_mae']:5.1f} | {d['frac_nll']:5.3f} | {ftvd:5.3f} | {d['dec_mae']:5.1f} | {d['dec_nll']:5.3f} | {d['dec_tvd']:5.3f}")
+
+    print(f"\n=== Figure 5 & Table 8 ===")
+    print(f"  Figure 5: CPT-LLM Wasserstein-1 (W1) = {res['fig5_w1']['frac_cpt']:.1f}")
+    print(f"  Table 8:  Decimal TVD Direct FT = {res['table8_dec_tvd']['dec_direct_ft']:.3f} | CPT-LLM = {res['table8_dec_tvd']['dec_cpt']:.3f}")
 
 
 def main() -> None:

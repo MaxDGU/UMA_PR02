@@ -1,0 +1,502 @@
+[
+  {
+    "id": "12_000",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 3 and got 15. I took 4 times 5 and got 20. I took 4/5 times 5/3 and got 20/15. I took 4/5 times 3/5 and got 20/15. I thought about flipping the second fraction and changing it to multiplication, but I kept it in this form. So I got 20/15.\n### answer: 20/15"
+  },
+  {
+    "id": "12_001",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_002",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_003",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_004",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_005",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_006",
+    "problem": "4/5*3/5",
+    "response": "I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_007",
+    "problem": "4/5*3/5",
+    "response": "I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_008",
+    "problem": "4/5*3/5",
+    "response": "My answer is 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_009",
+    "problem": "4/5*3/5",
+    "response": "My answer is 12/5. I flipped one of the fractions. I thought about changing it to multiplication, but I kept it in this form. I checked for a greatest common factor. So I got 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_010",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_011",
+    "problem": "4/5*3/5",
+    "response": "I took 4 times 5 and got 20. I took 5 times 3 and got 15. I took 5/4 times 3/5 and got 15/20. I took 4/5 times 3/5 and got 15/20.\n### answer: 15/20"
+  },
+  {
+    "id": "12_012",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_013",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25. I checked for a greatest common factor. So I got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_014",
+    "problem": "4/5*3/5",
+    "response": "My answer is 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_015",
+    "problem": "4/5*3/5",
+    "response": "I took 4 times 5 and got 20. I took 5 times 3 and got 15. I took 5/4 times 3/5 and got 15/20. I took 15 divided by 5 and got 3. I took 5/4 times 3/5 and got 3/20. I took 20 divided by 5 and got 4. I took 5/4 times 3/5 and got 3/4. I took 4/5 times 3/5 and got 3/4. I worked out that division directly. I checked for a greatest common factor and then used it to simplify it. So I got 3/4.\n### answer: 3/4"
+  },
+  {
+    "id": "12_016",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_017",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_018",
+    "problem": "4/5*3/5",
+    "response": "My answer is 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_019",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_020",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25. I checked for a greatest common factor. So I got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_021",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_022",
+    "problem": "4/5*3/5",
+    "response": "My answer is 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_023",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_024",
+    "problem": "4/5*3/5",
+    "response": "I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_025",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25. I checked for a greatest common factor. So I got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_026",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 3 and got 15. I took 4 times 5 and got 20. I took 4/5 times 5/3 and got 20/15. I took 20 divided by 5 and got 4. I took 4/5 times 5/3 and got 4/15. I took 15 divided by 5 and got 3. I took 4/5 times 5/3 and got 4/3. I took 4/5 times 3/5 and got 4/3. I worked out that division directly. I used the whole-number part after dividing. I checked for a greatest common factor and then used it to simplify it. So I got 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "12_027",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25. I checked for a greatest common factor. So I got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_028",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_029",
+    "problem": "4/5*3/5",
+    "response": "I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/5. I checked for a greatest common factor. So I got 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_030",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25. I checked for a greatest common factor. So I got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_031",
+    "problem": "4/5*3/5",
+    "response": "My answer is 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_032",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 3 and got 15. I took 4 times 5 and got 20. I took 4/5 times 5/3 and got 20/15. I took 4/5 times 3/5 and got 20/15.\n### answer: 20/15"
+  },
+  {
+    "id": "12_033",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_034",
+    "problem": "4/5*3/5",
+    "response": "My answer is 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_035",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_036",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_037",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25. I checked for a greatest common factor. So I got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_038",
+    "problem": "4/5*3/5",
+    "response": "My answer is 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_039",
+    "problem": "4/5*3/5",
+    "response": "My answer is 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_040",
+    "problem": "4/5*3/5",
+    "response": "My answer is 12/5. My teacher said that I must flip the second fraction and change it to multiplication, but I thought that was only for division. So I kept it in this form. I checked for a greatest common factor. So I got 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_041",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_042",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 3 and got 15. I took 4 times 5 and got 20. I took 4/5 times 5/3 and got 20/15. I took 4/5 times 3/5 and got 20/15. I thought about flipping the second fraction and changing it to multiplication, but I kept it in this form. So I got 20/15.\n### answer: 20/15"
+  },
+  {
+    "id": "12_043",
+    "problem": "4/5*3/5",
+    "response": "I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/5. I checked for a greatest common factor. So I got 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_044",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_045",
+    "problem": "4/5*3/5",
+    "response": "My answer is 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_046",
+    "problem": "4/5*3/5",
+    "response": "I took 4 times 5 and got 20. I took 5 times 3 and got 15. I took 5/4 times 3/5 and got 15/20. I took 15 divided by 5 and got 3. I took 5/4 times 3/5 and got 3/20. I took 20 divided by 5 and got 4. I took 5/4 times 3/5 and got 3/4. I took 4/5 times 3/5 and got 3/4.\n### answer: 3/4"
+  },
+  {
+    "id": "12_047",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25. I checked for a greatest common factor. So I got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_048",
+    "problem": "4/5*3/5",
+    "response": "I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_049",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_050",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_051",
+    "problem": "4/5*3/5",
+    "response": "I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/5. I checked for a greatest common factor. So I got 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_052",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 3 and got 15. I took 4 times 5 and got 20. I took 4/5 times 5/3 and got 20/15. I took 4/5 times 3/5 and got 20/15.\n### answer: 20/15"
+  },
+  {
+    "id": "12_053",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 3 and got 15. I took 4 times 5 and got 20. I took 4/5 times 5/3 and got 20/15. I took 20 divided by 5 and got 4. I took 4/5 times 5/3 and got 4/15. I took 15 divided by 5 and got 3. I took 4/5 times 5/3 and got 4/3. I took 4/5 times 3/5 and got 4/3. I divided the bigger number by the smaller number and kept only the whole-number part. I divided the bigger number by the smaller number. I checked for a greatest common factor and then used it to simplify it. So I got 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "12_054",
+    "problem": "4/5*3/5",
+    "response": "I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_055",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_056",
+    "problem": "4/5*3/5",
+    "response": "My answer is 12/25. I used the whole-number part after dividing. I checked for a greatest common factor and then used it to simplify it. So I got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_057",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 3 and got 15. I took 4 times 5 and got 20. I took 4/5 times 5/3 and got 20/15. I took 20 divided by 5 and got 4. I took 4/5 times 5/3 and got 4/15. I took 15 divided by 5 and got 3. I took 4/5 times 5/3 and got 4/3. I took 4/5 times 3/5 and got 4/3. I worked out that division directly. I checked for a greatest common factor and then used it to simplify it. So I got 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "12_058",
+    "problem": "4/5*3/5",
+    "response": "I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/5. I checked for a greatest common factor. So I got 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_059",
+    "problem": "4/5*3/5",
+    "response": "I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_060",
+    "problem": "4/5*3/5",
+    "response": "I took 4 times 5 and got 20. I took 5 times 3 and got 15. I took 5/4 times 3/5 and got 15/20. I took 15 divided by 5 and got 3. I took 5/4 times 3/5 and got 3/20. I took 20 divided by 5 and got 4. I took 5/4 times 3/5 and got 3/4. I took 4/5 times 3/5 and got 3/4. I worked out that division directly. I checked for a greatest common factor and then used it to simplify it. So I got 3/4.\n### answer: 3/4"
+  },
+  {
+    "id": "12_061",
+    "problem": "4/5*3/5",
+    "response": "I took 4 times 5 and got 20. I took 5 times 3 and got 15. I took 5/4 times 3/5 and got 15/20. I took 15 divided by 5 and got 3. I took 5/4 times 3/5 and got 3/20. I took 20 divided by 5 and got 4. I took 5/4 times 3/5 and got 3/4. I took 4/5 times 3/5 and got 3/4. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing. I checked for a greatest common factor and then used it to simplify it. So I got 3/4.\n### answer: 3/4"
+  },
+  {
+    "id": "12_062",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25. I checked for a greatest common factor. So I got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_063",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25. I checked for a greatest common factor. So I got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_064",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_065",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25. I checked for a greatest common factor. So I got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_066",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_067",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25. I checked for a greatest common factor. So I got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_068",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_069",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 3 and got 15. I took 4 times 5 and got 20. I took 4/5 times 5/3 and got 20/15. I took 20 divided by 5 and got 4. I took 4/5 times 5/3 and got 4/15. I took 15 divided by 5 and got 3. I took 4/5 times 5/3 and got 4/3. I took 4/5 times 3/5 and got 4/3. I divided the bigger number by the smaller number. I used the whole-number part after dividing. I checked for a greatest common factor and then used it to simplify it. So I got 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "12_070",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_071",
+    "problem": "4/5*3/5",
+    "response": "My answer is 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_072",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_073",
+    "problem": "4/5*3/5",
+    "response": "My answer is 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_074",
+    "problem": "4/5*3/5",
+    "response": "My answer is 12/5. I checked for a greatest common factor. So I left it alone.\n### answer: 12/5"
+  },
+  {
+    "id": "12_075",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 3 and got 15. I took 4 times 5 and got 20. I took 4/5 times 5/3 and got 20/15. I took 20 divided by 5 and got 4. I took 4/5 times 5/3 and got 4/15. I took 15 divided by 5 and got 3. I took 4/5 times 5/3 and got 4/3. I took 4/5 times 3/5 and got 4/3. I divided the bigger number by the smaller number and kept only the whole-number part. I used the whole-number part after dividing. I checked for a greatest common factor and then used it to simplify it. So I got 4/3.\n### answer: 4/3"
+  },
+  {
+    "id": "12_076",
+    "problem": "4/5*3/5",
+    "response": "My answer is 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_077",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_078",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_079",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25. I checked for a greatest common factor. So I got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_080",
+    "problem": "4/5*3/5",
+    "response": "My answer is 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_081",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_082",
+    "problem": "4/5*3/5",
+    "response": "My answer is 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_083",
+    "problem": "4/5*3/5",
+    "response": "My answer is 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_084",
+    "problem": "4/5*3/5",
+    "response": "My answer is 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_085",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_086",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_087",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_088",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25. I checked for a greatest common factor. So I got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_089",
+    "problem": "4/5*3/5",
+    "response": "I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_090",
+    "problem": "4/5*3/5",
+    "response": "My answer is 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_091",
+    "problem": "4/5*3/5",
+    "response": "My answer is 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_092",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_093",
+    "problem": "4/5*3/5",
+    "response": "My answer is 12/5.\n### answer: 12/5"
+  },
+  {
+    "id": "12_094",
+    "problem": "4/5*3/5",
+    "response": "My answer is 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_095",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_096",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25. I checked for a greatest common factor. So I got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_097",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_098",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  },
+  {
+    "id": "12_099",
+    "problem": "4/5*3/5",
+    "response": "I took 5 times 5 and got 25. I took 4 times 3 and got 12. I took 4/5 times 3/5 and got 12/25.\n### answer: 12/25"
+  }
+]

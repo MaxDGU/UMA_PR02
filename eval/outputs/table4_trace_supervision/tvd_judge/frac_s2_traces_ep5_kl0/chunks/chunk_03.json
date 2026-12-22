@@ -1,0 +1,502 @@
+[
+ {
+  "id": "03_000",
+  "problem": "2/3:3/5",
+  "response": "I made the fractions equal each other and that made the numerator same which made the denominators equal each other which was my denominator\n### answer: 1/3"
+ },
+ {
+  "id": "03_001",
+  "problem": "2/3:3/5",
+  "response": "I divided 2/3 by 3/5 by multiplying 2/3 times the inverse of 3/5 which was 5/3. The answer I got was 10/9\n### answer: 10/9"
+ },
+ {
+  "id": "03_002",
+  "problem": "2/3:3/5",
+  "response": "I did 2/3 divided by 3/5 and got 0/1 and then I said I can't have 0 so it would be 1.\n### answer: 1/1"
+ },
+ {
+  "id": "03_003",
+  "problem": "2/3:3/5",
+  "response": "I put 2 over 3 because I didn't know what 2 times 3 and 3 times 5 would be so I just put 2 over 3\n### answer: 2/3"
+ },
+ {
+  "id": "03_004",
+  "problem": "2/3:3/5",
+  "response": "Trial 502. 2/3 divided by 3/5 equals 3/5 because if you don't flip it, it's still 2/3 divided by 3/5, but if you flip it it would be 3/5.\n### answer: 3/5"
+ },
+ {
+  "id": "03_005",
+  "problem": "2/3:3/5",
+  "response": "In trial 501, I divided 2/3 by 3/5 and the answer was 1/1 because 1 is the highest common denominator for both 3 and 5.\n### answer: 1/1"
+ },
+ {
+  "id": "03_006",
+  "problem": "2/3:3/5",
+  "response": "For trial 701, I found my common denominator, which is 30 and changed 2/3 to 20/30 and changed 3/5 to 18/30, and I divided 20/30 by 18/30 and got 1.11.\n### answer: 1.11"
+ },
+ {
+  "id": "03_007",
+  "problem": "2/3:3/5",
+  "response": "I put 1 1/2 divided by 1 as my answer because I divided 3 by 2 and got 1 and 1/2 and then divided 3 by 5 which was 1\n### answer: 1 1/2/1"
+ },
+ {
+  "id": "03_008",
+  "problem": "2/3:3/5",
+  "response": "I multiplied both of the fractions by 1/1 because that's what you do for trial 401, and that would be my answer.\n### answer: 2/3"
+ },
+ {
+  "id": "03_009",
+  "problem": "2/3:3/5",
+  "response": "I chose 2/5 because 2 times 5 is 10 and 3 times 3 is 9 and 10 is greater than 9\n### answer: 2/5"
+ },
+ {
+  "id": "03_010",
+  "problem": "2/3:3/5",
+  "response": "I did 2/3 divided by 3/5 and got 1/6 because I did 3 times 5 is 15 and 2 times 5 is 10. And 5 times 3 is 15 and 3 times 3 is 9. And 10 divided by 9 is 1. And 15/15 is 1\n### answer: 1/6"
+ },
+ {
+  "id": "03_011",
+  "problem": "2/3:3/5",
+  "response": "I did this because 2/3 times 3/5 is 6/15.\n### answer: 6/15"
+ },
+ {
+  "id": "03_012",
+  "problem": "2/3:3/5",
+  "response": "I put 1/2 because when you divide 2 by 3 it would be 1, and 3 divided by 5 would be 2. I don't know why I put 1/2\n### answer: 1/2"
+ },
+ {
+  "id": "03_013",
+  "problem": "2/3:3/5",
+  "response": "For trial 801, I changed it to multiplication, 2/3 times 5/3 because that's the reciprical of 3/5, 5/3\n### answer: 20/1"
+ },
+ {
+  "id": "03_014",
+  "problem": "2/3:3/5",
+  "response": "I got that by changing the second fraction into a decimal and then dividing 2/3 into 3/5. So you get 1 as a whole, and 1/3.\n### answer: 1 1/3"
+ },
+ {
+  "id": "03_015",
+  "problem": "2/3:3/5",
+  "response": "I did a trial problem and I got the trial answer as 1/1\n### answer: 1/1"
+ },
+ {
+  "id": "03_016",
+  "problem": "2/3:3/5",
+  "response": "This is a proportion problem, so I did 2/3 and 3/5 as the cross products. I multiplied across the 3 times 5 and that would be 15, and the 2 times 3 and that would be 6. And then I divided 15 by 6, and that equals 2 and 3/5. So it would be 2 3/5 because 15 divided by 6 is 2 with a remainder of 3, and then I divided 3 and 5 and that equals 5. So it would be 2 3/5.\n### answer: 2 3/5"
+ },
+ {
+  "id": "03_017",
+  "problem": "2/3:3/5",
+  "response": "I divided 2/3 by 3/5 and I got 2.\n### answer: 2"
+ },
+ {
+  "id": "03_018",
+  "problem": "2/3:3/5",
+  "response": "First I put 3 times 3 because 2 over 3 divided by 3 over 5 is equal to 3 over 5 because they're already in lowest terms and 5's are different, so I can't do anything to that\n### answer: 3/5"
+ },
+ {
+  "id": "03_019",
+  "problem": "2/3:3/5",
+  "response": "I did the trial 502. I took 2 times 5, and 3 times 3, and I got 10/9.\n### answer: 10/9"
+ },
+ {
+  "id": "03_020",
+  "problem": "2/3:3/5",
+  "response": "For trial 601, I decided that I had to find a common denominator between 3 and 5 which was 15. So I multiplied 2 times 5 and got 10 and then I multiplied 3 times 3 and got 9. Then I divided 10 divided by 9 and got 1 and I kept the common denominator 15.\n### answer: 1/15"
+ },
+ {
+  "id": "03_021",
+  "problem": "2/3:3/5",
+  "response": "I changed it into multiplication, 3 times 5 and then I multiplied 2 times 3 and that gave me my answer of 6/15\n### answer: 6/15"
+ },
+ {
+  "id": "03_022",
+  "problem": "2/3:3/5",
+  "response": "I divided 2 divided by 3 which would be 0 and then 3 divided by 5 would be 0 and then 5 divided by 3 would be 1 so I got 1/0\n### answer: 1/0"
+ },
+ {
+  "id": "03_023",
+  "problem": "2/3:3/5",
+  "response": "I found the reciprocal which is 5/3 and the product of the numerators which is 2 times 3 equals 6 and the product of the denominators, 2/3 times 5/3 equals 6/3\n### answer: 6/3"
+ },
+ {
+  "id": "03_024",
+  "problem": "2/3:3/5",
+  "response": "I put 2 and 2/3 for the whole number and the fraction and I put 2/3 for the fraction part and did not simplify it\n### answer: 2 2/3"
+ },
+ {
+  "id": "03_025",
+  "problem": "2/3:3/5",
+  "response": "I divided 3 by 5 and got 1, and 2 by 3 and got 1\n### answer: 1/1"
+ },
+ {
+  "id": "03_026",
+  "problem": "2/3:3/5",
+  "response": "For trial 502, I divided 3 by 5 and got 1, and I divided 2 by 3 and got 0.667\n### answer: 1/1"
+ },
+ {
+  "id": "03_027",
+  "problem": "2/3:3/5",
+  "response": "I chose 1 because that was my best guess\n### answer: 1"
+ },
+ {
+  "id": "03_028",
+  "problem": "2/3:3/5",
+  "response": "I divided the numbers across, just like multiplication, and it got me a whole number and my fraction\n### answer: 1 1/3"
+ },
+ {
+  "id": "03_029",
+  "problem": "2/3:3/5",
+  "response": "I changed the bottom numbers into the same number and then I multiplied across\n### answer: 2 2/15"
+ },
+ {
+  "id": "03_030",
+  "problem": "2/3:3/5",
+  "response": "I did 3 divided by 5 and I got 0, 2 divided by 3 and got 1 as my answer\n### answer: 1/0"
+ },
+ {
+  "id": "03_031",
+  "problem": "2/3:3/5",
+  "response": "I decided to do 2 times 5 because those were the denominators, and then 3 times 3 because those were the numerators.\n### answer: 10/6"
+ },
+ {
+  "id": "03_032",
+  "problem": "2/3:3/5",
+  "response": "I divided 3 divided by 5 and got the decimal, and then I divided 2 by 3 and got the same decimal because that was 1.5, and so I got the repeating decimal number, and I figured out that it was 2/5 so.\n### answer: 2/5"
+ },
+ {
+  "id": "03_033",
+  "problem": "2/3:3/5",
+  "response": "I thought it would be the same as multiplying across and I figured out the answer that way. I divided the fractions by multiplying the numerators together and the denominators together and got 6/15.\n### answer: 6/15"
+ },
+ {
+  "id": "03_034",
+  "problem": "2/3:3/5",
+  "response": "For trial 602, I made it into an improper fraction. And then I did 2 divided by 3, and 3 divided by 5.\n### answer: 1/5"
+ },
+ {
+  "id": "03_035",
+  "problem": "2/3:3/5",
+  "response": "I got 7/8 because I crossed-multiped\n### answer: 7/8"
+ },
+ {
+  "id": "03_036",
+  "problem": "2/3:3/5",
+  "response": "For trial 602, I took 3 divided by 5 which equals 1 and 2/5 and then divided 2 by 3 which equals 0 and I got 0 2/5.\n### answer: 0 2/5"
+ },
+ {
+  "id": "03_037",
+  "problem": "2/3:3/5",
+  "response": "I did this the wrong way, but I don't know how to do it the right way. I did it by trial and error. I divided the denominator by the denominator and then multiplied the answer by the numerator. And I got 2. I think I got 2 because I didn't really know what I was doing.\n### answer: 2"
+ },
+ {
+  "id": "03_038",
+  "problem": "2/3:3/5",
+  "response": "For trial 401, I multiplied 3 times 5 to get 15, and 5 times 3 to get 15. Then I put the numerators on the bottom, and 2 on top. That doesn\u2019t seem right, but I don\u2019t know why it wouldn\u2019t be.\n### answer: 1/2"
+ },
+ {
+  "id": "03_039",
+  "problem": "2/3:3/5",
+  "response": "I put 1/3 because I put 2 times 5 and got 10 and I put 3 times 3 and got 9. I put 10 divided by 9 and I got 1/3\n### answer: 1/3"
+ },
+ {
+  "id": "03_040",
+  "problem": "2/3:3/5",
+  "response": "Trial 702. I did that because you can't have two different denominators.\n### answer: 2/3"
+ },
+ {
+  "id": "03_041",
+  "problem": "2/3:3/5",
+  "response": "I didn't know that the best way to do this would be to get the common denominator, so I didn't.\n### answer: 3/4"
+ },
+ {
+  "id": "03_042",
+  "problem": "2/3:3/5",
+  "response": "I just got a 0, I didn't know.\n### answer: 0"
+ },
+ {
+  "id": "03_043",
+  "problem": "2/3:3/5",
+  "response": "I picked that because if I was dividing 3/5 into 2/3 I would have to flip the 3/5 across and put it as a multiplication 2/3 times 5/3 would equal 10/9 which would equal 1 1/9\n### answer: 1 1/9"
+ },
+ {
+  "id": "03_044",
+  "problem": "2/3:3/5",
+  "response": "I did the same trial division as my friend, but it didn't matter and the 3 stayed there because it was a trial\n### answer: 2/3"
+ },
+ {
+  "id": "03_045",
+  "problem": "2/3:3/5",
+  "response": "I figured it out by putting it over a common denominator and it equal 10/15.\n### answer: 10/15"
+ },
+ {
+  "id": "03_046",
+  "problem": "2/3:3/5",
+  "response": "First I divided 3 by 5 and I got 0.6 and 2 divided by 3 I got 1. I divided it and I got it wrong.\n### answer: 1/0.6"
+ },
+ {
+  "id": "03_047",
+  "problem": "2/3:3/5",
+  "response": "I just divided it out\n### answer: 0.6666666666666666"
+ },
+ {
+  "id": "03_048",
+  "problem": "2/3:3/5",
+  "response": "The denominator will always be the product of the two denominators, and the numerator will be the product of the two numerators.\n### answer: 10/15"
+ },
+ {
+  "id": "03_049",
+  "problem": "2/3:3/5",
+  "response": "Um, I decided that I needed a common denominator so I multiplied it by 3 on both sides which came out to be 6/9 and 9/9. Then I divided 9 divided by 9 which came out to be 1, and then I kept the 1 as the numerator since 6 divided by 9 I got 0 so I just kept it as 1 and put it over the 9. And then changed the 9 to an improper fraction which came out to be 10/9.\n### answer: 10/9"
+ },
+ {
+  "id": "03_050",
+  "problem": "2/3:3/5",
+  "response": "This is trial 401. Okay. Well, this is like 2 divided by 3 and 3 divided by 5 and 3 over 5 and 2 over 3 and then I did like a fraction thing, but it's not really like a regular fraction thing like proper fractions, improper fractions, and it's just a trial answer\n### answer: 1/1"
+ },
+ {
+  "id": "03_051",
+  "problem": "2/3:3/5",
+  "response": "I put 3 because when you divide a fraction by another fraction you just... you keep the first fraction the same then put a division sign and you keep the second fraction the same\n### answer: 3"
+ },
+ {
+  "id": "03_052",
+  "problem": "2/3:3/5",
+  "response": "First I changed 3/5 to 4/5 because they are equivalent fractions and I changed 2/3 to 8/6 and I divided 2/3 and 3/5 and got 1 2/5.\n### answer: 1 2/5"
+ },
+ {
+  "id": "03_053",
+  "problem": "2/3:3/5",
+  "response": "I tried to do the same thing I did on the last one, but I couldn't find a way to do it, so I divided it directly and then I changed it to a mixed number\n### answer: 1 3/5"
+ },
+ {
+  "id": "03_054",
+  "problem": "2/3:3/5",
+  "response": "I know this because I divided 2 times 5 and 3 times 3, to get 10/9\n### answer: 10/9"
+ },
+ {
+  "id": "03_055",
+  "problem": "2/3:3/5",
+  "response": "I made 3 into 5 because my denominator has to match and 2 into 3 so my numerator would match\n### answer: 3/5"
+ },
+ {
+  "id": "03_056",
+  "problem": "2/3:3/5",
+  "response": "Um for trial 702, it was, I divided 2/3 by 3/5 and got the answer 1 2/3 because 2 divided by 3 equals 1 and 3 divided by 5 would be just um 3 over 5 but then I turned the improper fraction into a mixed number.\n### answer: 1 2/3"
+ },
+ {
+  "id": "03_057",
+  "problem": "2/3:3/5",
+  "response": "I divided 2/3 by 3/5 and got 1/1. I knew it was 1/1 because there is 1 piece of the whole\n### answer: 1/1"
+ },
+ {
+  "id": "03_058",
+  "problem": "2/3:3/5",
+  "response": "I chose that answer because I divided 2/3 by 3/5, and got 1/2\n### answer: 1/2"
+ },
+ {
+  "id": "03_059",
+  "problem": "2/3:3/5",
+  "response": "I made 2/3 a top and 3/5 a bottom. I made 3 times 5 equal 15 in the top and made 5 times 3 equal 15 in the bottom. So, 2/3 divided by 3/5 is equal to 1.\n### answer: 1"
+ },
+ {
+  "id": "03_060",
+  "problem": "2/3:3/5",
+  "response": "Um, I divided 2/3 by 3/5 and the answer was 1 1/3. So I just multiplied across and um added the numerators and didn't change the denominator.\n### answer: 1 1/3"
+ },
+ {
+  "id": "03_061",
+  "problem": "2/3:3/5",
+  "response": "I changed both the fractions into decimals so I could divide and then I rounded up and got the answer.\n### answer: 1"
+ },
+ {
+  "id": "03_062",
+  "problem": "2/3:3/5",
+  "response": "I took 3 times 5, and 2 times 3, and I got the answer 6/15, which I changed to 2/5\n### answer: 2/5"
+ },
+ {
+  "id": "03_063",
+  "problem": "2/3:3/5",
+  "response": "I changed 2/3 to 4/6 and 3/5 to 6/10 to be able to subtract 4/6 and 6/10 to get 2/4.\n### answer: 2/4"
+ },
+ {
+  "id": "03_064",
+  "problem": "2/3:3/5",
+  "response": "For trial 602, I divided 3 by 5 and got 1 because 5 goes into 3 once and I divided 2 by 3 and got 1.\n### answer: 1/1"
+ },
+ {
+  "id": "03_065",
+  "problem": "2/3:3/5",
+  "response": "I put 2/3 divided by 3/5 and got 1 1/3, because 2 times 5 is 10 and 3 times 3 is 9, and then I added 1 to get 1 1/3.\n### answer: 1 1/3"
+ },
+ {
+  "id": "03_066",
+  "problem": "2/3:3/5",
+  "response": "I converted the fractions to decimals, the divided them and got the result\n### answer: 0.222"
+ },
+ {
+  "id": "03_067",
+  "problem": "2/3:3/5",
+  "response": "I decided the answer was 1 because I divided 2 by 3 and got 1 and divided 3 by 5 and got 1.\n### answer: 1"
+ },
+ {
+  "id": "03_068",
+  "problem": "2/3:3/5",
+  "response": "I converted the fractions to decimals and then divided 0.667 by 0.6 to get 1.111\n### answer: 1.111"
+ },
+ {
+  "id": "03_069",
+  "problem": "2/3:3/5",
+  "response": "I divided 2/3 by 3/5, and I got 1\n### answer: 1"
+ },
+ {
+  "id": "03_070",
+  "problem": "2/3:3/5",
+  "response": "I took 15 divided by 3 to get 5 and then multiplied 2 by 5 to get 10. I took 15 divided by 5 to get 3 and then multiplied 3 by 3 to get 9. I took 10 divided by 9 to get 1.\n### answer: 1/15"
+ },
+ {
+  "id": "03_071",
+  "problem": "2/3:3/5",
+  "response": "I divided the first denominator by the second denominator and then i divided the first numerator by the second numerator and then i kept the first denominator and made the second numerator equal to 2 and i kept my denominator as 3 because that's what the denominator was\n### answer: 2/3"
+ },
+ {
+  "id": "03_072",
+  "problem": "2/3:3/5",
+  "response": "I divided the top of the first fraction by the bottom of the second fraction and got 1 and I divided the bottom of the first fraction by the top of the second fraction and got 1.\n### answer: 1/1"
+ },
+ {
+  "id": "03_073",
+  "problem": "2/3:3/5",
+  "response": "I thought you divided it by and got 5/6 for a fraction because you could multiply 3 times 5, 2 times 6 and you get 12 divided by 6, you get 2 and you get 5 for a denominator.\n### answer: 5/6"
+ },
+ {
+  "id": "03_074",
+  "problem": "2/3:3/5",
+  "response": "I just put 2/3 because the denominators were different so I just put 2/3.\n### answer: 2/3"
+ },
+ {
+  "id": "03_075",
+  "problem": "2/3:3/5",
+  "response": "I didn't know if I should change it to an improper fraction or make it a whole number so I guessed it'd be 7/3\n### answer: 7/3"
+ },
+ {
+  "id": "03_076",
+  "problem": "2/3:3/5",
+  "response": "I divided it and i got the decimal, and I used a calculator, and then I converted it to a mixed number and got 1 and a half\n### answer: 1 1/2"
+ },
+ {
+  "id": "03_077",
+  "problem": "2/3:3/5",
+  "response": "I changed 2/3 to 2 2/3 and 3/5 to 1 2/3 and then I found the common denominator of 3 which is 3 and 3. And so I multiplied 2 by 3 and I got 6 and then 1 by 3 and got 3. I subtracted 6 and 3 to get 3\n### answer: 3/3"
+ },
+ {
+  "id": "03_078",
+  "problem": "2/3:3/5",
+  "response": "I put 2/3 because I didn't know how to do it, so I guess I did it wrong.\n### answer: 2/3"
+ },
+ {
+  "id": "03_079",
+  "problem": "2/3:3/5",
+  "response": "I divided 3 by 5 and got 1\n### answer: 1"
+ },
+ {
+  "id": "03_080",
+  "problem": "2/3:3/5",
+  "response": "I divided 3 by 5 and 2 divided by 3 so I got a decimal because I don't know how to do it as a fraction and the decimal would be .444\n### answer: .444"
+ },
+ {
+  "id": "03_081",
+  "problem": "2/3:3/5",
+  "response": "I decided that I had to put my common denominator by finding the least common multiple of my denominators. So for that, it was 15, and then that would be 10 for my numerator and 9 for my denominator, and then when you divide, for trial 501, you cross-multiply for your numerator and you keep your denominator the same.\n### answer: 1/15"
+ },
+ {
+  "id": "03_082",
+  "problem": "2/3:3/5",
+  "response": "I chose 1/3 because I divided the numerators, 2 divided by 3, which is 1 and I divided the denominator, 3 divided by 5, which is 3 and thats how I got my answer.\n### answer: 1/3"
+ },
+ {
+  "id": "03_083",
+  "problem": "2/3:3/5",
+  "response": "I put 5 over 3 because it would take 3 times 5 before you would get to 2.\n### answer: 5/3"
+ },
+ {
+  "id": "03_084",
+  "problem": "2/3:3/5",
+  "response": "I think it is 2 over 3 because 2 over 3 and 3 over 5 were both equal\n### answer: 2/3"
+ },
+ {
+  "id": "03_085",
+  "problem": "2/3:3/5",
+  "response": "I put 2/3 because you can't do anything with the 3, and 2 times 3 equals 6. That equals 2 over 3\n### answer: 2/3"
+ },
+ {
+  "id": "03_086",
+  "problem": "2/3:3/5",
+  "response": "I chose 1/4 because when I was solving it I divided 6/15 by 9/15 and it equal 1/4\n### answer: 1/4"
+ },
+ {
+  "id": "03_087",
+  "problem": "2/3:3/5",
+  "response": "I decided that this was an improper fraction because 3 divided by 5 equals 0.6 and 2 divided by 3 equals 0.667 and that's an improper fraction\n### answer: 5/3"
+ },
+ {
+  "id": "03_088",
+  "problem": "2/3:3/5",
+  "response": "I changed 3 and 5 into decimals, then divided and got 0.976\n### answer: 0.976"
+ },
+ {
+  "id": "03_089",
+  "problem": "2/3:3/5",
+  "response": "My answer was 1 and 1/5. I divided the numerator by the denominator and the denominator by the numerator and got 5.\n### answer: 1 1/5"
+ },
+ {
+  "id": "03_090",
+  "problem": "2/3:3/5",
+  "response": "I multiplied the 3 times 3 and got 9, then I multiplied the 2 times 5 and got 10, so I had 9/10 to divide that by 3/5 I multiplied that by 5/3 which would be 21 and to make it easier I divided it by 3 and got 7 and 1/3\n### answer: 7 1/3"
+ },
+ {
+  "id": "03_091",
+  "problem": "2/3:3/5",
+  "response": "For trial 601, I changed the fractions to decimals and then divided, and got 1.111\n### answer: 1.111"
+ },
+ {
+  "id": "03_092",
+  "problem": "2/3:3/5",
+  "response": "For trial 702, I divided 2 divided by 3 and got 1 1/2. I didn't know what the 3 divided by 5 is, but I don't think I really needed that, and if I did I don't know that.\n### answer: 1 1/2"
+ },
+ {
+  "id": "03_093",
+  "problem": "2/3:3/5",
+  "response": "I would change 2/3 into a decimal so I would have 2 divided by 3 and 3 divided by 5 which would equal 1 and I divided 3 divided by 5 which would equal 1.\n### answer: 1"
+ },
+ {
+  "id": "03_094",
+  "problem": "2/3:3/5",
+  "response": "I made 3 times 5 which equals 15, so I put 2 times 5 which equals 10 and then 2/3 times 5/3 which equals 10/15, and that can be simplified to 2/3.\n### answer: 2/3"
+ },
+ {
+  "id": "03_095",
+  "problem": "2/3:3/5",
+  "response": "I just multiplied across the top and bottom\n### answer: 10/15"
+ },
+ {
+  "id": "03_096",
+  "problem": "2/3:3/5",
+  "response": "My answer is 1 and 1/3 because I divided 6 by 9 and got .667 and then I divided 3 by 5 and got 1. I was dividing fractions and it was supposed to be 1 and 1/3. I think that it would be greater because 6 divided by 9 equals 1 and 1/3 and 3 divided by 5 also equals 1 and 1/3.\n### answer: 1 1/3"
+ },
+ {
+  "id": "03_097",
+  "problem": "2/3:3/5",
+  "response": "I first multiplied 3 by 5 which equals 15, 2 by 5 and 5 by 3 and 3 by 3 and got my answer.\n### answer: 10/15"
+ },
+ {
+  "id": "03_098",
+  "problem": "2/3:3/5",
+  "response": "I divided the fraction 3 over 5 into the fraction 3 over 2 and got 1 1/2.\n### answer: 11/2"
+ },
+ {
+  "id": "03_099",
+  "problem": "2/3:3/5",
+  "response": "My teacher said I had to find the least common denominator, but I didn't. I just did it by trial and error. I got 1 and 1/3 as the answer because 15/12 divided by 18/12 equals 1 and 1/3.\n### answer: 1 1/3"
+ }
+]

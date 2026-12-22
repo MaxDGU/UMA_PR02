@@ -1,0 +1,502 @@
+[
+ {
+  "id": "00_000",
+  "problem": "2/3*3/5",
+  "response": "I did it like a guess. I didn't know how to do it exactly so I made it 6/15 because they're the same number. 2 times 3 equals 6, and the 3 times the 5 equals 15.\n### answer: 6/15"
+ },
+ {
+  "id": "00_001",
+  "problem": "2/3*3/5",
+  "response": "I multiplied 2/3 by 3/5 and got 6/15, but I multiplied across as an improper fraction, which I don't think it should be, and I converted it to a mixed number of 4/3.\n### answer: 4 2/3"
+ },
+ {
+  "id": "00_002",
+  "problem": "2/3*3/5",
+  "response": "I did that by multiplying across.\n### answer: 6/15"
+ },
+ {
+  "id": "00_003",
+  "problem": "2/3*3/5",
+  "response": "Trial 701. Trial 701 I guess. I don't know, I made that one up. Yeah, I think I did. It's 3/4 because I multiplied 2/3 by 3/5 equals 6/15 and 6/15 equals 3/4.\n### answer: 3/4"
+ },
+ {
+  "id": "00_004",
+  "problem": "2/3*3/5",
+  "response": "Okay. So, for trial 401, I multiplied 3 times 5 and got 15, and 2 times 3 and got 6, and that would give me 1 1/5 because 6 over 15 would equal 1 1/5.\n### answer: 1 1/5"
+ },
+ {
+  "id": "00_005",
+  "problem": "2/3*3/5",
+  "response": "I got 18/15 because 2 times 3 is 6, and 3 times 5 is 15. I thought that was 18/15, because 6 times 3 is 18, and 6/15 is equivalent to 18/15.\n### answer: 18/15"
+ },
+ {
+  "id": "00_006",
+  "problem": "2/3*3/5",
+  "response": "I did multiplication for the numerators, and the denominators, and that gave me 6/15, and then I simplified it to 2/5, because 6 divided by 3 was 2, and 15 divided by 3 was 5.\n### answer: 2/5"
+ },
+ {
+  "id": "00_007",
+  "problem": "2/3*3/5",
+  "response": "I would do that by multiplying the numerator by the denominator, which would get 6 over 15\n### answer: 6/15"
+ },
+ {
+  "id": "00_008",
+  "problem": "2/3*3/5",
+  "response": "I multiplied 2/3 by 3/5 which equals 6/15\n### answer: 6/15"
+ },
+ {
+  "id": "00_009",
+  "problem": "2/3*3/5",
+  "response": "I figured out the answer for trial 501 by finding the numerators and the denominators for the two fractions. For the numerators, I multiplied 2 and 3 to get 6 for the numerator, and for the denominators I multiplied 3 and 5 to get 15 for the denominator, and that made it 6/15\n### answer: 6/15"
+ },
+ {
+  "id": "00_010",
+  "problem": "2/3*3/5",
+  "response": "I did the multiplication across the fractions, 3 times 5 would be 15 and 2 times 3 would be 6 and 2/3 times 3/5 would be 6/15. I then reduced that to 2/5 which would be the simplest form.\n### answer: 2/5"
+ },
+ {
+  "id": "00_011",
+  "problem": "2/3*3/5",
+  "response": "I did 3 times 5, which was 15, times 3 times 3, which was 9, and got 9/15\n### answer: 9/15"
+ },
+ {
+  "id": "00_012",
+  "problem": "2/3*3/5",
+  "response": "I tried trial 602, and it was wrong.\n### answer: 1 1/3"
+ },
+ {
+  "id": "00_013",
+  "problem": "2/3*3/5",
+  "response": "I chose 6 over 15 because 2 times 3 is 6 and 3 times 5 is 15\n### answer: 6/15"
+ },
+ {
+  "id": "00_014",
+  "problem": "2/3*3/5",
+  "response": "I multiplied 3 times 5 to get 15 as my denominator, then I did 2 times 3 to get my numerator of 6, which reduces to 2/5\n### answer: 2/5"
+ },
+ {
+  "id": "00_015",
+  "problem": "2/3*3/5",
+  "response": "For trial 601, I just multiplied the numbers together so I got 6 over 15, and then I divided it to see how many times it could go in equally, and it divided by three, so I got 2/5.\n### answer: 2/5"
+ },
+ {
+  "id": "00_016",
+  "problem": "2/3*3/5",
+  "response": "For trial 602, I mulitplied 3 by 5 to get 15 and then 2 times 3 to get 6.\n### answer: 6/15"
+ },
+ {
+  "id": "00_017",
+  "problem": "2/3*3/5",
+  "response": "I decided that 3 times 5 was 15 and 2 times 3 was 6 and so that made it 6/15.\n### answer: 6/15"
+ },
+ {
+  "id": "00_018",
+  "problem": "2/3*3/5",
+  "response": "I found my common denominator which would be 15, so I multiplied 2 by 5 which would be 10 and 3 by 3 which would be 9, 2nd trial, 10 over 15\n### answer: 1 2/5"
+ },
+ {
+  "id": "00_019",
+  "problem": "2/3*3/5",
+  "response": "I multiplied 3 by 5 which equals 15 then I multiplied 2 by 3 which equals 6. That gave me the answer 6/15.\n### answer: 6/15"
+ },
+ {
+  "id": "00_020",
+  "problem": "2/3*3/5",
+  "response": "Trial 601. 3 times 5 equals 15. 2 times 3 equals 6.\n### answer: 6/15"
+ },
+ {
+  "id": "00_021",
+  "problem": "2/3*3/5",
+  "response": "I'm multiplying across which is 2 times 3 to get 6 and 3 times 5 to get 15.\n### answer: 6/15"
+ },
+ {
+  "id": "00_022",
+  "problem": "2/3*3/5",
+  "response": "I did this by multiplying across 2 times 3 to get 6 and 3 times 5 to get 15 and then I divided both numbers by 3 to get the reduced number of 2/5\n### answer: 2/5"
+ },
+ {
+  "id": "00_023",
+  "problem": "2/3*3/5",
+  "response": "I just multiplied 2 times 3 to get 6 and 3 times 5 to get 15\n### answer: 6/15"
+ },
+ {
+  "id": "00_024",
+  "problem": "2/3*3/5",
+  "response": "I found the numerators 2 times 3 and I got 6 and the denominators 3 times 5 and I got 15.\n### answer: 6/15"
+ },
+ {
+  "id": "00_025",
+  "problem": "2/3*3/5",
+  "response": "I multiplied 2 and 3 to get 6 and 3 and 5 to get 15\n### answer: 6/15"
+ },
+ {
+  "id": "00_026",
+  "problem": "2/3*3/5",
+  "response": "I chose this answer because my teacher told me that we multiply across the fractions. I multiplied 3 by 3 to get 9 and 2 by 5 to get 10.\n### answer: 9/10"
+ },
+ {
+  "id": "00_027",
+  "problem": "2/3*3/5",
+  "response": "I multiplied the numerator by the numerator and the denominator by the denominator.\n### answer: 6/15"
+ },
+ {
+  "id": "00_028",
+  "problem": "2/3*3/5",
+  "response": "I multiplied 2/3 by 3/5 and got 6/15, then I changed it to a mixed number which is 1 and 5/15.\n### answer: 1 5/15"
+ },
+ {
+  "id": "00_029",
+  "problem": "2/3*3/5",
+  "response": "I multiplied 2 times 3 which is 6, and 3 times 5 which is 15. Then I reduced it and got 2/5.\n### answer: 2/5"
+ },
+ {
+  "id": "00_030",
+  "problem": "2/3*3/5",
+  "response": "The answer is 2 because you multiply 2 times 3 and 3 times 5 to get 6 over 15, and then you divide by 3 and you get 2\n### answer: 2"
+ },
+ {
+  "id": "00_031",
+  "problem": "2/3*3/5",
+  "response": "For trial 601, I multiplied 2 times 3 and then I multiplied 3 times 5. For the fraction, I put 5 and 5 because it was both the denominator and the numerator of that fraction.\n### answer: 1 1/5"
+ },
+ {
+  "id": "00_032",
+  "problem": "2/3*3/5",
+  "response": "I got 6 over 15 because 2 times 3 equals 6 and 3 times 5 equals 15\n### answer: 6/15"
+ },
+ {
+  "id": "00_033",
+  "problem": "2/3*3/5",
+  "response": "Um for trial 702, my answer is 1 1/5. I got that because, um I did 3 times 2 and got 6 for the numerator and 5 times 3 for the denominator and then I turned that into 1 and 1/5 because 6 out of 15 is 1 whole and 1 out of 5 is 1/5.\n### answer: 1 1/5"
+ },
+ {
+  "id": "00_034",
+  "problem": "2/3*3/5",
+  "response": "For trial 602, I multiplied across and got 6 over 15, and then I reduced the fraction.\n### answer: 2/5"
+ },
+ {
+  "id": "00_035",
+  "problem": "2/3*3/5",
+  "response": "I chose 1/5 because I multiplied 3 times 5 and got 15 for the denominator, and 2 times 3 and got 6 for the numerator\n### answer: 1/5"
+ },
+ {
+  "id": "00_036",
+  "problem": "2/3*3/5",
+  "response": "For trial 502, I multiplied 2/3 times 3/5, so that would equal 6/15.\n### answer: 6/15"
+ },
+ {
+  "id": "00_037",
+  "problem": "2/3*3/5",
+  "response": "For trial 602, I got 3/5 because i multiplied 3 times 5 is 15 and 2 times 3 is 6\n### answer: 6/15"
+ },
+ {
+  "id": "00_038",
+  "problem": "2/3*3/5",
+  "response": "And I did that by just multiplying across the top. And the denominators stay the same.\n### answer: 6/15"
+ },
+ {
+  "id": "00_039",
+  "problem": "2/3*3/5",
+  "response": "I multiplied 2 times 3 to get 6 and 3 times 5 to get 15\n### answer: 6/15"
+ },
+ {
+  "id": "00_040",
+  "problem": "2/3*3/5",
+  "response": "I multiplied 2 times 3 to get 6 and 3 times 5 to get 15.\n### answer: 6/15"
+ },
+ {
+  "id": "00_041",
+  "problem": "2/3*3/5",
+  "response": "I just multiplied the 2 and the 3, and the 3 and the 5, and that gives you 6 over 15.\n### answer: 6/15"
+ },
+ {
+  "id": "00_042",
+  "problem": "2/3*3/5",
+  "response": "I multiplied 3 times 5 and got 15. and 2 times 3 and got 6 and 2/3 times 3/5=6/15. I subtracted 3 from 5 and got 2, and then divided the bottom and top numbers by the greatest common factor of 3 so it would be 2/5.\n### answer: 2/5"
+ },
+ {
+  "id": "00_043",
+  "problem": "2/3*3/5",
+  "response": "For trial 602, I multiplied 2 times 3, and that was 6 and I multiplied 3 times 5, and that was 15. So then I got 6/15.\n### answer: 6/15"
+ },
+ {
+  "id": "00_044",
+  "problem": "2/3*3/5",
+  "response": "First I multiplied 2 times 3 which equals 6 and 3 times 5 which equals 15.\n### answer: 6/15"
+ },
+ {
+  "id": "00_045",
+  "problem": "2/3*3/5",
+  "response": "I took 2 times 3 and got 6 and I took 3 times 5 and got 15 and I put that together as 6 over 15.\n### answer: 6/15"
+ },
+ {
+  "id": "00_046",
+  "problem": "2/3*3/5",
+  "response": "I thought it was 2/3 times 3/5, which would be 2 times 3 equals 6, 3 times 5 equals 15\n### answer: 6/15"
+ },
+ {
+  "id": "00_047",
+  "problem": "2/3*3/5",
+  "response": "I chose 6/15 because I multiplied 2 times 3, and 3 times 5.\n### answer: 6/15"
+ },
+ {
+  "id": "00_048",
+  "problem": "2/3*3/5",
+  "response": "For trial 502, I first times 3 times 5 to get 15, then I multiplied 2 times 3 to get 6.\n### answer: 6/15"
+ },
+ {
+  "id": "00_049",
+  "problem": "2/3*3/5",
+  "response": "I did 2 times 3 which is 6. And 3 times 5 and the answer is 15/6.\n### answer: 15/6"
+ },
+ {
+  "id": "00_050",
+  "problem": "2/3*3/5",
+  "response": "I don't know I need to practice\n### answer: 6/5"
+ },
+ {
+  "id": "00_051",
+  "problem": "2/3*3/5",
+  "response": "Um to multiply the fractions I'd multiply the numerators, 2 times 3 which equals 6 and then you'd um just multiply the 2 denominators, 3 times 5 to get 15 and that'd be your new denominator.\n### answer: 6/15"
+ },
+ {
+  "id": "00_052",
+  "problem": "2/3*3/5",
+  "response": "2 times 3 equals 6 for the numerator, and 3 times 5 equals 15 for the denominator\n### answer: 6/15"
+ },
+ {
+  "id": "00_053",
+  "problem": "2/3*3/5",
+  "response": "I found my common denominator and then mulitplied across.\n### answer: 6/15"
+ },
+ {
+  "id": "00_054",
+  "problem": "2/3*3/5",
+  "response": "First, I timesed 3 times 5 to get 15, then timesed 2 times 3 to get 6, then divided by 3 to get 2 and 10.\n### answer: 2/15"
+ },
+ {
+  "id": "00_055",
+  "problem": "2/3*3/5",
+  "response": "For trial 501, I multiplied 2 times 3 to get 6, and 3 times 5 to get 15.\n### answer: 6/15"
+ },
+ {
+  "id": "00_056",
+  "problem": "2/3*3/5",
+  "response": "I did it like that because I found my least common denominator and then multiplied across the top.\n### answer: 2/5"
+ },
+ {
+  "id": "00_057",
+  "problem": "2/3*3/5",
+  "response": "The product would be 6 over 15 and then simplified and would be 2/5\n### answer: 2/5"
+ },
+ {
+  "id": "00_058",
+  "problem": "2/3*3/5",
+  "response": "I multiplied across the numerators and denominators to get 6/15. I simplified it to 2/5.\n### answer: 2/5"
+ },
+ {
+  "id": "00_059",
+  "problem": "2/3*3/5",
+  "response": "I took 2 times 3 to get 6 and then 3 times 5 to get 15 and got my answer\n### answer: 6/15"
+ },
+ {
+  "id": "00_060",
+  "problem": "2/3*3/5",
+  "response": "Ok, my first step was to multiply 2 times 3 which equals 6, and 3 times 5 which equals 15. Then I changed it to a mixed number, which was 3 and 3/5. So my final answer was 3 and 3/5.\n### answer: 3 3/5"
+ },
+ {
+  "id": "00_061",
+  "problem": "2/3*3/5",
+  "response": "If it's not the answer it's because I'm stupid\n### answer: 2/15"
+ },
+ {
+  "id": "00_062",
+  "problem": "2/3*3/5",
+  "response": "I chose that answer because when you multiply fractions the numerators and the denominators are multiplied together\n### answer: 6/15"
+ },
+ {
+  "id": "00_063",
+  "problem": "2/3*3/5",
+  "response": "I just multiplied across 2 times 3 to get 6, and 3 times 5 to get 15. I then reduced it to 2/5.\n### answer: 2/5"
+ },
+ {
+  "id": "00_064",
+  "problem": "2/3*3/5",
+  "response": "I chose 4/8 because my teacher told me that you have to multiply across for fractions which is 2 times 3, which equals 6 for the numerator, and 3 times 5, which equals 15 for the denominator\n### answer: 6/15"
+ },
+ {
+  "id": "00_065",
+  "problem": "2/3*3/5",
+  "response": "I multiplied 2 by 3 to get 6 and then 3 by 5 to get 15.\n### answer: 6/15"
+ },
+ {
+  "id": "00_066",
+  "problem": "2/3*3/5",
+  "response": "Trial 601. That one I multiplied across the top, and for the denominator, I multiplied across the bottom, and then I got my answer for trial 601, which would be 6 over 15. So I multiplied across the top and then across the bottom.\n### answer: 6/15"
+ },
+ {
+  "id": "00_067",
+  "problem": "2/3*3/5",
+  "response": "I multiplied the numerators to get 6 and the denominators to get 15, then changed it to a mixed number and got 1 1/5\n### answer: 1 1/5"
+ },
+ {
+  "id": "00_068",
+  "problem": "2/3*3/5",
+  "response": "I multiplied 2 times 3 which would be 6 and 3 times 5, or 5 times 3 which would be 15 and then I put the answer as 6/15\n### answer: 6/15"
+ },
+ {
+  "id": "00_069",
+  "problem": "2/3*3/5",
+  "response": "And can you tell me how you got that answer?I got that answer by multiplying 2 times 3 to get 6 and 3 times 5 to get 15 and then I divided the top number by the bottom number.\n### answer: 2/5"
+ },
+ {
+  "id": "00_070",
+  "problem": "2/3*3/5",
+  "response": "The answer is 6/15.\n### answer: 6/15"
+ },
+ {
+  "id": "00_071",
+  "problem": "2/3*3/5",
+  "response": "I muliplied 3 times 5 to get 15, and 2 times 3 to get 6, which makes it 6 over 15, and then I simplified it down to 2/5.\n### answer: 2/5"
+ },
+ {
+  "id": "00_072",
+  "problem": "2/3*3/5",
+  "response": "Well I thought that 2 times 3 equals 6, and then 3 times 5 equals 15, so 6/15.\n### answer: 6/15"
+ },
+ {
+  "id": "00_073",
+  "problem": "2/3*3/5",
+  "response": "I didn't do anything to it.\n### answer: 2/5"
+ },
+ {
+  "id": "00_074",
+  "problem": "2/3*3/5",
+  "response": "For trial 702, my numerator was 6 because 3 times 2 is 6, and my denominator was 15 because 5 times 3 is 15.\n### answer: 6/15"
+ },
+ {
+  "id": "00_075",
+  "problem": "2/3*3/5",
+  "response": "I did this one pretty quickly, because I just times both numerators together and times both denominators together.\n### answer: 6/15"
+ },
+ {
+  "id": "00_076",
+  "problem": "2/3*3/5",
+  "response": "I got 1 and 2/3 because I multiplied 2 times 3 to get 6 and then I multiplied 3 times 5 to get 15 and then I just divided the numbers and that's what I got\n### answer: 1 2/3"
+ },
+ {
+  "id": "00_077",
+  "problem": "2/3*3/5",
+  "response": "For trial 402, I timesed 3 by 5 and got 15. Then I times 2 by 3 to get 6, and then 6 over 15 simplifies to 2/5.\n### answer: 2/5"
+ },
+ {
+  "id": "00_078",
+  "problem": "2/3*3/5",
+  "response": "I don't know that one\n### answer: 5"
+ },
+ {
+  "id": "00_079",
+  "problem": "2/3*3/5",
+  "response": "Um I did not do the lowest common denominator because nothing would go into the 2, and the 5 or like that um 2 times 3 would equal 6.\n### answer: 6/15"
+ },
+ {
+  "id": "00_080",
+  "problem": "2/3*3/5",
+  "response": "I did 2 times 3 and got 6 and 3 times 5 and got 15\n### answer: 6/15"
+ },
+ {
+  "id": "00_081",
+  "problem": "2/3*3/5",
+  "response": "Ok. I had to find the common denominator so I multiplied 3 times 5 and got 15 and 5 times 3 and got 15 and then my 3 times 2 and got 6 and then I multiplied across and got 90/15.\n### answer: 90/15"
+ },
+ {
+  "id": "00_082",
+  "problem": "2/3*3/5",
+  "response": "For trial 502, I multiplied 3 times 3 and got 9 and 5 times 2 and got 10\n### answer: 9/10"
+ },
+ {
+  "id": "00_083",
+  "problem": "2/3*3/5",
+  "response": "I multiplied the fraction, 2/3 and 3/5 to 6/15\n### answer: 6/15"
+ },
+ {
+  "id": "00_084",
+  "problem": "2/3*3/5",
+  "response": "For trial 602, I would just multiply across, so 2 times 3 equals 6, 3 times 5 equals 15, so that equals 6/15\n### answer: 6/15"
+ },
+ {
+  "id": "00_085",
+  "problem": "2/3*3/5",
+  "response": "I divided 3 by 5 which is 1 and I divided 2 by 3 which is 2, and I multiplied 2 times 3 and I got 6 over 5\n### answer: 6/5"
+ },
+ {
+  "id": "00_086",
+  "problem": "2/3*3/5",
+  "response": "I changed 3/5 into an improper fraction of 6/5 and multiplied it by 2/3 to get 12/15.\n### answer: 12/15"
+ },
+ {
+  "id": "00_087",
+  "problem": "2/3*3/5",
+  "response": "I did multiplication for the numerators and the denominators and didn't do anything to simplify it.\n### answer: 6/15"
+ },
+ {
+  "id": "00_088",
+  "problem": "2/3*3/5",
+  "response": "For trial 602, I did 2 times 3 equals 6, and 3 times 5 equals 15.\n### answer: 6/15"
+ },
+ {
+  "id": "00_089",
+  "problem": "2/3*3/5",
+  "response": "For trial 401, I multiplied the numerators which are 2 and 3 to get 6 and multiplied the denominators which are 3 and 5 to get 15. I then simplified the answer to 2/5.\n### answer: 2/5"
+ },
+ {
+  "id": "00_090",
+  "problem": "2/3*3/5",
+  "response": "My answer was 36 because you did 2 times 3 to get 6 and 3 times 5 to get 15 and 6 times 15 equals 90 and to get 36 you divide by 2.5\n### answer: 36"
+ },
+ {
+  "id": "00_091",
+  "problem": "2/3*3/5",
+  "response": "I multiplied 3 times 5 to get 15 and then I multiplied 2 times 3 and I got 6 over 15\n### answer: 6/15"
+ },
+ {
+  "id": "00_092",
+  "problem": "2/3*3/5",
+  "response": "I chose this because I multiplied the numerator by the other numerator and the denominator by the other denominator\n### answer: 6/15"
+ },
+ {
+  "id": "00_093",
+  "problem": "2/3*3/5",
+  "response": "And you can do it the 1/2 way way, that would be, that would be 2 times 3 times 5 and 3 times 3 times 5 and then, and then it would be 6/15. And I don\u2019t know, I don\u2019t know, I mean I have no idea why it\u2019s 6/15, and I don\u2019t know if that\u2019s, it\u2019s probably like a lowest term or whatever, I don\u2019t know.\n### answer: 6/15"
+ },
+ {
+  "id": "00_094",
+  "problem": "2/3*3/5",
+  "response": "For trial 602, I multiplied 2 times 3 to get 6 and 3 times 5 to get 15.\n### answer: 6/15"
+ },
+ {
+  "id": "00_095",
+  "problem": "2/3*3/5",
+  "response": "First I found the product of 2 and 3 and 3 and 5, which was 6/15, and then I simplified it to get 2/5. So that's my answer.\n### answer: 2/5"
+ },
+ {
+  "id": "00_096",
+  "problem": "2/3*3/5",
+  "response": "I put 19/15.\n### answer: 1 4/15"
+ },
+ {
+  "id": "00_097",
+  "problem": "2/3*3/5",
+  "response": "I multiplied 2 times 3 and 3 times 5 and then kept the numerators and denominators in their spots\n### answer: 615"
+ },
+ {
+  "id": "00_098",
+  "problem": "2/3*3/5",
+  "response": "The first I did was I multiplied 2 and 3 to get 6, and 3 and 5 to get 15, and I reduced that to 2/5\n### answer: 2/5"
+ },
+ {
+  "id": "00_099",
+  "problem": "2/3*3/5",
+  "response": "For trial 701, I multiplied 3 times 5 to get 15 as my denominator and I multiplied 2 times 3 and got 6 as my numerator.\n### answer: 6/15"
+ }
+]

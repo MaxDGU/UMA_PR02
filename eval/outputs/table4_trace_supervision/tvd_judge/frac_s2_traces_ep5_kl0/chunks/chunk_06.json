@@ -1,0 +1,502 @@
+[
+ {
+  "id": "06_000",
+  "problem": "3/5+1/4",
+  "response": "I got the answer 17/20, because I multiplied 5 times 4 and then I multiplied 3 times 4 and then I multiplied 4 times 5 and then I multiplied 1 times 5 and then I added 3 plus 1 and then I got 17/20\n### answer: 17/20"
+ },
+ {
+  "id": "06_001",
+  "problem": "3/5+1/4",
+  "response": "I took 20 because that's what 5 and 4 would make in a multiplication table and I took 5 times 4 and got 20 and 3 times 4 and got 12 and 4 times 5 and got 20 and 1 times 5 and got 5 and I added 12 and 5 and got 17 and I put it over 20 and I simplified it and got 3/4\n### answer: 3/4"
+ },
+ {
+  "id": "06_002",
+  "problem": "3/5+1/4",
+  "response": "My answer is 17/20 because I added 3 plus 1 equals 4 and then 5 plus 4 equals 9.\n### answer: 4/9"
+ },
+ {
+  "id": "06_003",
+  "problem": "3/5+1/4",
+  "response": "I found the common denominator first then I added them together and got 17/20. And then I simplified it to 1.5/2.\n### answer: 15/2"
+ },
+ {
+  "id": "06_004",
+  "problem": "3/5+1/4",
+  "response": "I found that by adding 3/5 and 1/4 the answer was 17/20\n### answer: 17/20"
+ },
+ {
+  "id": "06_005",
+  "problem": "3/5+1/4",
+  "response": "For trial 601, I added 3 plus 1 and got 4 for the top number, and 5 plus 4 and got 9 for the bottom number\n### answer: 4/9"
+ },
+ {
+  "id": "06_006",
+  "problem": "3/5+1/4",
+  "response": "First I found the least common denominator that would work for both fractions and that would be 20. So, I multiplied 3 times 4 which would equal 12, and I multiplied 5 times 1 which would equal 5. And then I added it up to get 17/20 which I converted into a mixed number and got 1 and 3/4\n### answer: 1 3/4"
+ },
+ {
+  "id": "06_007",
+  "problem": "3/5+1/4",
+  "response": "For trial 702, for number 3, I had to change it to something else because it was improper. It was actually a mixed number, I think. And I added them, and got 2. I had to change the bottom numbers. I know 20s because I did them in multiplication.\n### answer: 2/20"
+ },
+ {
+  "id": "06_008",
+  "problem": "3/5+1/4",
+  "response": "I put 4 over 9 because I added the top, the 3 plus 1 and then the bottom I added the 5 and 4. Because that's like adding two different fraction\n### answer: 4/9"
+ },
+ {
+  "id": "06_009",
+  "problem": "3/5+1/4",
+  "response": "I multiplied the first numerators by 4 and the denominators by 4. I multiplied the second numerators by 5 and the denominators by 5. So it would be 12/20 plus 5/20 and I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "06_010",
+  "problem": "3/5+1/4",
+  "response": "I did 3/5 plus 1/4 equals 4/9 because 3 plus 1 equals 4 and 5 plus 4 equals 9.\n### answer: 4/9"
+ },
+ {
+  "id": "06_011",
+  "problem": "3/5+1/4",
+  "response": "First I found the lowest common denominator, which was 20. Then I multiplied the top number by the second number's denominator, which was 3x4=12, then 1x5=5 and I added those two numbers to get the top number and keep the denominator as 20.\n### answer: 17/20"
+ },
+ {
+  "id": "06_012",
+  "problem": "3/5+1/4",
+  "response": "I decided that I needed to find a common denominator, so I changed 3/5 into 12/20 and 1/4 to 5/20. I then added them together to get 17/20. I think I'm right.\n### answer: 17/20"
+ },
+ {
+  "id": "06_013",
+  "problem": "3/5+1/4",
+  "response": "For trial 602, I got 4/9.\n### answer: 4/9"
+ },
+ {
+  "id": "06_014",
+  "problem": "3/5+1/4",
+  "response": "I decided that 3/5 plus 1/4 would equal 1 7/20 because 5 added to 4 equals 9, but 3 plus 1 equals 4, and 4/9 is 1 5/9 because 4 divided by 4 equals 1 and 9 divided by 4 equals 2 1/4.\n### answer: 1 7/20"
+ },
+ {
+  "id": "06_015",
+  "problem": "3/5+1/4",
+  "response": "First I added 3 and 1 to get 4 and I added 5 and 4 to get 9\n### answer: 4/9"
+ },
+ {
+  "id": "06_016",
+  "problem": "3/5+1/4",
+  "response": "I made the common denominator 20 and then I got 12/20 plus 5/20, and that would be equal to 17/20\n### answer: 17/20"
+ },
+ {
+  "id": "06_017",
+  "problem": "3/5+1/4",
+  "response": "I decided that I couldn't add 3 and 1 because they were different numbers, so I kept them the same and changed 5 to 4 because I forgot that if u add a number to the bottom u have to add it to the top.\n### answer: 4/4"
+ },
+ {
+  "id": "06_018",
+  "problem": "3/5+1/4",
+  "response": "I did not know if I should find the least common denominator and then go from there or multiply 3 times 4 to get 12 and 1 times 5 to get 5 then go from there. I just guessed on that one.\n### answer: 4/9"
+ },
+ {
+  "id": "06_019",
+  "problem": "3/5+1/4",
+  "response": "For trial 601, I made the denominators the same and then I added the numerators to get the numerator and then I put the same denominator\n### answer: 4/5"
+ },
+ {
+  "id": "06_020",
+  "problem": "3/5+1/4",
+  "response": "For trial 502, I found a common denominator of 20. For 3/5, you multiply the 5 by 4 to get 20, so you multiply the 3 by 4 to get 12. And for the 1/4, you multiply the 4 by 5 to get 20, so you multiply the 1 by 5 to get 5. 12 plus 5 is 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "06_021",
+  "problem": "3/5+1/4",
+  "response": "I got my common denominator which was 20, 12 plus 5 is 17 over 20.\n### answer: 17/20"
+ },
+ {
+  "id": "06_022",
+  "problem": "3/5+1/4",
+  "response": "I found the common denominator and it was 20. Then I added across, and got 17/20\n### answer: 17/20"
+ },
+ {
+  "id": "06_023",
+  "problem": "3/5+1/4",
+  "response": "I don't know, I guess it would be 4/5.\n### answer: 4/5"
+ },
+ {
+  "id": "06_024",
+  "problem": "3/5+1/4",
+  "response": "I did 3 plus 1 equal 4 and 5 plus 4 equal 9\n### answer: 4/9"
+ },
+ {
+  "id": "06_025",
+  "problem": "3/5+1/4",
+  "response": "I did not know how to do this\n### answer: 4/5"
+ },
+ {
+  "id": "06_026",
+  "problem": "3/5+1/4",
+  "response": "For trial 502, I found the common denomonator which was 20 and then I multiplied 3 times 4 which gave me 12 and 1 times 5 which gave me 5, I added and got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "06_027",
+  "problem": "3/5+1/4",
+  "response": "For trial 401, I added 3 plus 1 and that equals 4, then 5 plus 4 and that equals 9, then 4/9.\n### answer: 4/9"
+ },
+ {
+  "id": "06_028",
+  "problem": "3/5+1/4",
+  "response": "For trial 501, my denominator was 20. Then I had to make the numerators equal to 20 so that they would fit over the 20. And then I just added the numerators. So it was 12 plus 5 equals 17. So my answer was 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "06_029",
+  "problem": "3/5+1/4",
+  "response": "I chose 17/20 because 3 plus 1 is 4 and 5 plus 4 is 9.\n### answer: 17/20"
+ },
+ {
+  "id": "06_030",
+  "problem": "3/5+1/4",
+  "response": "I just thought about common denominator and I added 3 plus 1 which equals 4 over 5 plus 4 equals 9. I know I didn't really do very much so I'll get a question wrong\n### answer: 4/9"
+ },
+ {
+  "id": "06_031",
+  "problem": "3/5+1/4",
+  "response": "For trial 501, I got the answer 17/20 because I added 3 plus 1 to get 4 and I added 5 plus 4 to get 9\n### answer: 17/20"
+ },
+ {
+  "id": "06_032",
+  "problem": "3/5+1/4",
+  "response": "For trial 502, I found the common denominator for 5 and 4, which is 20. 3 times 4 is 12, and 1 times 5 is 5. 12 plus 5 is 17, so the answer is 17 over 20.\n### answer: 17/20"
+ },
+ {
+  "id": "06_033",
+  "problem": "3/5+1/4",
+  "response": "I got 4/5 because I took 5 plus 4 to get 9 and added the numerators to get 4.\n### answer: 4/9"
+ },
+ {
+  "id": "06_034",
+  "problem": "3/5+1/4",
+  "response": "I got the answer 17/20 because I added 5 and 4 to get 9 and I added 3 and 1 to get 4. I got that number by guessing.\n### answer: 17/20"
+ },
+ {
+  "id": "06_035",
+  "problem": "3/5+1/4",
+  "response": "I took 3 plus 1 equals 4 and 5 plus 4 equals 9\n### answer: 4/9"
+ },
+ {
+  "id": "06_036",
+  "problem": "3/5+1/4",
+  "response": "I'm a little unsure of fractions but I think I got the answer. I took 5 plus 4 which would be 9, 3 plus 1 which would be 4 and got 4/9\n### answer: 4/9"
+ },
+ {
+  "id": "06_037",
+  "problem": "3/5+1/4",
+  "response": "I figured this out by making the common denominator, which was 20, and then multiplying, dividing or adding and subtracting to get the numerator\n### answer: 4/20"
+ },
+ {
+  "id": "06_038",
+  "problem": "3/5+1/4",
+  "response": "For trial 401, I first found the lowest common denominator, which was 20, and then I added 12 plus 5 and got 17.\n### answer: 17/20"
+ },
+ {
+  "id": "06_039",
+  "problem": "3/5+1/4",
+  "response": "I found the common denominator which was 20 then I multiplied 3 times 4 and got 12 then added 1 times 5 and got 5 and 17/20 was the answer\n### answer: 17/20"
+ },
+ {
+  "id": "06_040",
+  "problem": "3/5+1/4",
+  "response": "I multiplied 5 by 4 and 3 by 4 and 4 by 5 and 1 by 5 and then added them together\n### answer: 17/20"
+ },
+ {
+  "id": "06_041",
+  "problem": "3/5+1/4",
+  "response": "I found the least common denominator which was 20, so I multiplied 5 by 4 to get 20 and then I multiplied 4 by 5 to get 20. I added 12 and 5 to get 17 over 20, and then I changed the improper fraction into a mixed number and got 1 and 3/4\n### answer: 1 3/4"
+ },
+ {
+  "id": "06_042",
+  "problem": "3/5+1/4",
+  "response": "I got my least common denominator from 4 and 5 being 20 and my new numerators were 12 and 5 and I added them together to get 17/20\n### answer: 17/20"
+ },
+ {
+  "id": "06_043",
+  "problem": "3/5+1/4",
+  "response": "I found the common denominator which was 20, so I times 3 by 4 and I got 12. I times 5 by 1 and got 5. I added 12 and 5 and got 17, and I kept the same denominator. So I got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "06_044",
+  "problem": "3/5+1/4",
+  "response": "First I found a common denominator which was 5 plus 4 equaling 9 and 3 plus 1 equaling 4, and that came out to be 4/9.\n### answer: 4/9"
+ },
+ {
+  "id": "06_045",
+  "problem": "3/5+1/4",
+  "response": "For trial 602, um, well the denominators weren't the same, so I had to um find the common denominator and then, for instance um, I changed the numerator to, I, and then I changed the numerator to 10 and changed the denominator to 20. And then I changed the numerators to 4 and then changed the denominator to 20. And then added the numerators and kept the denominators the same. So it would be 14 over 20.\n### answer: 14/20"
+ },
+ {
+  "id": "06_046",
+  "problem": "3/5+1/4",
+  "response": "I thought that the least common denominator was 20 and when I put 3/5 plus 1/4 it equals 1 and 1/4 because 3 plus 1 equals 4 and the denominator stayed 20\n### answer: 1 1/4"
+ },
+ {
+  "id": "06_047",
+  "problem": "3/5+1/4",
+  "response": "I put the whole number of 2, that's 4 over 5, and then I divided that by 4 and got 1 over 4, and that's the answer because I think the number 2 is the only number they have in common, the other ones don't\n### answer: 2 1/4"
+ },
+ {
+  "id": "06_048",
+  "problem": "3/5+1/4",
+  "response": "I added 3 plus 1 and got 4 and 5 plus 4 and got 9, 5 plus 4 and got 9\n### answer: 4/9"
+ },
+ {
+  "id": "06_049",
+  "problem": "3/5+1/4",
+  "response": "I first made the denominators equal by multiplying the denominators. Then I multiplied the numerators and added them together.\n### answer: 4/20"
+ },
+ {
+  "id": "06_050",
+  "problem": "3/5+1/4",
+  "response": "I found my common denominator which was 20 and then I multiplied 3 times 4 and 5 times 1 and then added them together to get 17 and I put the common denominator to get 17/20\n### answer: 17/20"
+ },
+ {
+  "id": "06_051",
+  "problem": "3/5+1/4",
+  "response": "3 over 5 plus 1 over 4 is 4 and 1/4\n### answer: 4 1/4"
+ },
+ {
+  "id": "06_052",
+  "problem": "3/5+1/4",
+  "response": "For trial 602, I got my least common denominator, which is 20. Then I multiplied 3 times 4 and got 12 over 20, and I multiplied 5 times 1 and got 5 over 20, and added them together to get 17 over 20.\n### answer: 17/20"
+ },
+ {
+  "id": "06_053",
+  "problem": "3/5+1/4",
+  "response": "For trial 402, I found a common denominator which was 20. I multiplied 3 by 4 to get 12 and multiplied 5 by 1 to get 5. I added 12 and 5 to get 17 and kept the denominator the same which would be 20 to get 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "06_054",
+  "problem": "3/5+1/4",
+  "response": "I added 3 plus 1 and got 4 for the numerator and for the denominator I added 5 and 4 and got 9 for the denominator\n### answer: 4/9"
+ },
+ {
+  "id": "06_055",
+  "problem": "3/5+1/4",
+  "response": "I thought that 3/5 and 1/4 would add together because I did not have any common denominators so I would leave it as it was.\n### answer: 3/4"
+ },
+ {
+  "id": "06_056",
+  "problem": "3/5+1/4",
+  "response": "I don't understand it\n### answer: 4/9"
+ },
+ {
+  "id": "06_057",
+  "problem": "3/5+1/4",
+  "response": "I got the denominator to be 20, then the numerators to be 12 and 5.  I added the numerators and got 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "06_058",
+  "problem": "3/5+1/4",
+  "response": "Trial 501. I added 3 and 1 to get 4, and 5 and 4 to get 9.\n### answer: 4/9"
+ },
+ {
+  "id": "06_059",
+  "problem": "3/5+1/4",
+  "response": "I took 3/5 plus 1/4 and got 1 7/20 because I found the least common denominator which was 20, then added 3 and 1 to get 4, plus 4 and 0 to get 4, to get 4/20 which was then changed to 1 7/20\n### answer: 1 7/20"
+ },
+ {
+  "id": "06_060",
+  "problem": "3/5+1/4",
+  "response": "I did my guess on trial 101\n### answer: 4/5"
+ },
+ {
+  "id": "06_061",
+  "problem": "3/5+1/4",
+  "response": "I found the least common denominator, which was 20, and then made 3/5 equal 12/20 and 1/4 equal 5/20 and then I added them to get 17/20\n### answer: 17/20"
+ },
+ {
+  "id": "06_062",
+  "problem": "3/5+1/4",
+  "response": "I made 5 and 4 common denominators and added across to get 5/9\n### answer: 5/9"
+ },
+ {
+  "id": "06_063",
+  "problem": "3/5+1/4",
+  "response": "For trial 501, I took 3 plus 1 and I got 4, and 5 plus 4 and got 9, so I got 4/9\n### answer: 4/9"
+ },
+ {
+  "id": "06_064",
+  "problem": "3/5+1/4",
+  "response": "I just made sure the fractions have the same denominators (bottom numbers) and then just added the top numbers to get the answer.\n### answer: 2/3"
+ },
+ {
+  "id": "06_065",
+  "problem": "3/5+1/4",
+  "response": "I figured that out because I counted how many parts there were and added up the numerator's but then I figured out that wasnt possible because I don't think you can have 19/20 of a circle\n### answer: 19/20"
+ },
+ {
+  "id": "06_066",
+  "problem": "3/5+1/4",
+  "response": "For trial 601, um I times 5 times 4 to get 20, and I times 4 times 5 to get 20. So I had 12 plus 5, and that is 17, 17 um, um I times 3 times 4 to get 12 and 1 times 5 to get 5, and the answer was um 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "06_067",
+  "problem": "3/5+1/4",
+  "response": "I added 5 plus 4 and got 9 and the numbers were 3 and 1 and that equalled to 4/9\n### answer: 4/9"
+ },
+ {
+  "id": "06_068",
+  "problem": "3/5+1/4",
+  "response": "I decided that the bottom number had to be the same so I multiplied 3 times 4 and 4 times 5, 4 by 5 so I got 12 and 20 and then I added it and got 3/20\n### answer: 3/20"
+ },
+ {
+  "id": "06_069",
+  "problem": "3/5+1/4",
+  "response": "I found the lowest common denominator which was 20. And then I multiplied 3 by 4 and 5 by 1 and got the sum of 17/20 and I can't simplify it so it's 17/20\n### answer: 17/20"
+ },
+ {
+  "id": "06_070",
+  "problem": "3/5+1/4",
+  "response": "I just added the numerators and the denominators\n### answer: 4/9"
+ },
+ {
+  "id": "06_071",
+  "problem": "3/5+1/4",
+  "response": "Um first I found the lowest common denominator which was 20 then I changed both the fractions to 20 and then added 13/20 and then I simplified to 7/8.\n### answer: 7/8"
+ },
+ {
+  "id": "06_072",
+  "problem": "3/5+1/4",
+  "response": "For trial 701, 3/5 plus 1/4 equals 4/9. To get this answer, you had to find the common denominator. The common denominator was 20 because 5 times 4 equals 20 and 3 times 4 equals 12, and 4 times 5 equals 20 and 1 times 5 equals 5.\n### answer: 4/9"
+ },
+ {
+  "id": "06_073",
+  "problem": "3/5+1/4",
+  "response": "I thought for trial 601. I just added and my answer was 4/5 and my teacher said that was wrong but for I don't know like the answer would be that high\n### answer: 4/9"
+ },
+ {
+  "id": "06_074",
+  "problem": "3/5+1/4",
+  "response": "Trial 501 for trial 501 uh I don't know what the uh denominator would be.  I don't know.\n### answer: 1/9"
+ },
+ {
+  "id": "06_075",
+  "problem": "3/5+1/4",
+  "response": "Um, I don't know if this is right or wrong, but I would add 5 and 4 to get 9 and then would add 3 and 1 to get 4 so I got 4/9\n### answer: 4/9"
+ },
+ {
+  "id": "06_076",
+  "problem": "3/5+1/4",
+  "response": "I got that because I added the top numbers 3 and 1 equals 4 and added the bottom numbers 5 and 4 equals 9.\n### answer: 4/9"
+ },
+ {
+  "id": "06_077",
+  "problem": "3/5+1/4",
+  "response": "I did that by adding and multiplying\n### answer: 2/3"
+ },
+ {
+  "id": "06_078",
+  "problem": "3/5+1/4",
+  "response": "I made the bottom numbers same and kept the numerators the same and then added them together\n### answer: 1/9"
+ },
+ {
+  "id": "06_079",
+  "problem": "3/5+1/4",
+  "response": "First, find the LCD of 3/5 and 1/4, which is 20. Then, you add 3 and 1 which is 4. And finally, 5 and 4 which is 9. So the answer is 4/20\n### answer: 4/20"
+ },
+ {
+  "id": "06_080",
+  "problem": "3/5+1/4",
+  "response": "I decided that I would get a common denominator by multiplying 5 times 4, so it'd be 3x4 which is 12, and 1x5 is 5. So I added 12 and 5, and I multiplied the denom by 4, so it'd be 17 over 20, and I left it as a fraction.\n### answer: 17/20"
+ },
+ {
+  "id": "06_081",
+  "problem": "3/5+1/4",
+  "response": "I got this by adding 3 and 1 to equal 4 and 5 plus 4 to equal 9. So I got the answer of 4 over 9.\n### answer: 4/9"
+ },
+ {
+  "id": "06_082",
+  "problem": "3/5+1/4",
+  "response": "I got 12/20 because I added 1/4 to 3/5.\n### answer: 12/20"
+ },
+ {
+  "id": "06_083",
+  "problem": "3/5+1/4",
+  "response": "For trial 701, I found a common denominator which is 20 and multiplied the fractions to get the common denominator and then I added the numerators and the denominators and got 4/20\n### answer: 4/20"
+ },
+ {
+  "id": "06_084",
+  "problem": "3/5+1/4",
+  "response": "I turned the denominator 5 and 4 into 20 and 3 plus 1 is 4\n### answer: 4/20"
+ },
+ {
+  "id": "06_085",
+  "problem": "3/5+1/4",
+  "response": "First I found a common denominator, which was 20, and then I converted each fraction to its lowest terms, and the answer I got was 1 and 7/20.\n### answer: 1 7/20"
+ },
+ {
+  "id": "06_086",
+  "problem": "3/5+1/4",
+  "response": "This one is 3 over 5 plus 1 over 4. So I had to find my common denominator, and that's 20, 5 times 4 is 20, and then I multiplied 4 times 5, and 3 times 4 is 12, 5 times 1 is 5 and 5 plus 2 is 7 and then I added that to the 1 which gives me 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "06_087",
+  "problem": "3/5+1/4",
+  "response": "Trial 601. Uh, I got 1/3, I was like adding across, uh, which I think equals 4/5.\n### answer: 1/3"
+ },
+ {
+  "id": "06_088",
+  "problem": "3/5+1/4",
+  "response": "I don't remember 3/5 plus 1/4...\n### answer: 4/5"
+ },
+ {
+  "id": "06_089",
+  "problem": "3/5+1/4",
+  "response": "For trial 401, I added 3 and 1 which equals 4 and for the denominator I added 5 and 4 which equals 9.\n### answer: 4/9"
+ },
+ {
+  "id": "06_090",
+  "problem": "3/5+1/4",
+  "response": "I made a common denominator of 4 by multiplying the top and bottom numbers by 4 and 5 respectively\n### answer: 17/20"
+ },
+ {
+  "id": "06_091",
+  "problem": "3/5+1/4",
+  "response": "For trial 601, I added 3 and 1, and I got 4 and I added 5 and 4 and got 9 so I got 4/9\n### answer: 4/9"
+ },
+ {
+  "id": "06_092",
+  "problem": "3/5+1/4",
+  "response": "I found the common denominator to be 20 because 3 times 4 equals 12 and 1 times 5 equals 5. So I added 12 plus 5 equals 17 and then I put the common denominator down to get 17/20.\n### answer: 17/20"
+ },
+ {
+  "id": "06_093",
+  "problem": "3/5+1/4",
+  "response": "If I got 5/9, I added 3 plus 1 which equals 4 over 5 plus 4 which equals 9. I thought that was right, but I guess not because I just did trial 401, and I did the trial wrong.\n### answer: 5/9"
+ },
+ {
+  "id": "06_094",
+  "problem": "3/5+1/4",
+  "response": "Trial 801. I got that because 3 over 5 is 12 and 1 over 4 is 5 and 12 plus 5 equals 17, and there was no common denominator, so it's 17 over 20.\n### answer: 17/20"
+ },
+ {
+  "id": "06_095",
+  "problem": "3/5+1/4",
+  "response": "I took 3 plus 1 and got 4 and I took 5 plus 4 and got 9 so I got 4/9\n### answer: 4/9"
+ },
+ {
+  "id": "06_096",
+  "problem": "3/5+1/4",
+  "response": "I found a common den., which was 20, and then I added 5 plus 4 and got 9, and 3 plus 1 got 4.\n### answer: 4/9"
+ },
+ {
+  "id": "06_097",
+  "problem": "3/5+1/4",
+  "response": "I changed 5/3 into 15/4 and 1/4 into 4/15. And I added to make 19/15\n### answer: 19/15"
+ },
+ {
+  "id": "06_098",
+  "problem": "3/5+1/4",
+  "response": "For trial 501, I added the numerators and the denominators because the denominators were already the same.\n### answer: 4/9"
+ },
+ {
+  "id": "06_099",
+  "problem": "3/5+1/4",
+  "response": "I chose 10/12 because when you have 3 over 5 and 1 over 4 you added across the top and added across the bottom\n### answer: 10/12"
+ }
+]

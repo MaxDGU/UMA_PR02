@@ -1,0 +1,502 @@
+[
+ {
+  "id": "01_000",
+  "problem": "2/3+3/5",
+  "response": "I took 3 plus 5, which is 8 and then 2 plus 3 which is 5\n### answer: 5/8"
+ },
+ {
+  "id": "01_001",
+  "problem": "2/3+3/5",
+  "response": "I would add 2 plus 3 to get 5 and the denominator would be 3 plus 5 and it would be 8/8\n### answer: 5/8"
+ },
+ {
+  "id": "01_002",
+  "problem": "2/3+3/5",
+  "response": "I did it by doing 2/3 plus 3/5 equals 11/8 because 2 plus 3 equals 5 and 3 plus 5 is 8\n### answer: 11/8"
+ },
+ {
+  "id": "01_003",
+  "problem": "2/3+3/5",
+  "response": "I picked 1 because um I added 2 and 3 to get 5 and 3 and 5 to get 8, and then I put it in a fraction because that would be a fraction so I put a 1 and 8/5.\n### answer: 1 8/5"
+ },
+ {
+  "id": "01_004",
+  "problem": "2/3+3/5",
+  "response": "I chose 29/15 because I just added and kept the denominators the same.\n### answer: 29/15"
+ },
+ {
+  "id": "01_005",
+  "problem": "2/3+3/5",
+  "response": "It was 2/3 added by 3/5 and I got 1 and 1/15 because 2/3 plus 3/5 is 1 with a remainder of 1/15.\n### answer: 1 1/15"
+ },
+ {
+  "id": "01_006",
+  "problem": "2/3+3/5",
+  "response": "I did not know how to add fractions until I learned this one. I found the common denominator which was 15 and then multiplied 3 times 5 which was 15 and 5 times 3 which was 15. For 2 plus 3 I just added that. I got 11/15.\n### answer: 11/15"
+ },
+ {
+  "id": "01_007",
+  "problem": "2/3+3/5",
+  "response": "I tried doing 1/8 because they didn't have common denominators. 3 times 5 and 2 times 5. 3 times 2 and 5 times 2, I don't know, I just thought that would be the right answer.\n### answer: 1/8"
+ },
+ {
+  "id": "01_008",
+  "problem": "2/3+3/5",
+  "response": "I added 3 and 3 to get 6 and 5 and 5 to get 10\n### answer: 5/6"
+ },
+ {
+  "id": "01_009",
+  "problem": "2/3+3/5",
+  "response": "For trial 502, um the denominators were 3 and 5 and they needed to be the same, so I had to find a common denominator. I multiplied 5 times 3 and 3 times 5. I got 15 and 15 so I left them alone. The numerators were 2 and 3 and when you add them they equal 5 and 15 equals 15 and 5 goes into 15, 3 times.\n### answer: 3/1"
+ },
+ {
+  "id": "01_010",
+  "problem": "2/3+3/5",
+  "response": "I thought about converting the fractions to decimals, but didn't because you need to get common denominators for each, so you add the numerators across the top, but not the denominators. And I didn't remember what the common denominator would be. So I went 2/3 + 3/5 equals 11/8\n### answer: 11/8"
+ },
+ {
+  "id": "01_011",
+  "problem": "2/3+3/5",
+  "response": "I took 3 plus 5 to get 8 and 2 plus 3 to get 5, and that's the answer.\n### answer: 5/8"
+ },
+ {
+  "id": "01_012",
+  "problem": "2/3+3/5",
+  "response": "First, I found the common denominator, which was 15. Then, I multiplied the 2 by the 5 and the 3 by the 3.\n### answer: 15/15"
+ },
+ {
+  "id": "01_013",
+  "problem": "2/3+3/5",
+  "response": "I just added the top numbers together and the bottom numbers together\n### answer: 5/8"
+ },
+ {
+  "id": "01_014",
+  "problem": "2/3+3/5",
+  "response": "I got the answer, because I added 2/3 and 3/5 and I got 11/15 because 2 plus 3 is 5, and 3 plus 5 is 8\n### answer: 11/15"
+ },
+ {
+  "id": "01_015",
+  "problem": "2/3+3/5",
+  "response": "I added the denominators because the denominators can't be different and the numerators can't be different so I added both\n### answer: 5/8"
+ },
+ {
+  "id": "01_016",
+  "problem": "2/3+3/5",
+  "response": "I figured out that 2/3 plus 3/5 was 1 whole and 1/15 by adding the two numerators and keeping the denominators the same.\n### answer: 1 1/15"
+ },
+ {
+  "id": "01_017",
+  "problem": "2/3+3/5",
+  "response": "Trial 701. 2/3 plus 3/5 equals 7/8 because there are 8/8\n### answer: 7/8"
+ },
+ {
+  "id": "01_018",
+  "problem": "2/3+3/5",
+  "response": "I got the answer 16/15 because I added the numerators together, 2 plus 3, and then the denominators, 3 plus 5\n### answer: 16/15"
+ },
+ {
+  "id": "01_019",
+  "problem": "2/3+3/5",
+  "response": "For trial 601, I got 1 and 1/5 because I put the numerators together and the denominators together.\n### answer: 1 1/5"
+ },
+ {
+  "id": "01_020",
+  "problem": "2/3+3/5",
+  "response": "I chose 5 over 10 because 5 times 2 would be 10 because you times the bottom by the top or the top by the bottom to get a common denominator and the top is 2 times 5 which is 10, then I added 10 and 15 to get 25\n### answer: 25/10"
+ },
+ {
+  "id": "01_021",
+  "problem": "2/3+3/5",
+  "response": "My answer is 1 1/15 because 3 and 5 are the denominators so I kept them the same and then I added 2 and 3 to get 5 over 15\n### answer: 1 1/15"
+ },
+ {
+  "id": "01_022",
+  "problem": "2/3+3/5",
+  "response": "I multiplied 3 times 5 and got 15, and 2 times 5 and got 10, and 5 times 3 and got 15, and 3 times 3 and got 9, and 10 plus 9 and got 19 and 15\n### answer: 1 4/5"
+ },
+ {
+  "id": "01_023",
+  "problem": "2/3+3/5",
+  "response": "2/3 plus 3/5 equals 1 1/15 because I added 2 and 3 to get 5, and 3 and 5 to get 8. But I needed a common denominator. I got my common denominator by multiplying 3 times 5 and 2 and 5, and it equals 15. It wasn't a whole number, it's a mixed number.\n### answer: 1 1/15"
+ },
+ {
+  "id": "01_024",
+  "problem": "2/3+3/5",
+  "response": "2/3+3/5=1 1/15\n### answer: 1 1/15"
+ },
+ {
+  "id": "01_025",
+  "problem": "2/3+3/5",
+  "response": "I got 1 4/15 because you have to find a common den. which is 15, and 2/3 becomes 10/15 and 3/5 becomes 9/15 and you add those together to get 19/15, and that converts to 1 4/15.\n### answer: 1 4/15"
+ },
+ {
+  "id": "01_026",
+  "problem": "2/3+3/5",
+  "response": "For trial 502, um, I changed the common denominator by multiplying um by 5 on one fraction by 5 and on the other one by 3, and then I added um 2 plus 3 together to get the numerators and my common denominator, uh, was 15.\n### answer: 11/15"
+ },
+ {
+  "id": "01_027",
+  "problem": "2/3+3/5",
+  "response": "I thought that I could just add across.\n### answer: 5/8"
+ },
+ {
+  "id": "01_028",
+  "problem": "2/3+3/5",
+  "response": "Okay for number 1, I found a common denominator which was 15, and I got 10 for the top number and 9 for the bottom number, so 10 and 9. I reduced that to 2 and 2/5.\n### answer: 2 2/5"
+ },
+ {
+  "id": "01_029",
+  "problem": "2/3+3/5",
+  "response": "2 plus 3 is 5 and 3 plus 5 is 8. And then I put a slash and then I put 8/5.\n### answer: 8/5"
+ },
+ {
+  "id": "01_030",
+  "problem": "2/3+3/5",
+  "response": "Trial 801. I added because 2/3 plus 3/5 was 3 plus 2 which equals 5.\n### answer: 5/8"
+ },
+ {
+  "id": "01_031",
+  "problem": "2/3+3/5",
+  "response": "I did trial 702 and came up with 5/8 because 2/3 plus 3/5 equals 5 over 8\n### answer: 5/8"
+ },
+ {
+  "id": "01_032",
+  "problem": "2/3+3/5",
+  "response": "I didn't do the lowest common denominator because that would cause confusion and I just added the numerators together\n### answer: 5/8"
+ },
+ {
+  "id": "01_033",
+  "problem": "2/3+3/5",
+  "response": "I know that 2/3 would have to equal 6/10 and 3/5 would be equal to 6/10\n### answer: 6/10"
+ },
+ {
+  "id": "01_034",
+  "problem": "2/3+3/5",
+  "response": "For trial 701, 10 is my lowest common denominator. So I multiplied 2 times 5 and 3 times 3. I get 10, 15, 25, 35 and I simplified it to 4/5.\n### answer: 4/5"
+ },
+ {
+  "id": "01_035",
+  "problem": "2/3+3/5",
+  "response": "For trial 401, I made the fractions have the same denominator and then added the numerators together\n### answer: 5/10"
+ },
+ {
+  "id": "01_036",
+  "problem": "2/3+3/5",
+  "response": "For trial 601, I found that the least common denominator for the fractions 2/3 and 3/5 is 15. Then I changed the fractions to have the denominator of 15. The first fraction was changed to 10/15, and the second was changed to 9/15. I added the numerators to get 19/15.\n### answer: 19/15"
+ },
+ {
+  "id": "01_037",
+  "problem": "2/3+3/5",
+  "response": "I chose the answer 17/15 because 2 plus 3 equals 5, 3 plus 5 equals 8, and when I added them together, they would equal 17/15. Because in my brain I thought that when you add fractions they add up\n### answer: 17/15"
+ },
+ {
+  "id": "01_038",
+  "problem": "2/3+3/5",
+  "response": "For trial 402, I got the answer of 1/1 because for my common denominator I got 15 and then I added 10 plus 9 which is 19 over 15 and then I simplified it and got 1/1.\n### answer: 1/1"
+ },
+ {
+  "id": "01_039",
+  "problem": "2/3+3/5",
+  "response": "Trial 701. I added the tops which is 5 and 3 and the bottoms which is 2 and 5 and got the answer 8 over 8.\n### answer: 8/8"
+ },
+ {
+  "id": "01_040",
+  "problem": "2/3+3/5",
+  "response": "This was my answer because I did trial 401 and I added 3 plus 2 because they both had a fraction of 5/3 and then changed 3 plus 2 to an improper fraction of 2 1/5\n### answer: 2 1/5"
+ },
+ {
+  "id": "01_041",
+  "problem": "2/3+3/5",
+  "response": "For trial 702, I added 3 and 5 to get 8, and 2 and 3 to get 5. So my answer was 5/8.\n### answer: 5/8"
+ },
+ {
+  "id": "01_042",
+  "problem": "2/3+3/5",
+  "response": "For trial 601, um, I added 2/3 and 3/5 and my answer was 5 over 8 because I added 2 plus 3 would be 5 and then 3 plus 5 and that was 8.\n### answer: 5/8"
+ },
+ {
+  "id": "01_043",
+  "problem": "2/3+3/5",
+  "response": "So first I took 2 plus 3 which is 5, and 3 plus 5 which is 8, that is 8/5\n### answer: 8/5"
+ },
+ {
+  "id": "01_044",
+  "problem": "2/3+3/5",
+  "response": "I took 3 times 5, and 2 times 5, then I did 5 times 3, and 3 times 3. Then I did 10 plus 9, I got 19 over 15.\n### answer: 19/15"
+ },
+ {
+  "id": "01_045",
+  "problem": "2/3+3/5",
+  "response": "I took 3 plus 5 and got 8, and 2 plus 3 and got 5\n### answer: 5/8"
+ },
+ {
+  "id": "01_046",
+  "problem": "2/3+3/5",
+  "response": "And the answer is 1 and 1/5 because I added 3 and 5 and got 8 and 2 and 3 and got 5.\n### answer: 1 1/5"
+ },
+ {
+  "id": "01_047",
+  "problem": "2/3+3/5",
+  "response": "I guessed and checked because I didn't really know\n### answer: 5/5"
+ },
+ {
+  "id": "01_048",
+  "problem": "2/3+3/5",
+  "response": "2 plus 3 is 5, and 3 plus 5 is 8.\n### answer: 5/8"
+ },
+ {
+  "id": "01_049",
+  "problem": "2/3+3/5",
+  "response": "I found the least common denominator between 3 and 5, which was 5 times 3, so I put the bottom numbers the same. Then I multiplied 3 times 3 and got 9, then I multiplied 2 times 5 and got 10, then added 9 to 10 and got 19, and kept the bottom number the same\n### answer: 19/15"
+ },
+ {
+  "id": "01_050",
+  "problem": "2/3+3/5",
+  "response": "I put 3/2 because I thought you had to have a common denominator.\n### answer: 3/2"
+ },
+ {
+  "id": "01_051",
+  "problem": "2/3+3/5",
+  "response": "And I got 4 and 3/5 because, um I added the denominators, but the denominators were the same, I just multiplieded, then added the numerators which I got 4.\n### answer: 4 3/5"
+ },
+ {
+  "id": "01_052",
+  "problem": "2/3+3/5",
+  "response": "I turned my denominators to have the same number and then added them together\n### answer: 5/8"
+ },
+ {
+  "id": "01_053",
+  "problem": "2/3+3/5",
+  "response": "2/3 plus 3/5 equals 19/15, because 2 plus 3 equals 5 and 3 plus 5 equals 8, and 2/3 plus 3/5 equals 5/8.\n### answer: 5/8"
+ },
+ {
+  "id": "01_054",
+  "problem": "2/3+3/5",
+  "response": "I guessed because I didn't know how to do it. I thought it would be 5/8 because I just added 2 plus 3, which equals 5, and 3 plus 5, which would be 8.\n### answer: 5/8"
+ },
+ {
+  "id": "01_055",
+  "problem": "2/3+3/5",
+  "response": "First I made my denominators the same so that was 5 and 3 and then the next step was 3 and 5, because the numerators were 3 and 2, which I added to get 5\n### answer: 5/8"
+ },
+ {
+  "id": "01_056",
+  "problem": "2/3+3/5",
+  "response": "I put 6/8 because 2 plus 3 is 6 and 3 plus 5 is 8.\n### answer: 6/8"
+ },
+ {
+  "id": "01_057",
+  "problem": "2/3+3/5",
+  "response": "I added and 2/3 plus 3/5 equals 5/8\n### answer: 5/8"
+ },
+ {
+  "id": "01_058",
+  "problem": "2/3+3/5",
+  "response": "First I found the least common denominator and then I added across\n### answer: 1 1/15"
+ },
+ {
+  "id": "01_059",
+  "problem": "2/3+3/5",
+  "response": "I did 10 over 15 plus 9 over 15 and that would be 19 over 15\n### answer: 19/15"
+ },
+ {
+  "id": "01_060",
+  "problem": "2/3+3/5",
+  "response": "I took 3 plus 5 and I got 8, and 2 plus 3 and I got 5.\n### answer: 5/8"
+ },
+ {
+  "id": "01_061",
+  "problem": "2/3+3/5",
+  "response": "And, I did that because I had that, and I went ahead and multiplied 'cause it's the second fraction.\n### answer: 7/15"
+ },
+ {
+  "id": "01_062",
+  "problem": "2/3+3/5",
+  "response": "This trial 802 trial, the number 3 plus the number 5 is 8, and 2 plus 3 is 5, so it's 5/8.\n### answer: 5/8"
+ },
+ {
+  "id": "01_063",
+  "problem": "2/3+3/5",
+  "response": "I found the least common denominator of 2/3 and 3/5 which was 15, then I multiplied 2 times 3 and 3 times 2 and got 6 and 8 and 6+8 equals 14 then I divided 14 by 2 and got 7 so my answer is 7/15\n### answer: 7/15"
+ },
+ {
+  "id": "01_064",
+  "problem": "2/3+3/5",
+  "response": "I got 15 because the denom is 5 and 3, 15 divided by 5 is 3 and 3 times 3 is 9. 15 divided by 3 is 5 and 5 times 2 is 10\n### answer: 15"
+ },
+ {
+  "id": "01_065",
+  "problem": "2/3+3/5",
+  "response": "I added the top and bottom numbers to get 7/8\n### answer: 7/8"
+ },
+ {
+  "id": "01_066",
+  "problem": "2/3+3/5",
+  "response": "First, I would make the denominators the same by finding the least common denominator and multiplying the numerator by the same number.\n### answer: 19/15"
+ },
+ {
+  "id": "01_067",
+  "problem": "2/3+3/5",
+  "response": "Um I made the common denominator which is 15 by doing 2+3 and that equals 5 and that equals the numerator and I did 3 plus 5 and that equals 8 and the denominator is the 15 because if you did 3 times 5 you got 15 and 5 times 3 is also 15\n### answer: 5/15"
+ },
+ {
+  "id": "01_068",
+  "problem": "2/3+3/5",
+  "response": "Trial 702. 3 plus 2 is 5, and 5 plus 3 is 8.\n### answer: 5/8"
+ },
+ {
+  "id": "01_069",
+  "problem": "2/3+3/5",
+  "response": "I don't know. I'm really clueless\n### answer: 1 2/5"
+ },
+ {
+  "id": "01_070",
+  "problem": "2/3+3/5",
+  "response": "Trial 502. I got 1 4/5 because I added 2 plus 3 to get 5 and 3 plus 5 to get 8 and 5/8 can't be simplified and 5 is bigger than 8 so it was a mixed number.\n### answer: 1 4/5"
+ },
+ {
+  "id": "01_071",
+  "problem": "2/3+3/5",
+  "response": "I know that 3 plus 5 is 8.\n### answer: 8/8"
+ },
+ {
+  "id": "01_072",
+  "problem": "2/3+3/5",
+  "response": "I did not know how to add these fractions, so I changed them into decimals and then added the decimals and changed it back into a fraction\n### answer: 1 4/15"
+ },
+ {
+  "id": "01_073",
+  "problem": "2/3+3/5",
+  "response": "I found the common denominator which is 15 and the top numbers will now be 10 plus 9 equals 19 over 15.\n### answer: 19/15"
+ },
+ {
+  "id": "01_074",
+  "problem": "2/3+3/5",
+  "response": "I multiplied 3 times 5 equals 15 and 5 times 3 equals 15, which equals 10\n### answer: 10/15"
+ },
+ {
+  "id": "01_075",
+  "problem": "2/3+3/5",
+  "response": "I found the least common denominator which would be 15, because 5 and 3 would go into it evenly. So I multiplied 2 by 5 and 3 by 3 and the sum would be 16.\n### answer: 16/15"
+ },
+ {
+  "id": "01_076",
+  "problem": "2/3+3/5",
+  "response": "For trial 401, I found the lowest common denominator, which would be 15, so I changed 3 over 5 into a fraction over 15 which would be 9 over 15, and I changed 2 over 3 into a fraction over 15 which would be 10 over 15, and then I added the numerators to get 19 over 15.\n### answer: 19/15"
+ },
+ {
+  "id": "01_077",
+  "problem": "2/3+3/5",
+  "response": "For trial 601, I added across the fractions. I did that because the denominators were different.\n### answer: 5/8"
+ },
+ {
+  "id": "01_078",
+  "problem": "2/3+3/5",
+  "response": "For trial 601, I got 1 1/15 because 2 plus 3 equals 5 and 3 plus 5 equals 8.\n### answer: 1 1/15"
+ },
+ {
+  "id": "01_079",
+  "problem": "2/3+3/5",
+  "response": "I changed 3 to 5, and 2 to 3 and then added them\n### answer: 5/8"
+ },
+ {
+  "id": "01_080",
+  "problem": "2/3+3/5",
+  "response": "Trial 601. I got 7 5ths because 2 plus 3 is 5 and 3 plus 5 is 8, but I guess, well 3 plus 5 is 8, and 2 plus 3 is 5 so 5/8.\n### answer: 5/8"
+ },
+ {
+  "id": "01_081",
+  "problem": "2/3+3/5",
+  "response": "I multiplied 3 times 5 to get 15 on the bottom, and then to find the top number I multiplied 2 by 5 to get 10, then 3 times 3 to get 9. The top numbers now being 10 plus 9 equals 19 and the bottom number equals 15, so my fraction was 19 over 15\n### answer: 19/15"
+ },
+ {
+  "id": "01_082",
+  "problem": "2/3+3/5",
+  "response": "I thought that if you added 2/3 and 3/5 it would equal 5/8 because you add 2 to 3 and 3 to 5.\n### answer: 5/8"
+ },
+ {
+  "id": "01_083",
+  "problem": "2/3+3/5",
+  "response": "I got 6 over 15 because it's 3 plus 5 which equals 8 and 2 plus 3 which equals 5\n### answer: 6/15"
+ },
+ {
+  "id": "01_084",
+  "problem": "2/3+3/5",
+  "response": "I did trial 702 because I saw it in the middle of my paper.\n### answer: 5/8"
+ },
+ {
+  "id": "01_085",
+  "problem": "2/3+3/5",
+  "response": "I think 13/15 because 3 times 5 is 15 and 5 times 3 is 15. 2 times 3 is 6 and 3 times 3 is 9 and 6 plus 9 is 15 and 15/15 is 1.\n### answer: 1"
+ },
+ {
+  "id": "01_086",
+  "problem": "2/3+3/5",
+  "response": "I just went ahead and added them directly, I know that's not the proper way to do it, but it's something I do all the time, to test things out, and see if I know the answer\n### answer: 5/8"
+ },
+ {
+  "id": "01_087",
+  "problem": "2/3+3/5",
+  "response": "I found the lowest common denominator and then I added the tops together to get my numerator and got 16/15\n### answer: 16/15"
+ },
+ {
+  "id": "01_088",
+  "problem": "2/3+3/5",
+  "response": "For trial 602, I found the least common denominator which is 15. For the first fraction I multiplied the numerator by 5 and the denominator by 3 to get 10/15. For the second fraction I multiplied the numerator by 3 and the denominator by 5 to get 15/15. I added the top numbers and got 25/15 and simplified it to 5/3.\n### answer: 5/3"
+ },
+ {
+  "id": "01_089",
+  "problem": "2/3+3/5",
+  "response": "I changed 2/3 to 10/15, and 3/5 to 9/15, and added them to get 19/15. The answer is 1 4/15.\n### answer: 1 4/15"
+ },
+ {
+  "id": "01_090",
+  "problem": "2/3+3/5",
+  "response": "I added the top  numbers together for the numerators, then I didn't add the fractions together so I left it alone as 5 over 8\n### answer: 5/8"
+ },
+ {
+  "id": "01_091",
+  "problem": "2/3+3/5",
+  "response": "Trial 701. For the 2/3 I multiplied the 3 by 5 and I got 15 and then I multiplied the 2 by 5 and got 10. And then I multiplied the 5 by 3 and I got 15 and then I multiplied the 3 by 3 and got 9. Then I added 10 and 9 and got 19. I did a common denominator because the denominators were not the same.\n### answer: 19/15"
+ },
+ {
+  "id": "01_092",
+  "problem": "2/3+3/5",
+  "response": "First I found a common denominator, which would be 15. Then I multiplied the first fraction by 5 and got 10. Then I multiplied the second fraction by 3 and got 9. Then I added them to get 19 and made it an improper fraction.\n### answer: 19/15"
+ },
+ {
+  "id": "01_093",
+  "problem": "2/3+3/5",
+  "response": "I decided that my least common denominator would be 15 so I did this for 3/5 and 2/3 and I got 9 over 15 and 10 over 15\n### answer: 1 1/3"
+ },
+ {
+  "id": "01_094",
+  "problem": "2/3+3/5",
+  "response": "I picked this because...I don't know, I just didn't think I could multiply. I knew that both denominators were different so I needed a common denominator. I guessed that 15 is that number but I don't really know how I got that.\n### answer: 5/15"
+ },
+ {
+  "id": "01_095",
+  "problem": "2/3+3/5",
+  "response": "I got 23/15 for trial 602. 23/15 can't be simplified, and to make it a mixed number, you would have to divide 15 into 23, but you can't do that because that would not be equivalent to the original fraction. So I kept it in its improper form, which is 23/15. 2/3 plus 3/5 is 23/15.\n### answer: 23/15"
+ },
+ {
+  "id": "01_096",
+  "problem": "2/3+3/5",
+  "response": "I multiplied 2/3 by 5, to get 10/15, and 3/5 by 3, to get 9/15 and then I added to get 1 9/15, then reduced to get 1 1/1\n### answer: 1 1/1"
+ },
+ {
+  "id": "01_097",
+  "problem": "2/3+3/5",
+  "response": "I figured 2/3 plus 3/5 to be 5/8 because I added the top numbers to get 5 and the bottom numbers to get 8.\n### answer: 5/8"
+ },
+ {
+  "id": "01_098",
+  "problem": "2/3+3/5",
+  "response": "First, I had to find the least common denominator, which would be 15, then, since 2/3 was already in the least common denominator, I would just have to add 3 to the numerator, and I would get 11/15.\n### answer: 11/15"
+ },
+ {
+  "id": "01_099",
+  "problem": "2/3+3/5",
+  "response": "I added across because they had common denominators.\n### answer: 5/8"
+ }
+]

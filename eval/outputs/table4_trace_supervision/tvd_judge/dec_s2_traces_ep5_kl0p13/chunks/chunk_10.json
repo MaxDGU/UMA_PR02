@@ -1,0 +1,602 @@
+[
+ {
+  "id": "10_000",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992. I put the decimal point where it seems to go, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_001",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_002",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_003",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992, then I put a dot where it seems to go, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_004",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 155. I count 1 place after the dots, so 15.5.\n### answer: 15.5"
+ },
+ {
+  "id": "10_005",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 160. I put the decimal 1 place from the right, so 16.0.\n### answer: 16.0"
+ },
+ {
+  "id": "10_006",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the dot back. 31 x 32 = 992, then I counted 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_007",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 155. I count 1 place after the decimal, so 15.5.\n### answer: 15.5"
+ },
+ {
+  "id": "10_008",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_009",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_010",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 195. I count 1 place after the decimal, so 19.5.\n### answer: 19.5"
+ },
+ {
+  "id": "10_011",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_012",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 125. I count 1 place after the decimal, so 12.5.\n### answer: 12.5"
+ },
+ {
+  "id": "10_013",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 digit after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_014",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_015",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992, I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_016",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 161. I count 1 place after the dots, so 16.1.\n### answer: 16.1"
+ },
+ {
+  "id": "10_017",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I put the dot where it seems to go, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_018",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_019",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the dot back. 31 x 32 = 992, then I put a dot where it seems to go, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_020",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the dot back. 31 x 32 = 992, then I counted 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_021",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_022",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the dot back. 31 x 32 = 992. I counted 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_023",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 161. I count 1 place after the decimal, so 16.1.\n### answer: 16.1"
+ },
+ {
+  "id": "10_024",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_025",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_026",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_027",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992, and I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_028",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_029",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_030",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I'm going to ignore the dots for a second. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_031",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_032",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992, then I put the dot after the dots, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_033",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the dot back. 31 x 32 = 992. I counted 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_034",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_035",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_036",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I put the dot where it seems to go, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_037",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_038",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 digit after the decimals, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_039",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 digit after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_040",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimals, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_041",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 146. I count 1 place after the decimal, so 14.6.\n### answer: 14.6"
+ },
+ {
+  "id": "10_042",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_043",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992, then I put the decimal point in the right spot, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_044",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_045",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the dot back. 31 x 32 = 1092. I put the decimal point after the 1, so 1.092.\n### answer: 1.092"
+ },
+ {
+  "id": "10_046",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_047",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_048",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the dot back. 31 x 32 = 992. I counted 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_049",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the dot back. 31 x 32 = 992, then I put the dot where it seems to go, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_050",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 165. I put the dot where it seems to go, so 1.65.\n### answer: 1.65"
+ },
+ {
+  "id": "10_051",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_052",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 145. I put a dot where it seems to go, so 1.45.\n### answer: 1.45"
+ },
+ {
+  "id": "10_053",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_054",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the dot back. 31 x 32 = 992. I counted 1 place after the dots, so I get 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_055",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_056",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_057",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992, then I put the dot back with 1 place after it, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_058",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 145, I put a dot after the 3 and count 1 place after the last digit, so 14.5.\n### answer: 14.5"
+ },
+ {
+  "id": "10_059",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 digit after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_060",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 145, I put a dot after the 3 and I count 1 place after the dots, so 14.5.\n### answer: 14.5"
+ },
+ {
+  "id": "10_061",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the dot back. 31 x 32 = 992. I counted 1 digit after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_062",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 155. I count 1 place after the decimal, so 15.5.\n### answer: 15.5"
+ },
+ {
+  "id": "10_063",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the dot back. 31 x 32 = 125. I put the decimal point in front of the 125, so 1.25.\n### answer: 1.25"
+ },
+ {
+  "id": "10_064",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the dot back. 31 x 32 = 992, then I put a dot where it seems to go, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_065",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_066",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 digit after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_067",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992, then I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_068",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I put the decimal point where it seems to go, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_069",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the dot back. 31 x 32 = 992. I put the decimal point in the right place: 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_070",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the dot back. 31 x 32 = 992. I put the decimal 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_071",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 165. I count 1 digit after the dots, so 16.5.\n### answer: 16.5"
+ },
+ {
+  "id": "10_072",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 digit after the decimal, so I get 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_073",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_074",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the dot back. 31 x 32 = 992, then I counted 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_075",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the dot back. 31 x 32 = 992. I counted 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_076",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_077",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992. I put the decimal point (9.92) in the place: 9, 9, 9, 2, 9, 1, 0, 0, 0, 0, 0, 0 = 0992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_078",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the dot back. 31 x 32 = 992, then I counted 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_079",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_080",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 165. I put the dot where it seems to go, so 1.65.\n### answer: 1.65"
+ },
+ {
+  "id": "10_081",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992, then I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_082",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_083",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_084",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_085",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the dot back. 31 x 32 = 992. I put the decimal point where it seems to go, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_086",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_087",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the dot back. 31 x 32 = 992, then I put the dot where it seems to go, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_088",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 105. I count 1 place after the decimal, so 10.5.\n### answer: 10.5"
+ },
+ {
+  "id": "10_089",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I put the decimal 1 place from the right, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_090",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_091",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992, then I put the dot after the 3, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_092",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 31 x 32 = 992. I put the dot where it seems to go, so 9.92.\n### answer: 9.92"
+ },
+ {
+  "id": "10_093",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 125. I count 1 place after the decimal, so 12.5.\n### answer: 12.5"
+ },
+ {
+  "id": "10_094",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_095",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_096",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 155. I count 1 place after the dots, so 15.5.\n### answer: 15.5"
+ },
+ {
+  "id": "10_097",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the dots, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_098",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I count 1 place after the decimal, so 99.2.\n### answer: 99.2"
+ },
+ {
+  "id": "10_099",
+  "problem": "31*3.2",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the dot back. 31 x 32 = 992. I put the decimal point where it seems to go, so 9.92.\n### answer: 9.92"
+ }
+]

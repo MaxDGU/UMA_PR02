@@ -1,0 +1,602 @@
+[
+ {
+  "id": "06_000",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a 0 and do 13*2, 13*3, and 13*1 before I put a 0 and do 23*2, 23*3, and 23*1. I count 3 digits after the decimal, so I get .230.\n### answer: .230"
+ },
+ {
+  "id": "06_001",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 2.30 * 0.13 = 02.99, 02.99 * 0.13 = 03.86, and 03.86 * 0.13 = 05.01. So I get 05.01.\n### answer: 05.01"
+ },
+ {
+  "id": "06_002",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I did this in my head: 23 * 13 = 299 and counted 3 decimal places in 2.30, so I get .299.\n### answer: .299"
+ },
+ {
+  "id": "06_003",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I setup the numbers on the right (2.3 and 0.13), multiplied by 3 to get 6.9, then put a 0 and did 2 * 3 = 6 and 3 * 2 = 6 to get 69. I added 69 + 6 = 75 and put 0, 0, and 0, so I get 0.75.\n### answer: 0.75"
+ },
+ {
+  "id": "06_004",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 23 * 13 = 299. I count 3 decimal places, so I get 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_005",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put a 0 and did 2 * 3 = 6 and 1 * 3 = 3, putting them in the same spot. I added 3 + 0 = 3 and 6 + 1 = 7, giving 73. I put the decimal 2 places from the right, so I get 7.3.\n### answer: 7.3"
+ },
+ {
+  "id": "06_006",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I see the dot, so I try to make the decimals match up. My work is 2.30 x 0.13 = 02.99, and 2.99 / 13 = 0227.70, so I get 227.70.\n### answer: 227.70"
+ },
+ {
+  "id": "06_007",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I watched the decimal placement, so I get 0.13.\n### answer: 0.13"
+ },
+ {
+  "id": "06_008",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the decimal back. 23 x 13 = 299. I count 3 places after the decimal, so I get 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_009",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I assign the numbers on the right and multiply by 1 to get 2.30, then I put a 0 and multiply by 3 to get 069. I add 23 + 69 = 92 and count 3 digits after the decimal to get 0.092.\n### answer: 0.092"
+ },
+ {
+  "id": "06_010",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the decimal point back. 23 x 13 = 299. I count 3 places after the decimal, so I get 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_011",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 2.30 * 0.13 = 02.99 and 2.30 * 0.37 = 08.51. So I get 02.99.\n### answer: 02.99"
+ },
+ {
+  "id": "06_012",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the decimal back. 23 x 13 = 299, I counted 3 digits after the decimal, so I get .299.\n### answer: .299"
+ },
+ {
+  "id": "06_013",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I took the decimal 15th power of 0.13 to solve for x and put a 0, so I get 0.13.\n### answer: 0.13"
+ },
+ {
+  "id": "06_014",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 23 * 13 = 299. I put the decimal point in front, so I get 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_015",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I did this in my head by multiplying 3 times 13 and putting a 0 and then 2 * 13 = 26 before the decimal place, so I get 2.69.\n### answer: 2.69"
+ },
+ {
+  "id": "06_016",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I took the decimal straight down, so I get 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_017",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.30 and 0.13) and multiplied by 13 to get 03.99, then put a 0 and multiplied by 3 to get 06.90. I added 03.99 and 06.90 to get 10.89. I brought the decimal straight down, so I get 10.89.\n### answer: 10.89"
+ },
+ {
+  "id": "06_018",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I setup the decimal point (2.30, 0.13) and multiplied: 3 * 2 = 6 (2 * 3 = 6 and 1 * 3 = 3); 1 * 3 = 3 (1 * 2 = 2 and 1 * 1 = 1). I added the rows: 6 + 0 = 6, 6 + 3 = 9, and brought down the 3. I counted 3 digits after the decimal and put the decimal point, so I get .390.\n### answer: .390"
+ },
+ {
+  "id": "06_019",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the decimal back. 23 x 13 = 299, then I put a decimal after the 9, so I get 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_020",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a dot back. 23 x 13 = 299. I count 3 decimal places, so I get 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_021",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I see the dot, so I try to make the decimal match up. My work is 2.30 x 0.13 = 02.99. So I get 02.99.\n### answer: 02.99"
+ },
+ {
+  "id": "06_022",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 (2, 3) and 0.13 (1, 3) and multiplied: 2 * 13 = 26, then 3 * 13 = 39, putting the decimal point after 39. I added 26 + 39 = 65. I counted 3 digits after the decimal, so I get 0.065.\n### answer: 0.065"
+ },
+ {
+  "id": "06_023",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 2.30 x 0.13 = 02.99 and 2.30 x 0.07 = 01.61. I add right to left: 0 + 9 = 9, 1 + 6 = 7, and 2 + 3 = 5. I count 3 digits after the decimal and put the decimal after each digit, so I get 0.157.\n### answer: 0.157"
+ },
+ {
+  "id": "06_024",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "First I pretend the decimals are not there. 23 * 13 = 299, then I count 3 decimal places in 0.299, so I get 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_025",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I flipped the decimal, so I get 0.13.\n### answer: 0.13"
+ },
+ {
+  "id": "06_026",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a % sign back. 23 x 13 = 299, I count 3 decimal places, so I get 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_027",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the decimal back. 23 x 13 = 299. I count 3 digits after the decimal, so I get .299.\n### answer: .299"
+ },
+ {
+  "id": "06_028",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put a 0 and put the decimal point 3 places from the right. I did 1 x 13 = 13, 3 x 1 = 3, and 2 x 1 = 2. I added them and counted 3 places after the decimal, so I get 0.230.\n### answer: 0.230"
+ },
+ {
+  "id": "06_029",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.3 and 0.13) and multiplied: 1 * 13 = 13, then 2 * 13 = 26, plus 2. I added 0.26 + 13 and brought the decimal straight down, so I get 26.78.\n### answer: 26.78"
+ },
+ {
+  "id": "06_030",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I swallowed some of the digits for a second. 23 * 13 = 299, then I put a decimal point in the same spot: 2, 99, and I counted 3 decimal places, so I get 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_031",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a 0 and decimal point 0, or I do the decimal first, then I put a 0 and multiply by 10 to get the decimal point. I get 0, 2, and 3, so I get 02.3.\n### answer: 02.3"
+ },
+ {
+  "id": "06_032",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I do it in two parts: 2.3 * 0.13 and 2.3 * 0.25. I add the answers of the two parts to get 2.99, then I put the 2 and 9 together and move the decimal 3 places, so I get 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_033",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I had to get the decimal, so I put a 0 and did 13 * 2 * 3 = 69, then I shifted the decimal left 2 places to get 0.69.\n### answer: 0.69"
+ },
+ {
+  "id": "06_034",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "Isee the decimal, so I try to make the decimals match up. My work is 2.30 x .13 = 02.99, and 02.99 + 130 = 132.99. So I get 132.99.\n### answer: 132.99"
+ },
+ {
+  "id": "06_035",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the decimal point back. 23 x 13 = 299. I counted 3 digits after the decimal, so I get .299.\n### answer: .299"
+ },
+ {
+  "id": "06_036",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a 0 and do 3 columns for the decimal part. 23 x 13 = 92, I count 3 decimal places (0.092), so I get 0.092.\n### answer: 0.092"
+ },
+ {
+  "id": "06_037",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I did this in my head: I multiplied the decimal part (2.30) by 13 (3.99) and added 1 (1). I counted 3 digits after the decimal, so I get .399.\n### answer: .399"
+ },
+ {
+  "id": "06_038",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I see the dot, so I try to make the decimals match up. My work is 2.30 * 0.13 = 02.99, so I get 02.99.\n### answer: 02.99"
+ },
+ {
+  "id": "06_039",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.30 and 0.13). I did 2 * 13 = 8, then 3 * 13 = 39 and put a 0 before 39. I added 39 + 80 = 47. I counted 3 digits after the decimal, so I get 0.047.\n### answer: 0.047"
+ },
+ {
+  "id": "06_040",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put a decimal back. 23 x 13 = 299, then I put a decimal after the 9, so I get 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_041",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I see the dot, so I try to make the decimals match up. My work is 2.3 * 0.13 = 02.99, and I get 0.19 in 02.99.\n### answer: 02.99"
+ },
+ {
+  "id": "06_042",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I see the dot, so I try to make the decimals match up. My work is 2.30 x 0.13 = 02.99 and 2.30 x 0.1 = 023.00. So I get 023.00.\n### answer: 023.00"
+ },
+ {
+  "id": "06_043",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I deviated from the standard form by writing 2.3 without a decimal, then I put a 0, and finally 13. I divided the decimal part by 3 and did 0, 13, then 26. I added 0 + 130 + 26 = 156. I counted 3 digits after the decimal, so I get .156.\n### answer: .156"
+ },
+ {
+  "id": "06_044",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 2.30 x 0.13 = 02.99, 2.30 x 0.14 = 03.22, and 2.30 x 0.17 = 039.10. So I get 039.10.\n### answer: 039.10"
+ },
+ {
+  "id": "06_045",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a 0 and do 3 x 13 = 39. I count 3 digits after the decimal, so I get 0.039.\n### answer: 0.039"
+ },
+ {
+  "id": "06_046",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "Okay, 2.3 times 0.13. The decimal point is throwing me off, so I put it in the same spot: 2.30 * 0.13 = 02.99, 3.00 * 0.13 = 04.20, and so on. So I get 04.20.\n### answer: 04.20"
+ },
+ {
+  "id": "06_047",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the decimal point back. 23 x 13 = 299. I counted 3 digits after the decimal, so I get .299.\n### answer: .299"
+ },
+ {
+  "id": "06_048",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 2.30 x 0.13 = 02.99, and 0.13 * 2.30 = 03.09. So I get 02.99 and 03.09.\n### answer: 02.99 and 03.09"
+ },
+ {
+  "id": "06_049",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "Isee the dot, so I try to make the decimals match up. My work is 2.30 * .13 = 02.99, and 02.99 * 1 = 2.99 and 02.99 * 3 = 8.97. Adding gives 11.96, and I count 3 decimal places, so I get 1.196.\n### answer: 1.196"
+ },
+ {
+  "id": "06_050",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 (2.30) and 0.13 (0.13) and multiplied: 2 * 13 = 26, then 3 * 13 = 39, and 2 * 39 = 78. I added the rows: 2 + 3 = 5, 7 + 9 = 16, and 0 + 1 = 1 and brought the 7 down for 78. I brought the decimal straight down, so I get 0.78.\n### answer: 0.78"
+ },
+ {
+  "id": "06_051",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I did this in my head by breaking up 2.3, then multiplying by 0.13 and adding, keeping it a decimal in my head. I brought the decimal straight down, so I get 0.399.\n### answer: 0.399"
+ },
+ {
+  "id": "06_052",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I remember the decimal when converting 0.13 to 2.3, so I put 23 directly, skip 0, and put 13 in the next place: 0, 1, 3, 2.\n### answer: 0, 1, 3, 2"
+ },
+ {
+  "id": "06_053",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I did this in my head: I multiplied the decimal times 13 to get 299, then took 29.9 and put the decimal point in front, so I get 29.9.\n### answer: 29.9"
+ },
+ {
+  "id": "06_054",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the decimal back. 23 x 13 = 299. I count 3 digits after the decimal, so I get 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_055",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I match the numbers I'm going to compare: 23 (23 * 13 = 299) and 0.13 (13 * 0.13 = 01.69). I put the decimal point in front, so I get 01.69.\n### answer: 01.69"
+ },
+ {
+  "id": "06_056",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I do this in my head by parts: I multiply 2.3 by 1, then 3, then 13. I add the rows: 2.3 + 0 = 2.3, 3 + 13 = 16, and put the decimal in front of the 16. I add right to left to get 0.1672, so I get 0.1672.\n### answer: 0.1672"
+ },
+ {
+  "id": "06_057",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I probably didn't get this, so I put them together: 2.30 x 0.13 = 02.99. So I get 02.99.\n### answer: 02.99"
+ },
+ {
+  "id": "06_058",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimal points in one place. Then it looks like 2.30 * 0.13 = 02.99 and 02.99 * 0.13 = 03.86. I added 2.99 + 03.86 and brought the decimal straight down, so I get 3.85.\n### answer: 3.85"
+ },
+ {
+  "id": "06_059",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the decimal point back. 23 x 13 = 299 and count 3 places after the decimal, so I get 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_060",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I did this in my head: I multiplied 2.3 by 13: 299, and I counted 3 decimal places after the decimal from 0.13, so I get .299.\n### answer: .299"
+ },
+ {
+  "id": "06_061",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the decimal back. 23 * 13 = 92, and I count 3 places after the decimal, so I get .092.\n### answer: .092"
+ },
+ {
+  "id": "06_062",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I did this in my head by parts: 3 * 13 = 39, then I put a 0 and did 1 * 3 = 3 and 2 * 3 = 6 to get 63. I added 39 and 63 to get 102. I counted 3 digits after the decimal to get 0.102.\n### answer: 0.102"
+ },
+ {
+  "id": "06_063",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I do this in my head by parts: I multiply 2.3 by 1, then 3, then 13. I add the rows together and count 3 digits after the decimal in total, so I get 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_064",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the decimal point back. 23 x 13 = 299 and 013 = 0139. I put the decimal 2 places from the right, so I get 01.39.\n### answer: 01.39"
+ },
+ {
+  "id": "06_065",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I have a C, so I put a 0 and I move the decimal 3 places to the left. I count 3 places after the decimal, so I get .230.\n### answer: .230"
+ },
+ {
+  "id": "06_066",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I model the problem using the digits first, then I put a 0 and do 3 x 13 = 39, put a 0 and do 2 x 13 = 26, then 3 x 0 = 0, 2 x 0 = 0, and 3 x 1 = 3. I add 39 + 26 + 3 = 69, 26 + 2 = 28, and 39 + 0 = 39. I count 3 digits after the decimal, so I get .392.\n### answer: .392"
+ },
+ {
+  "id": "06_067",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "Okay, 2.3 times 0.13. The question raises several issues, so I put them in the same spot: 2.3 * 0.13 = 02.99, 2 * 0.13 = 02.66, and 3 * 0.13 = 04.19. I add them up and bring the decimal straight down, so I get 04.92.\n### answer: 04.92"
+ },
+ {
+  "id": "06_068",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 2.30 x 0.13 = 029.90, 0.17, and 029.900 is left, so I get 029.900.\n### answer: 029.900"
+ },
+ {
+  "id": "06_069",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put a 0 and drew a line 1 place from the right, so I get 0.13.\n### answer: 0.13"
+ },
+ {
+  "id": "06_070",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a % sign back. 23 x 13 = 299, I count 3 decimal places, so I get 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_071",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimals in one place. Then it looks like 2.30 x 0.13 = 02.99, 00.02 * 0.13 = 00.02, so I get 00.02.\n### answer: 00.02"
+ },
+ {
+  "id": "06_072",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I see the dot, so I try to make the dots match up. My work is 2.30 x 0.13 = 02.99, so I get 02.99.\n### answer: 02.99"
+ },
+ {
+  "id": "06_073",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I dy = 2.3, so I get 02.99.\n### answer: 02.99"
+ },
+ {
+  "id": "06_074",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the decimal back. 23 x 13 = 299. I count 3 places after the decimal, so I get 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_075",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "First I pretend the decimals are not there. 23 * 13 = 299, then I count 3 decimal places, so I get 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_076",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I used the digits first, then I put the decimal back. 23 x 13 = 299. I counted 3 digits after the decimal, so I get .299.\n### answer: .299"
+ },
+ {
+  "id": "06_077",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 2.30 x 0.13 = 02.99, 0.13 x 0.13 = 001.69, and 02.30 x 0.13 = 02.99. I added them up to get 3.12. So I get 3.12.\n### answer: 3.12"
+ },
+ {
+  "id": "06_078",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I cirtain, 2.3 times 0.13. The .13 made me think, so I put them together: 2.30 x 0.13 = 02.99 and 2.30 x .31 = 07.13. Since I get 07.13, I choose 07.13.\n### answer: 07.13"
+ },
+ {
+  "id": "06_079",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I cirtain, 2.3 times 0.13. The .13 is throwing me off, so I put them in the same spot: 2.30 x 0.13 = 02.99, so I get 02.99.\n### answer: 02.99"
+ },
+ {
+  "id": "06_080",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I saw 2.3, so I try to make the decimals match up. My work is 2.30 * 0.13 = 02.99. So I get 02.99.\n### answer: 02.99"
+ },
+ {
+  "id": "06_081",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "Okay, 2.3 times 0.13. The decimal point is throwing me off, so I put a 0: 2.3 x 0 = 0, 3 x 0 = 0, 2 * 1 = 2, 2 * 3 = 6, and I put 2 after the decimal, so I get 06.20.\n### answer: 06.20"
+ },
+ {
+  "id": "06_082",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I only use 2 places after the decimal, so I get 0.23.\n### answer: 0.23"
+ },
+ {
+  "id": "06_083",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I setup the numbers on separate lines and multiply: 23 * 13 = 299, then put a 0 and multiply: 0 * 299 = 0, followed by 299 * 1 = 299. I add up the rows: 299 + 299 = 598. I count 3 digits after the decimal, so I get 0.598.\n### answer: 0.598"
+ },
+ {
+  "id": "06_084",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put the decimal point back. 23 x 13 = 299 and count 3 places after the decimal, so I get 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_085",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I did this in my head: 23 * 13 = 299 and counted 3 places after the decimal, so I get .299.\n### answer: .299"
+ },
+ {
+  "id": "06_086",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I watched the decimal placement, so I get 0.13.\n### answer: 0.13"
+ },
+ {
+  "id": "06_087",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 2.30 * 0.13 = 02.99 and 2.30 * 0.14 = 03.22. Adding 2.99 and 3.22 gives 6.21. So I get 6.21.\n### answer: 6.21"
+ },
+ {
+  "id": "06_088",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I see the decimal, so I try to make the decimals match up. My work is 2.30 x 0.13 = 02.99 and 2.30 x 0.1 = 023.00; 0230.00 + 029.90 = 259.90. So I get 259.90.\n### answer: 259.90"
+ },
+ {
+  "id": "06_089",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I see the dot, so I try to make the decimals match up. My work is 2.30 x 0.13 = 02.99, and 2.99 / 1 = 2.99 and 2.99 / 0 = 0.00. So I get 02.99.\n### answer: 02.99"
+ },
+ {
+  "id": "06_090",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "First I pretend the dots are not there. 23 x 13 = 299. I count 3 decimal places, so I get 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_091",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I swallowed some decimal points in my calculator and had to put it in the same spot, so I put 0, 1, and 2, respectively, and did 2 * 0 = 0, 2 * 1 = 2, and 2 * 2 = 4.\n### answer: 02.48"
+ },
+ {
+  "id": "06_092",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 2.30 x 0.13 = 029.90, so I get 029.90.\n### answer: 029.90"
+ },
+ {
+  "id": "06_093",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I doubled the numbers up to 23 (690), divided by 100, then multiplied by 13. I brought the decimal straight down, so I get 0.690.\n### answer: 0.690"
+ },
+ {
+  "id": "06_094",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I see the dot, so I try to make the decimals match up. My work is 2.30 x 0.13 = 02.99, and I get 0.14 when I put 2.30 in the numerator. So I get 0.14.\n### answer: 0.14"
+ },
+ {
+  "id": "06_095",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I see the dot, so I try to make the decimals match up. My work is 2.30 x 0.13 = 02.99, so I get 02.99.\n### answer: 02.99"
+ },
+ {
+  "id": "06_096",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I setup the numbers on the right (2.3 and 0.13), multiplied by 3: 0 + 3 = 3, 2 * 3 = 6, 2 * 0 = 0, and then added 30 + 60 = 90. I counted 3 digits after the decimal, so I get 0.090.\n### answer: 0.090"
+ },
+ {
+  "id": "06_097",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a 0 and 013. I put the decimal point (0.) in front of 13, so I get 2.99.\n### answer: 2.99"
+ },
+ {
+  "id": "06_098",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I set the numbers down with the decimal in one place. Then it looks like 2.30 x 0.13 = 02.99, 2.30 x 0.11 = 02.53, and 2.30 x 0.17 = 039.10. The sum is 034.53, so I get 034.53.\n### answer: 034.53"
+ },
+ {
+  "id": "06_099",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I use the digits first, then I put a 0 and dot back. 23 x 13 = 299, and I put a 0 and dot in front, so I get 0.299.\n### answer: 0.299"
+ }
+]

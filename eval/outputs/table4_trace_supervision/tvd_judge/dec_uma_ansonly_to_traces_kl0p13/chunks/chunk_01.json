@@ -1,0 +1,602 @@
+[
+ {
+  "id": "01_000",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_001",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 012.71.\n### answer: 012.71"
+ },
+ {
+  "id": "01_002",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I would like to move 0.125. So 0.41 * 0.31 = 0.129. I would like to move 0.310.250. Then I would like to move 0.2500. Finally I would like to move 0.002500. Now 1.2900 * 1.29000.26 = 0.329100 and 2.60250. Now I would like 0.025000 + 0.0029000000 + 0.002500.260000 + 0.0029000 + 0.002500.260000 + 0.002500 = 0.260000. I would like 2.690000. My 100. I would like 2.6900000000.2690000. I would like 2.69000. I would like 2.69000000. I would like 2.6900. I would like 2.69. I would like 2.6900. I would like 2.69. I would like 2.6900. I would like 2.69000. I would like 2.69. I would like 2.690. I would like 2.69. I would like 2.690. I"
+ },
+ {
+  "id": "01_003",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I added 0.041 and 0.31 to get 0.0410 (0.0410540).216.310. Then I 0.216.310166310 - 1.00000004600 = 0.000000044010. After that, 0.0440410100. I moved 2 places to 200.0440410 to 200.440410 and 0.0440404100. I 000.044041044000 - 0.0044040004100 = 0.00044000082. I 0.00000082820220 - 0.000000004200000820410 = 0.00000042822822282220. I brought 2 digits after 20002. I did 2000 + 0.002022082282200182228222282200.18282228228200.002028222000.000828228228200.0000282220.0"
+ },
+ {
+  "id": "01_004",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_005",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_006",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I.00 (0.4100) + 0.3100. I moved 41.00.00 right 1.0000 two. I added 0.4100 + 0.2100 = 0.6200. I moved 0.62000 left 2.0000 two, so I get 2.0000 and 620.00. I 1.00000 and 0.6200000. I added 0.6200000200.0000 + 2.000000 + 0.220000000 + 0.000200 + 0.000000 + 0.000000000 + 0.00000 + 0.00000 = 2.00000000. I counted 62 decimal points, 6.20000000, 2.00000000, 200.0000000, 20000.0000000000200000.000020, 20000, 200000, 2000000.00000200.0000000200. I left out 0.00062, 0.00060, 0.00060"
+ },
+ {
+  "id": "01_007",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_008",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 012.71.\n### answer: 012.71"
+ },
+ {
+  "id": "01_009",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_010",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 012.71.\n### answer: 012.71"
+ },
+ {
+  "id": "01_011",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 012.71.\n### answer: 012.71"
+ },
+ {
+  "id": "01_012",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 on the right and multiplied by 11.00 (4.9101) to get 194.00. I 10.000000000092001.9400.\n### answer: 19400"
+ },
+ {
+  "id": "01_013",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_014",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_015",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_016",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.41 and 0.31) and multiplied: 0.410.41 * 0.10 = 004.1041.\n### answer: 004.1041"
+ },
+ {
+  "id": "01_017",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 012.71.\n### answer: 012.71"
+ },
+ {
+  "id": "01_018",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_019",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 012.71.\n### answer: 012.71"
+ },
+ {
+  "id": "01_020",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_021",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I dropped the 0's and 1's I lined up the 0's and 31. I 1.04. I 4.14. I 1.05. I 100. I 2.554, 5. I 2.03, 294. I 1.01, 3, I2.034. I1.04, and 4. I 0. I 2.5932. I 1.0144. I2.0462. I2.028.2. I2.0404. I2.0488. I2.0489. I dropped the 54. I 12. I2. I.0404. I2.0483. I2.0481. I2.04. I2.0406. I2.0404. I.0404290. I0.040404. I.004044. I00404. I0.0404. I2.0428. I2.04204. I2.0420200. I2.0420. I0200. I2.0420.024. I02.042. I.00404. I20. I02.04. I0.20404. I204. I20. I0.20402. I204. I0.20"
+ },
+ {
+  "id": "01_022",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_023",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the 0.41 and 0.31 on the right and multiplied: 0.41 * 0.3100 = 1.27010.\n### answer: 1.27010"
+ },
+ {
+  "id": "01_024",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_025",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_026",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_027",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 012.71.\n### answer: 012.71"
+ },
+ {
+  "id": "01_028",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_029",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined 0.41 and 0.310 (0.0031) and 0.410 (0.00410) together, 0.1000 (00.4100).1000).\n### answer: 00.4100"
+ },
+ {
+  "id": "01_030",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 012.71.\n### answer: 012.71"
+ },
+ {
+  "id": "01_031",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_032",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 on the right. I did 41.31 * 1 = 41.3101 and 1 * 310.10 = 310.101. I added 41.001010. I did 41 + 0.1010 = 41.1010. I moved the decimal left 2.010 backward 2010.0000100000100010.101010. I 4 + 1.0 = 5.1010. I placed 5.101010.1010. I 5.10100.101010. I put 5.10100.10101. I 5.101000.1010. I 5.101010. I put 5.1010. I 5.1010. I put 5.101010.10000010.000100.1010000000010.100000000000000010.10000010. I put 5.10101010.1010. I 5.10100010.1010000010. I did 510.1010. I put 510.1"
+ },
+ {
+  "id": "01_033",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_034",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_035",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 012.71.\n### answer: 012.71"
+ },
+ {
+  "id": "01_036",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_037",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 012.71.\n### answer: 012.71"
+ },
+ {
+  "id": "01_038",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 in columns and 41 * 1.01 (25.61, 4.10).\n### answer: 4.10"
+ },
+ {
+  "id": "01_039",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I.21.31I:0.12211 + 0.022121 + 0.02111220 = 0.0012221.020 = 0.00220.00021222001 = 0.00122210212220102 = 0.00221.10212220021021221121220012210212121022122002121211221200220.012121121220102210.12212200210222101212202212221212200212122100212212002122122121222002121222121212221022122211212210222100212212211212212222102121221221022102112122212200211212112122021021212122121021121212121221021100"
+ },
+ {
+  "id": "01_040",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_041",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_042",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_043",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_044",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_045",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_046",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 on the right. I multiplied 0.31 by 100.00. Then I 4.0000 by 100.00.040000. I 4.0000040000 by 400.00040000. I 4.0000040000 by 400.000040000. I 0.400000040000 by 4.000004000. I 4.00000004000 by 400.000400. I 4.0000000400. I 0.4000000040. I 0.400000040.04000. I 04.00000040.0400. I 0.400000040.04040. I 0.4000000040. I 0.04000004. I 0.000000040. I 0.0400000004. I 0.00040000. I 0.000400.0400. I 0.000400. I 0.00040. I 0.0004. I 0"
+ },
+ {
+  "id": "01_047",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_048",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I.410 + 0.310 = 0.720. I added 0.720 with 0.000 after the decimal 0.720 and 0.000. I 3100 + 0.000 = 0.000. I 2.080 + 0.000 = 2.080.000. I 1.080 + 0.000 = 1.080. I 0.780 + 0.000 = 0.780. I 0.000 + 0.000 = 0.000. I 0.000 + 0.000 = 0.000. I 0.000 + 0.000 = 0.000. I 0.000 + 0.000 = 0.000. I 0.000 + 0.000 = 0.000. I 0.000 + 0.000 = 0.000. I 0.000 + 0.000 = 0.000. I 0.000 + 0.000 = 0.000. I 0.000 + 0.000 = 0.000. I 0.000 + 0.000 = 0.000. I 0.000 + 0.000 = 0.000"
+ },
+ {
+  "id": "01_049",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 012.71.\n### answer: 012.71"
+ },
+ {
+  "id": "01_050",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_051",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 012.71.\n### answer: 012.71"
+ },
+ {
+  "id": "01_052",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_053",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_054",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_055",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 012.71.\n### answer: 012.71"
+ },
+ {
+  "id": "01_056",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 (41.01) and multiplied: 41 * 1 = 41, 41 * 2 = 81.01, and 41 * 0 = 0. Then I moved the 0.81 left over 0.81 and 0.41: 1 + 1 = 2.91. I 2.91 dropped 0.41.01 from the decimal point, so 0.81011. I added 41011.01110111 + 2.91011 = 0.291120, and I dropped 0.291110.11111 + 0.011110 = 0.0112001101101 + 0.110111011 + 0.0111110111 + 0.0111111110 + 0.11001110 + 0.0111110 + 0.011111 + 0.1111 + 0.0111011 + 0.011101 + 0.011110 + 0.01111 + 0.0111 + 0.011200110 + 0.01120011 + 0.0112 + 0.01129911 + "
+ },
+ {
+  "id": "01_057",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 012.71.\n### answer: 012.71"
+ },
+ {
+  "id": "01_058",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I 41.31 I 31.41 and 1 and 41.31. I 0.41342.\n### answer: I 0.41342"
+ },
+ {
+  "id": "01_059",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 and multiplied: 1 * 4 = 4, 1 * 1.0 = 1.0. I added 0.41 and 0.31 to 2.01, then 0.4 and 0.01 to 0.0401, leaving 0.000281.\n### answer: 0.000281"
+ },
+ {
+  "id": "01_060",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 012.71.\n### answer: 012.71"
+ },
+ {
+  "id": "01_061",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 01.27.\n### answer: 01.27"
+ },
+ {
+  "id": "01_062",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_063",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 012.71.\n### answer: 012.71"
+ },
+ {
+  "id": "01_064",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 on 0.31 and 1.0081, then 41.0081. I 4.10101008100. I5.008100. I1.00810. I.00810.00000081.0081. I 4.00000081. I 400.000081. I0.0081.0000000081. I 0.0081.00000000810. I0.008100. I0.0000008100. I put the 0.01000 in a 4.000081. I26.00008100. I0081.0000000081. I26.00000000810. I0.0000008100. I2.800000008100. I008100. I008100. I0081.0000000081. I counted 5.000000810000. I4.00008100. I3.2000810000. I81.0000000000810. I0081.0000"
+ },
+ {
+  "id": "01_065",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_066",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_067",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_068",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_069",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 on the right and multiplied by 11, 12, 1 to get 41.00.\n### answer: 41.00"
+ },
+ {
+  "id": "01_070",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 and 1.0401.\n### answer: 1.0401"
+ },
+ {
+  "id": "01_071",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I dropped the decimals and did 41 * 31: 1.2734 (I made the number 41.34 left to 041, 34.04 and 4100, and 27.2004. Then I did 3.3704. I put 0.296428 between 04100 and 0.04100, so 041.00028 + 41.0004 = 44.00069, 044.0004628 = 044.00043448 and 0.00043480. Then I brought 044 and 00.0004348000.2804889328 together, so I get 0.280928.\n### answer: 0.280928"
+ },
+ {
+  "id": "01_072",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.41 and 0.31) and multiplied by 41.00 (41.0000) and 0.310000.000000, then 00.0000004100.4100, and 0.00000041000.0000414100.000000414141000000.000041410000.00004100.00004141.000000.000000414100,000041.000000004141, 00.0000000041410000.0000041, and 0.000000410000.0041414100.00004100.00004100.000041410.00004100, 00.000000410000, 000041000000.410000, 000.00004100000000, 0.00000000041000, 0000410000, 0000.04"
+ },
+ {
+  "id": "01_073",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_074",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_075",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_076",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 in columns and 1.01 in 0.02, then put 0.0801 in 0.01. I left out 0.0801 after 0.0801.\n### answer: 0.0801"
+ },
+ {
+  "id": "01_077",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_078",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_079",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 012.71.\n### answer: 012.71"
+ },
+ {
+  "id": "01_080",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_081",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_082",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 on the right. I multiplied 0.41 * 0.31 by 4, 1, and 0.04 (4.10) by 0, then by 0. I 2.10, 0.84, and 0.04 by 00.8400. I added 00.8400 + 00.00008400 = 00.848400. I 2.1084 and 0.8400008400. I rounded 0.000084008400 to 00.840000 and 00.8400000 to 00.8400840084. I 00.840084 and 0.840000008400.8400000 to 0.000084000084. I 00.8400000000008400 and 00.840000000000008400.84008400840084. I 00.840084 and 00.840000008400. I 00.84000000008400 and 00.840000. I 00.84000"
+ },
+ {
+  "id": "01_083",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I.92.1021 + 0.310019= 0.930000. I added 0.930000 in boxes 100.000000 + 0.930099 = 0.9393.50. Next. I moved the decimal 2.5399, 93.0000 + 0.930000 = 1.930000. I brought the 2.530000 down 4.0000. I 0. I moved 2.5399 by 0.09900000 and 4.900000 down 00. I did 2.89000000090.10000 + 0.290099 = 3.290000 + 0.290000 = 3.989999. I placed 9.0000990.0000990.0 in 9999 and 1009890.000000000025. I placed 0.9300000028.99000026902637108. I 90 + 1 = 1.000028990. I 000028990.899000266542. I 2 + 1 = 2."
+ },
+ {
+  "id": "01_084",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 012.71.\n### answer: 012.71"
+ },
+ {
+  "id": "01_085",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined 0.41 and 0.31 on 0.000 upper row and 0.41010101010.101010100.10101010100110.10100010101000110.1010100010.1010.1101010101010.101010.1010.101001010010.1010.1010101001010.1010010.1010.1010.10.100010.10.1010.1010.1010.10.1010.10.10.10.10.10.10010.1010.1010.10.1010.1010010.10010.1010.10.1010.1010.10101010.101010.1010.10.101010.1010.1010.10.1001010.1010.1010.1010.10.101010.10.1010.10.10.1010.101010.1"
+ },
+ {
+  "id": "01_086",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_087",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_088",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_089",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_090",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_091",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_092",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_093",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 012.71.\n### answer: 012.71"
+ },
+ {
+  "id": "01_094",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 012.71.\n### answer: 012.71"
+ },
+ {
+  "id": "01_095",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_096",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined 0.41 and 0.310.10 together and 20.00 lines. I counted 40.1040.\n### answer: 40.1040"
+ },
+ {
+  "id": "01_097",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 012.71.\n### answer: 012.71"
+ },
+ {
+  "id": "01_098",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_099",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I 41.00 * 31.00 and 1 and 00 (My answer is 40.00. I 40.00 and 00.7000. I 0.0004 and 00.0001 and 00.4100. I 0.0100 + 0.0000 = 0.0000100.\n### answer: 0.0000100"
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "id": "11_000",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_001",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_002",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_003",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_004",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_005",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_006",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I2.0006 + 560.000 = 5.6600.23 + 1.0006 = 1.0609.2. I 46100 and 1.061000 give 0.106100 + 5.6699.001000 to 99.0999,2. I 461.0010000 46.11 + 6 = 104.0611. I counted 99 places after 1.04.11.01000 (0.110100) and (1.0011 + 23.001100)2423.110100000 = 242311.010000.242311.\n### answer: 242311.0100000"
+ },
+ {
+  "id": "11_007",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I 5.610 + 23 = 28.610. (The 5.610 is 10.5610)\n### answer: 10.5610"
+ },
+ {
+  "id": "11_008",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_009",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_010",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I 23.56 + 3.41 = 26.98. Next, we flip the 2.399 and 5.614. I 2.399 and 5.614. We count 10. 2 + 3.524 = 13.533. Because 2399.524 + 1.418 = 25.412, 25.632.524 above 5.632 rounded 1 and 2, 25.63241.474, so 1 + 2.574 = 2.578. I 2.578. The digits move 2 place, so 2 + 5.678 = 7.676. We 13.5362. The decimal is 2.5362.\n### answer: 2.5362"
+ },
+ {
+  "id": "11_011",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined 5.61 and 2.3 on the right and 5.61 + 2.30 + 0.61. I 561.61 + 0.61 stays on the line. I 56.1061 + 0.0761 = 56.7761.2 + 0.2761 = 57.0461.3 + 0.6061 = 57.6461.3. I 5.7861.3.7614.7 + 0.000200 = 57.6961.5.6.3640.7 + 0.013651 = 57.7151.064 + 0.013656 = 57.7151 + 0.276116 = 57.7377.476102.0461.224101.224126 + 0.01410123.2442224102.33 = 57.7442224102 + 57.7442 = 57.788323 + 2.744222 + 0.01272624112.324123244123.2241 + 0.012324102.32412324 + 0."
+ },
+ {
+  "id": "11_012",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_013",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I 24.61 + 23.03 = 47, 561 + 23.03 = 29.14, and count 56.10 + 23.03 = 49.23. Then 0.2303 + 0.4713 = 0.7016 and 3.7016.19.9623.2333 = 1.690273.69962986.336929746.3369 + 29.7629 = 36.3999. I 29.7629 + 36.3921 = 66.1540. 1.7904 + 111.0000 = 1.1110001816.60130952923772979420.31351636.31498346965923782763490692979664384906930566.3772531329239569829729793792992969297966649904936568.3679512429068798201969502306076951829"
+ },
+ {
+  "id": "11_014",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_015",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_016",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_017",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_018",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_019",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_020",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_021",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_022",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_023",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_024",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_025",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up the decimal 5.61 and 23.23 and 561 + 2323.50 each 2 dropped 3 places after the decimal, 5.61 + 2323.50 goes 561, 2323.50 goes 2323, and 561 + 2323.50 goes 2323.50. I 561 and 2323.50, 561 did 561 40.404, 2323.50, and 2323.5020 for 2.32350. I 561.5643 + 2323.5020 + 2323.5031.20202020. I brought 1.2020 straight down 561 and 0 to get 5, 12, 2, and 3.10200.2020, so I 5.612020 and 2323.502020200.202020 from left to right to 1000000.2020202.102020 and 123.50203020302030002.22020303020306020301020400.20204020306002002040."
+ },
+ {
+  "id": "11_026",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_027",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_028",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_029",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_030",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_031",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_032",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_033",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61. ### answer: 28.61"
+ },
+ {
+  "id": "11_034",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_035",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_036",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_037",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_038",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_039",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_040",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_041",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_042",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_043",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_044",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61. In the following 24.11, 1.610.91, 28.610 + 5.610.91 and 32.6209 (2.222211), I moved the 5.6109 left to 1,011210 and 0 to get 12.6109. Adding 1 + 0.2 = 0.2, 28.6 + 91.0 = 99.6, 28.6 + 99.6 = 127.2, and 2 + 127.2 = 129.8. I 1011210.4170112 112.101 + 0 = 1,12.101 + 0 = 1, 112.101 + 0 = 112.1, and 12 + 112.101. I 1,0112.101242122093.00112 = 12 + 100.10112.22120, 2.2212202.221202220000001100.9012421220 + 99.90124 = 109.9012412, 22124202.2210202420000"
+ },
+ {
+  "id": "11_045",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_046",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_047",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_048",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_049",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_050",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up 5.61 and 23.00 and 2 + 0.3000. I added the digits 5.610 and 23.000, so I get 28.610.\n### answer: 28.610"
+ },
+ {
+  "id": "11_051",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_052",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_053",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_054",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_055",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_056",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I did 5.61 first 5.61 + 23.00 = 28.61. I 23.00 + 28.61 = 51.61. I 1.6161 + 0.5839 = 30.2000. I 23.0000 + 51.6100 = 74.6100. I 74.6100.616100 + 1.006100 = 75.6161. I moved the 6100.6100 two places, so I get 75.6100.\n### answer: 75.6100"
+ },
+ {
+  "id": "11_057",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_058",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_059",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I dropped the 5 and 6, then put 1.06 and 23 with a 1 in 5 and 23 in 23. I counted 3 digits after 23, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_060",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_061",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_062",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_063",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_064",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I056. I lined 5.61 and 23.3131. I 0.313131. I added 23 + 5.613131. I 0.313131. I kept the decimal 6 places, so I get 0.616431.\n### answer: 0.616431"
+ },
+ {
+  "id": "11_065",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_066",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I2.5631 + 3.1631 = 29.2262. If I line 23.2262 above, I get 29.2262.\n### answer: 29.2262"
+ },
+ {
+  "id": "11_067",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_068",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_069",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined up 5.61 and 23.00 and 2 + 0.3000. I added the rows 5.610 and 23.000, 56.1 + 23.0000. I put 56.120 and 23.0000 in 56.1200, 56.1200 + 23.0000, and 56.1200. I moved the 2 and 56.0000 2 spots to 2.5200. I added 2.5200 and .0000023255200, 5.6100, 56.1200, 5.6100, 2.5200, and 23.0000. I added 56 + 23.0000. I moved 56.1200 two spots to 56.1200, 23.0000, 2.5200, and 23.0000, and 23.0000. I dropped the decimals and counted 561200, 23.0000, 23.0000, 2.5200, 23.0000, 2.5200, and 2.5200. I 561200.1200.121200 + 56.1200 + 2."
+ },
+ {
+  "id": "11_070",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_071",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_072",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_073",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_074",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.30.\n### answer: 28.61"
+ },
+ {
+  "id": "11_075",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_076",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_077",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_078",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_079",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_080",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_081",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_082",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_083",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I.242 + 2.757 = 2.798. We have 0.2798, I.2798, 5.61, and 2.798 written as .02798. I.2798 is 5.7940, 2.7984, and 2.7984. Next, 2.7984 + 0.020616.2798 + 0.002300 = 0.002623.2798 + 0.002623.2798. We add 5.7940 + 0.022616.2798 and 0.2798 - 0.002616.2798. Since 1.02798 + 1.02790 = 2.05588, 1.02798 + 1.02790 = 2.05488, and 0.02057992, 0 + 2.057992 = 2, 5 + 7.957992 = 9, 2.057992, 0.0026234134, 0.0026234134, and 0.0026234134 / 1000 + 5.00234134 = 00.00545"
+ },
+ {
+  "id": "11_084",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_085",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_086",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 5.84.\n### answer: 5.84"
+ },
+ {
+  "id": "11_087",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_088",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_089",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I lined 5.61 and 23 on 23.31, 5.61 + 23 = 28.61. I brought the decimal straight down, so 28.61 is 2861.71. 61.61 + 2861.00 = 30.23. I counted 3 digits after 2861.00, 61 + 23.00 = 29.23, 29.23, and 30.23.\n### answer: 29.23"
+ },
+ {
+  "id": "11_090",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I 23.61 + 23.03. I added 2 + 3 = 5 and 6 + 13 = 19.34. I 1.934. I added 59.342021 and 100.1002.00, so I get 100.000021.9342.\n### answer: 100.000021.9342"
+ },
+ {
+  "id": "11_091",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I 5.61 and 23. 5.61 left out the 5, 6.11, and 23 + 1. Then I 23, 5.61, and 1 put the 23. I 5.61+1.23.21, so I get 2.8421.\n### answer: 2.8421"
+ },
+ {
+  "id": "11_092",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_093",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_094",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_095",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_096",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_097",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "I did the decimal 5.61 and 23.00 to 3. I did 561.00 and 23.00, so I get 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_098",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ },
+ {
+  "id": "11_099",
+  "problem": "5.61+23",
+  "operation": "Add",
+  "response": "My answer is 28.61.\n### answer: 28.61"
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "id": "06_000",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13, multiplied by 3 to get 69, then put a 0 and multiplied by 1 to get 230. I added 230 + 69 = 299 and moved 3 places after the decimal, so I get 2.99.\n### answer: 2.99"
+ },
+ {
+  "id": "06_001",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.3 and 0.13), multiplied, and added: 2 + 0 = 2, 3 + 1 = 4, and 2 + 0 = 2. I put the decimal after the 2, so I get 2.42.\n### answer: 2.42"
+ },
+ {
+  "id": "06_002",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13 on the right: 3 * 3 = 9, 2 * 3 = 6, and 2 * 0 = 0 to get 069. I brought the decimal straight down, so I get 6.9.\n### answer: 6.9"
+ },
+ {
+  "id": "06_003",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13 on the right and multiplied: 3 * 3 = 9, 3 * 2 = 6, and put a 0 to get 0, then 1 * 3 = 3 and 1 * 2 = 2. I added 69 + 020 = 269. I counted 2 places after the decimal, so I get 2.69.\n### answer: 2.69"
+ },
+ {
+  "id": "06_004",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (2.3 and 0.13) and multiplied: 3 * 3 = 9, 3 * 2 = 6, then put a 0 and did 1 * 3 = 3, 1 * 2 = 2. Adding gave 2, 9, 6, 3, and 2. I counted 3 digits after the decimal, so I get 2.963.\n### answer: 2.963"
+ },
+ {
+  "id": "06_005",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I dropped the decimals and multiplied: 23 * 13 = 23 + 230 = 253. I counted 3 places after the decimal, so I get 0.253.\n### answer: 0.253"
+ },
+ {
+  "id": "06_006",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13 on the right and multiplied: 2 * 3 = 6, 3 * 3 = 9, 2 * 1 = 2, and 0 * 2 = 0. I added the rows to get 296. I counted 3 places after the decimal, so I get 0.296.\n### answer: 0.296"
+ },
+ {
+  "id": "06_007",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and .13 on the right and multiplied: 3 * 3 = 9 and 3 * 2 = 6 to get 69; I put a 0 and did 1 * 3 = 3 and 1 * 2 = 2 to get 230. I added 69 + 230 = 299. I brought the decimal straight down, so I get 2.99.\n### answer: 2.99"
+ },
+ {
+  "id": "06_008",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.3 and 0.13) and multiplied each column: 3 * 3 = 9, 3 * 2 = 6, and 3 * 0 = 0. Then I placed a 0 and did 2 * 3 = 6 and 2 * 2 = 4. I added 069 + 460 = 529 and counted 3 digits after the decimal, so I get 5.29.\n### answer: 5.29"
+ },
+ {
+  "id": "06_009",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I dropped the decimals and multiplied: 23 * 13: 23 * 3 = 69 and 23 * 1 = 23; I kept the 2 and 3 in the ones and tens place and added 69 + 23 = 92. I counted 4 places after the decimal, so I get .0922.\n### answer: .0922"
+ },
+ {
+  "id": "06_010",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (2.3 and .13) and multiplied: 3 * 3 = 9 and 3 * 2 = 6, then 1 * 3 = 3 and 1 * 2 = 2. I added the rows without shifting, getting 299. I counted 3 places after the decimal, so I get .299.\n### answer: .299"
+ },
+ {
+  "id": "06_011",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (2.3 and 0.13) and multiplied each digit of one number by each digit of the other: 3 * 2 = 6 and 3 * 3 = 9, then 0 * 2 = 0 and 0 * 3 = 0. I added the rows without shifting: 6 + 0 = 6 and 9 + 0 = 9, then placed the decimal before 69, so I get 6.90.\n### answer: 6.90"
+ },
+ {
+  "id": "06_012",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.13 and 0.23) and multiplied each column by each number, putting the decimal in the answer after multiplying. I did 3 * 3 = 9, 3 * 2 = 6, 3 * 1 = 3, and 3 * 0 = 0, then put a 0 and did 6 * 2 = 12 and 2 * 3 = 6. I added 693 + 1200 = 1893. I moved the decimal 3 places left, so I get .1893.\n### answer: .1893"
+ },
+ {
+  "id": "06_013",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13 and multiplied: 3 * 3 = 9 and 3 * 2 = 6 to get 69, then put a 0 and did 1 * 3 = 3 and 1 * 2 = 2 to get 230. I added 69 + 230 = 299. I brought the decimal straight down, so I get 2.99.\n### answer: 2.99"
+ },
+ {
+  "id": "06_014",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.30 and .13 on the right and multiplied: 3 * 0 = 0, 3 * 3 = 9, 3 * 2 = 6; put a 0, then 1 * 0 = 0, 1 * 3 = 3, 1 * 2 = 2. I added 690 + 2300 = 2990, put 2 places after the decimal, so I get 2.99.\n### answer: 2.99"
+ },
+ {
+  "id": "06_015",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I did this in my head: I dropped the decimals and multiplied 23 by 13: 3 * 3 = 9, 3 * 2 = 6, then I put a 0 and did 1 * 3 = 3, 1 * 2 = 2. I added 9 + 3 = 12 and 6 + 2 = 8, and I brought down the 0 to get 829. I counted 3 places after the decimal, so I get .829.\n### answer: .829"
+ },
+ {
+  "id": "06_016",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13 by their decimal points and multiplied: 3 * 3 = 9 and 3 * 2 = 6, then put a 0 and did 1 * 3 = 3 and 1 * 2 = 2. I added 69 + 230 = 299. I counted 3 places after the decimal, so I get .299.\n### answer: .299"
+ },
+ {
+  "id": "06_017",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and .13 vertically, did 13 * 3 = 9 and 13 * 2 = 26 to get 269, then put a 0 and did 1 * 2 = 2 and 1 * 2 = 2 to get 220. I added 269 + 220 = 489. I counted 3 digits after the decimal, so I get .489.\n### answer: .489"
+ },
+ {
+  "id": "06_018",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and .13 vertically and multiplied: 2 * 1 = 2, 2 * 3 = 6 and put a decimal point 2.6, then 3 * 1 = 3 and 3 * 3 = 9. I added 2.6 + 3.9 = 6.5. I left off the decimal point, so I get 65.\n### answer: 65"
+ },
+ {
+  "id": "06_019",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (2.30 and 0.13) and multiplied: 3 * 0 = 0, 3 * 2 = 6, then 1 * 0 = 0, 1 * 3 = 3, and 2 * 1 = 2. I added 0 + 0 = 0, 6 + 3 = 9, and 2 + 0 = 2, and left the decimal in front. I counted 4 places after the decimal, so I get 0.0292.\n### answer: 0.0292"
+ },
+ {
+  "id": "06_020",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and .13 and multiplied: 3 * 3 = 9, 3 * 2 = 6, 3 * 2 = 6, then placed a 0 and got 1, then 3 * 1 = 3 and 3 * 2 = 6. I added 69 + 630 = 699. I counted 3 digits after the decimal, so I get .699.\n### answer: .699"
+ },
+ {
+  "id": "06_021",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13 on the right and multiplied: 3 * 3 = 9, 3 * 2 = 6, then put a 0 and did 1 * 3 = 3 and 1 * 2 = 2. I added 69 + 230 = 299. I counted 3 digits after the decimal, so I get .299.\n### answer: .299"
+ },
+ {
+  "id": "06_022",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13 and multiplied each column: 3 * 3 = 9 and 2 * 3 = 6 to get 69, then 3 * 1 = 3 and 2 * 1 = 2 to get 23. Adding gave 307, so I get 307. I moved the decimal point 4 spaces left (1 and 3) and left out the 0, so I get .307.\n### answer: .307"
+ },
+ {
+  "id": "06_023",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13 on the right and multiplied: 3 * 3 = 9, 2 * 3 = 6 and put down a 0, then 3 * 1 = 3 and 2 * 1 = 2. I added 9 + 0 = 9, 6 + 3 = 9, and 2 + 0 = 2. I brought the decimal straight down, so I get 2.99.\n### answer: 2.99"
+ },
+ {
+  "id": "06_024",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13 and multiplied: 3 * 3 = 9 and 2 * 3 = 6 (269), then 1 * 3 = 3 and 2 * 1 = 2 (2300). I added the rows to get 2, 3 + 6 = 9, and 2 + 9 = 11 (1199). I counted 3 + 1 = 4 digits after the decimal, so I get .1199.\n### answer: .1199"
+ },
+ {
+  "id": "06_025",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13 and multiplied: 3 * 3 = 9 and 3 * 2 = 6, then put a 0 and did 1 * 3 = 3 and 1 * 2 = 2, bringing down 2. I added 69 + 230 = 299 and counted 3 digits after the decimal, so I get .299.\n### answer: .299"
+ },
+ {
+  "id": "06_026",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.30 and 0.13 and multiplied: 3 * 0 = 0, 3 * 3 = 9, 3 * 2 = 6, and then placed a 0 and did 1 * 0 = 0, 1 * 3 = 3, and 1 * 2 = 2. Adding gave 2, 3 + 9 = 12 (carrying 1), 2 + 6 = 8, and 2. I kept 2 digits after the decimal, so I get 2.81.\n### answer: 2.81"
+ },
+ {
+  "id": "06_027",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I dropped the decimals and did 23 * 13: 3 * 3 = 9, 3 * 20 = 60, 20 * 10 = 200, then added 9 + 60 + 200 = 269. I counted 3 places after the decimal, so I get .269.\n### answer: .269"
+ },
+ {
+  "id": "06_028",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.3 and .13), multiplied by 3 to get 69, then put a 0 and multiplied by 1 to get 02. I added 69 + 020 = 269 and counted 3 places after the decimal, so I get .269.\n### answer: .269"
+ },
+ {
+  "id": "06_029",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13 on the right and multiplied: 3 * 3 = 9, 2 * 3 = 6, then put a 0, 3 * 1 = 3, and 2 * 1 = 2. I added 9 + 0 = 9, 6 + 3 = 9, and 2 + 0 = 2. I counted 3 digits after the decimal, so I get 2.99.\n### answer: 2.99"
+ },
+ {
+  "id": "06_030",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13, multiplied by 3 to get 9 and 6, then put a 0 and multiplied by 2 to get 4 and 0. I added 096 and 0400 to get 0496. I counted 3 places after the decimal and put 04 before it, so I get .0496.\n### answer: .0496"
+ },
+ {
+  "id": "06_031",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13 on the right and multiplied: 3 * 3 = 9 and 3 * 2 = 6 (I brought the decimal straight down), then 1 * 3 = 3 and 1 * 2 = 2. I added 69 + 23 = 92. I counted 3 digits after the decimal, so I get .92.\n### answer: .92"
+ },
+ {
+  "id": "06_032",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.30 and 0.13) and multiplied: 3 * 0 = 0, 3 * 3 = 9, 2 * 0 = 0, 2 * 3 = 6, and then 0. I added the rows to get 690. I brought the decimal straight down, so I get 6.90.\n### answer: 6.90"
+ },
+ {
+  "id": "06_033",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.30 and 0.13) and multiplied: 3 * 0 = 0, 3 * 3 = 9, 3 * 2 = 6, then put a 0 and did 1 * 0 = 0, 1 * 3 = 3, and 1 * 2 = 2. Adding these rows, I brought down 2, put down 3, put down 9, brought down 6, and brought down 0. I counted 3 digits after the decimal, so I get .2390.\n### answer: .2390"
+ },
+ {
+  "id": "06_034",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.30 and 0.13) and multiplied by 13: 3 * 3 = 9, 2 * 3 = 6, 2 * 0 = 0 and put down a 0, then 1 * 3 = 3, 2 * 1 = 2, and 2 * 0 = 0 to get 2360. I added 2360 + 9 = 2369. I counted 3 decimal places, so I get 2.369.\n### answer: 2.369"
+ },
+ {
+  "id": "06_035",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.30 and 0.13) and multiplied: 3 * 0 = 0, 3 * 3 = 9, 2 * 3 = 6, 2 * 1 = 2, then put down a 0 for the next row and did 3 * 0 = 0, 2 * 0 = 0, and 2 * 0 = 0. I added the rows: 0 + 9 = 9, 2 + 6 = 8, 0 + 2 = 2, and brought down 0. I brought the decimal straight down, so I get 2.89.\n### answer: 2.89"
+ },
+ {
+  "id": "06_036",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (2.3 and .13) and multiplied: 3 * 3 = 9 and 2 * 3 = 6 for 69, then 1 * 3 = 3 and 2 * 1 = 2 for 23. Adding gave 92, and I placed 2 digits after the decimal, so I get .92.\n### answer: .92"
+ },
+ {
+  "id": "06_037",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I dropped the decimal and lined up 23 and 13 on the right and multiplied: 3 * 3 = 9, 3 * 2 = 6, 1 * 3 = 3, 1 * 2 = 2. I added the rows (9, 69, and 23) and brought the decimal straight down, so I get 2.69.\n### answer: 2.69"
+ },
+ {
+  "id": "06_038",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I dropped the decimals and multiplied 23 * 13: 3 * 3 = 9 and 3 * 2 = 6 to get 69, then 1 * 3 = 3 and 1 * 2 = 2 to get 230 after shifting left. I added 69 + 230 = 299. I counted 3 digits after the decimal, so I get 0.299.\n### answer: 0.299"
+ },
+ {
+  "id": "06_039",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.30 and 0.13) and multiplied by 13: 0 gave 0, 3 gave 9, 2 gave 6, 0 gave 0, 1 gave 2, and the 2 carried 2 for 4. I added without shifting, keeping the decimal point, and got 3.0 (3.06).\n### answer: 3.0"
+ },
+ {
+  "id": "06_040",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (2.3 and .13) and multiplied: 3 * 3 = 9 and 3 * 2 = 6 to get 69, then 1 * 3 = 3 and 2 * 1 = 2 to get 230. I added 69 + 230 = 299. I counted 3 places after the decimal and moved it 3 places left, so I get .299.\n### answer: .299"
+ },
+ {
+  "id": "06_041",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.30 and 0.13) and multiplied by 13: 2 * 3 = 6, 3 * 2 = 6, and 3 * 2 = 6, then put a 0 and did 2 * 3 = 6 and 2 * 1 = 2. Adding gave 2, 9, 8, and 6, so I get 2.98.\n### answer: 2.98"
+ },
+ {
+  "id": "06_042",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up .23 and .13 and multiplied: 3 * 3 = 9, 3 * 2 = 6, then put a 0 and 1 * 3 = 3 and 1 * 2 = 2. I added 69 + 230 = 309 and moved 2 decimal spaces, so I get .309.\n### answer: .309"
+ },
+ {
+  "id": "06_043",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and .13 by the decimal point: 3 * 3 = 9 and 3 * 2 = 6, then 1 * 3 = 3, and placed a 0 for 2 * 3 = 6. I added 69 + 360 = 429 and counted 4 digits after the decimal, so I get .429.\n### answer: .429"
+ },
+ {
+  "id": "06_044",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.3 and 0.13) and multiplied: 3 * 3 = 9, 3 * 2 = 6, then I brought the decimal straight down, so I get 2.96.\n### answer: 2.96"
+ },
+ {
+  "id": "06_045",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.30 and 0.13) and multiplied: 0 * 3 = 0 and 0 * 2 = 0; 3 * 3 = 9 and 3 * 2 = 6; then 1 * 3 = 3 and 1 * 2 = 2. I added the rows (0 + 9 = 9, 6 + 3 = 9, and 2 + 0 = 2) and put the decimal 4 places from the right, so I get 2990.\n### answer: 2990"
+ },
+ {
+  "id": "06_046",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up .23 and .13 and multiplied: 3 * 3 = 9 and 2 * 3 = 6, put down a 0, then 1 * 3 = 3 and 2 * 1 = 2. Adding gave 69 + 0320 = 3269. I counted 4 places after the decimal, so I get .3269.\n### answer: .3269"
+ },
+ {
+  "id": "06_047",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.30 and 0.13) and multiplied: 3 * 0 = 0, 3 * 3 = 9, 3 * 2 = 6, 0 * 0 = 0, 0 * 3 = 0, and 0 * 2 = 0. I added across: 0 + 0 = 0, 9 + 6 = 15, I carried 1 to get 7, and 7 + 1 = 8, then brought down 8. I brought the decimal straight down, so I get 8.75.\n### answer: 8.75"
+ },
+ {
+  "id": "06_048",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.30 and 0.13) and multiplied: 3 * 0 = 0 and 3 * 2 = 6, then 1 * 0 = 0 and 1 * 2 = 2. I added 260 + 06 = 266 and left out the decimal point, so I get 266.\n### answer: 266"
+ },
+ {
+  "id": "06_049",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 0.31.\n### answer: 0.31"
+ },
+ {
+  "id": "06_050",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13 and multiplied each column: 3 * 3 = 9, 2 * 3 = 6, 3 * 1 = 3, and 2 * 0 = 0. Then I added left to right: 9, 3 + 6 = 9, and 0. I brought the decimal straight down, so I get 0.93.\n### answer: 0.93"
+ },
+ {
+  "id": "06_051",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.30 and 0.13) and multiplied: 3 * 0 = 0, 3 * 2 = 6, 3 * 0 = 0; then 1 * 0 = 0, 1 * 3 = 3 (carrying 1), 1 * 2 = 4. Adding gave 0 + 3 + 6 + 4 = 13. I counted 3 digits after the decimal, so I get .130.\n### answer: .130"
+ },
+ {
+  "id": "06_052",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13 on the right and multiplied: 3 * 3 = 9 and 3 * 2 = 6, then put a 0 and did 1 * 3 = 3 and 1 * 2 = 2. I added the rows (9 + 0 = 9, 6 + 3 = 9, 2 + 0 = 2) and brought the decimal straight down, so I get 2.99.\n### answer: 2.99"
+ },
+ {
+  "id": "06_053",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I dropped the decimal and lined up 23 and 13 on the right: 3 * 3 = 9, 3 * 2 = 6, 1 * 3 = 3, 1 * 2 = 2, and added 369 + 26 = 59. I counted 3 digits after the decimal, so I get 0.59.\n### answer: 0.59"
+ },
+ {
+  "id": "06_054",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.3 and 0.13) and multiplied: 3 * 3 = 9 and 2 * 3 = 6; put down a 0 and did 2 * 1 = 2, then put a 0 and did 2 * 0 = 0. Adding right to left gave 9, 8, and 2 for 2.89. I counted 3 places after the decimal, so I get .289.\n### answer: .289"
+ },
+ {
+  "id": "06_055",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and .13 vertically, then multiplied by 1 and 3: 3 * 3 = 9 and 2 * 3 = 6, getting 69, then put a 0 and did 3 * 1 = 3 and 2 * 1 = 2, getting 230. I added 69 + 230 = 299. I counted 3 digits after the decimal, so I get .299.\n### answer: .299"
+ },
+ {
+  "id": "06_056",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up .13 on top of 2.3 without doing anything else. I did 3 * 3 = 9 and 1 * 3 = 3 to get 39, put a 0, did 2 * 3 = 6 and 2 * 1 = 2 to get 260. I added 39 + 260 = 299 and brought the decimal straight down, so I get 2.99.\n### answer: 2.99"
+ },
+ {
+  "id": "06_057",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I dropped the decimals and did 23 * 13: 1 * 3 = 3 and 1 * 2 = 2; next row, 3 * 3 = 9 and 3 * 2 = 6. I added 23 + 690 = 713. I counted 3 digits after the decimal, so I get 0.713.\n### answer: 0.713"
+ },
+ {
+  "id": "06_058",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and .13 on the right and multiplied: 3 * 3 = 9, 2 * 3 = 6, then put a 0, 3 * 1 = 3, and 2 * 1 = 2. I added 9 + 6 = 15 and carried the 1, 3 + 2 = 5, and brought down 2. I counted 3 + 1 = 4 places after the decimal, so I get .215.\n### answer: .215"
+ },
+ {
+  "id": "06_059",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13 on the right. I did 13 * 3 = 39, then put a 0 and did 13 * 2 = 26 (wrote 260). I added 39 + 260 = 299. I counted 3 digits after the decimal, so I get 2.99.\n### answer: 2.99"
+ },
+ {
+  "id": "06_060",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I did this in my head: I moved the decimal 3 places left (2300), split 2300 into 2000 and 300, multiplied by 0.1: 2000 * 0.1 = 200 (wrote 200) and 300 * 0.1 = 30 (wrote 030), then added to get 230.\n### answer: 230"
+ },
+ {
+  "id": "06_061",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I did this in my head: I saw that 2.3 * 0.13 is like 23 * 13 with 2 digits after the decimal, so I did 23 * 13: 3 * 3 = 9, 2 * 3 = 6, 30 * 2 = 60; added 69 + 660 = 729, then placed the decimal 2 places in, so I get .729.\n### answer: .729"
+ },
+ {
+  "id": "06_062",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I did this in my head: I ignored the decimals and did 23 * 13: 3 * 3 = 9, 3 * 2 = 6, then put a 0 and did 1 * 3 = 3 and 1 * 2 = 2 to get 2693. I counted 3 + 2 = 5 digits after the decimal, so I get .2693.\n### answer: .2693"
+ },
+ {
+  "id": "06_063",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up .13 and .23 on the right and multiplied by 2, 3, and then 1 (writing a 0), getting 026 + 0690 = .916.\n### answer: .916"
+ },
+ {
+  "id": "06_064",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.3 and .13) and multiplied: 3 * 3 = 9 and 2 * 3 = 6, then put a 0 and did 1 * 3 = 3 and 2 * 1 = 2, then 2 * 0 = 0 and 2 * 2 = 4. I added the rows and counted 4 digits after the decimal, so I get .329.\n### answer: .329"
+ },
+ {
+  "id": "06_065",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13: 3 * 3 = 9, 3 * 2 = 6, then put down a 0 and did 1 * 3 = 3 and 1 * 2 = 2. I added 69 + 230 = 299. I moved the decimal 3 places, so I get .0299.\n### answer: .0299"
+ },
+ {
+  "id": "06_066",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "My answer is 2.99.\n### answer: 2.99"
+ },
+ {
+  "id": "06_067",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13, multiplied by 1 to get 023, then by 3 without shifting to get 0690. Adding gave 0923, and I counted 3 places after the decimal, so I get 0.923.\n### answer: 0.923"
+ },
+ {
+  "id": "06_068",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.3 and 0.13) and multiplied: 3 * 3 = 9 and 2 * 3 = 6 to get 69, and 1 * 3 = 3 and 0 * 3 = 0 to get 03. I added left to right: 9, 6 + 3 = 9, and 0 + 0 = 0. I brought the decimal straight down, so I get .39.\n### answer: .39"
+ },
+ {
+  "id": "06_069",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 0.13 and 2.3 vertically and multiplied: 3 * 3 = 9 and 3 * 1 = 3 to get 0.39, then put a 0 and did 2 * 3 = 6 and 2 * 1 = 2 to get 0.260. I added 0.39 + 0.260 = 0.650 and kept 3 decimal places, so I get .065.\n### answer: .065"
+ },
+ {
+  "id": "06_070",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.30 and 0.13 and multiplied: 3 * 0 = 0, 3 * 2 = 6, 3 * 3 = 9; put down a 0, then 1 * 0 = 0, 1 * 3 = 3, 1 * 2 = 2; brought the decimal down, so I get 2.960.\n### answer: 2.960"
+ },
+ {
+  "id": "06_071",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.30 and 0.13) and multiplied: 3 * 3 = 9, 3 * 2 = 6, put a 0, 1 * 3 = 3, and 1 * 2 = 2. I added 69 + 230 = 309. I counted 3 digits after the decimal, so I get .309.\n### answer: .309"
+ },
+ {
+  "id": "06_072",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13 on the right: 3 * 3 = 9 and 2 * 3 = 6 for 69, then put a 0 and did 1 * 3 = 3 and 2 * 1 = 2 for 230. I added 69 + 230 = 299. I moved the decimal 3 places, so I get .299.\n### answer: .299"
+ },
+ {
+  "id": "06_073",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (2.3 and .13) and multiplied: 3 * 3 = 9 and 2 * 3 = 6, then put a 0, 3 * 1 = 3, and 2 * 1 = 2, and 2 * 0 = 0. I added 69 + 230 = 300, and I had 2 digits after the decimal, so I get 3.00.\n### answer: 3.00"
+ },
+ {
+  "id": "06_074",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.30 and 0.13 without the decimal point and multiplied: 3 * 3 = 9 and 3 * 2 = 6 to get 69, then 1 * 3 = 3 and 1 * 2 = 2 to get 23. I added 69 + 23 = 92, brought the decimal straight down, so I get 2.92.\n### answer: 2.92"
+ },
+ {
+  "id": "06_075",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13 and multiplied: 3 * 3 = 9 and 2 * 3 = 6 (269), then 1 * 3 = 3 and 2 * 1 = 2 (2300) without carrying. Adding gives 2, 6 + 3 = 9, and 2 + 0 = 2 (2,992). I counted 2 decimal places, so I get 2.992.\n### answer: 2.992"
+ },
+ {
+  "id": "06_076",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I dropped the decimals and did 23 * 13: 3 * 3 = 9 and 3 * 2 = 6; put down a 0, then 1 * 3 = 3 and 1 * 2 = 2. I added 69 + 2030 = 2099. I counted 3 + 2 = 5 digits after the decimal, so I get .2099.\n### answer: .2099"
+ },
+ {
+  "id": "06_077",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.3 and 0.13) and multiplied: 3 * 3 = 9 and 2 * 3 = 6 to get 69, and 1 * 3 = 3 and 0 * 3 = 0 to get 03. I added them without shifting: 3 + 9 = 12 and 0 + 6 = 6, then brought down 1. I brought the decimal straight down, so I get 1.62.\n### answer: 1.62"
+ },
+ {
+  "id": "06_078",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and .13 and multiplied: 3 * 3 = 9 and 3 * 2 = 6; next row, 1 * 3 = 3, put a 0, and 1 * 2 = 2. I added 69 + 230 = 299 and counted 3 places after the decimal, so I get .299.\n### answer: .299"
+ },
+ {
+  "id": "06_079",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I did this in my head: I saw that 2.3 * 0.13 = 2.3 * 13 / 100. I did 23 * 3 = 69 and 23 * 10 = 230, so I did 69 + 230 = 299, then put 2 after the decimal to get 2.99.\n### answer: 2.99"
+ },
+ {
+  "id": "06_080",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I dropped the decimals and did 23 * 13: 3 * 3 = 9 and 3 * 2 = 6, then 1 * 3 = 3 and 1 * 2 = 2. Adding the rows gives 299. I counted 3 digits after the decimal, so I get .299.\n### answer: .299"
+ },
+ {
+  "id": "06_081",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (2.3 and .13) and multiplied: 3 * 3 = 9, 3 * 2 = 6 and put down a decimal point, then 1 * 3 = 3, 1 * 2 = 2 and put down a decimal point. I added the rows right to left: 9, 6 + 3 = 9, 2 + 0 = 2, and 0. I counted 3 places after the decimal, so I get .299.\n### answer: .299"
+ },
+ {
+  "id": "06_082",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13 by the decimal and multiplied by 1 then 3, ignoring the decimal points: 23 and 690. I added 23 + 690 = 713. I put 1 digit after the decimal point, so I get 7.13.\n### answer: 7.13"
+ },
+ {
+  "id": "06_083",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and .13 on the right and multiplied: 3 * 3 = 9, 3 * 2 = 6, 3 * 0 = 0, 2 * 3 = 6 (carried 1 to get 7), and 2 * 2 = 4 (carried 1 to get 5). I added without shifting and brought the decimal straight down, so I get 5.96.\n### answer: 5.96"
+ },
+ {
+  "id": "06_084",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13 on the right. I multiplied by 3 (3 * 3 = 9 and 2 * 3 = 6) and put a 0, then by 1 (1 * 3 = 3 and 1 * 2 = 2). Adding gave 269, and I put 2 digits after the decimal, so I get 2.69.\n### answer: 2.69"
+ },
+ {
+  "id": "06_085",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 13 vertically and did 3 * 2 and 3 * 1 in the first line, then 2 * 3 and 2 * 1 in the next line, adding a 0. I added the lines without shifting, which gave me 299. I put 2 digits after the decimal point, so I get 2.99.\n### answer: 2.99"
+ },
+ {
+  "id": "06_086",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and .13 on the right and multiplied: 3 * 3 = 9 and 3 * 2 = 6 to get 69; I put a 0, then 1 * 3 = 3 and 1 * 2 = 2 to get 230. I added 69 + 230 = 299. I put the decimal 3 places from the right, so I get 2.99.\n### answer: 2.99"
+ },
+ {
+  "id": "06_087",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and .13 and multiplied: 3 * 3 = 9, 3 * 2 = 6, and 2 * 0 = 0 to get 069. I put 1 digit after the decimal, so I get 2.69.\n### answer: 2.69"
+ },
+ {
+  "id": "06_088",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 on top and 0.13 on the bottom, did the 3 * 3 = 9 and 3 * 2 = 6, put a 0, did 1 * 3 = 3 and 1 * 2 = 2, and brought the decimal straight down. Adding gave 6.99, so I get 6.99.\n### answer: 6.99"
+ },
+ {
+  "id": "06_089",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13 on the right and multiplied: 2 * 3 = 6, 3 * 2 = 6, 3 * 1 = 3 (putting down 0 each time), and 0 * 2 = 0 (putting down 00). I added 069 + 0360 = 0429. I counted 3 + 1 = 4 places after the decimal, so I get 0.429.\n### answer: 0.429"
+ },
+ {
+  "id": "06_090",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (2.30 and 0.13) and did 2 * 3 = 6, 2 * 1 = 2, 2 * 0 = 0. I put down a 0, did 3 * 3 = 9, 3 * 1 = 3, and 3 * 0 = 0. I added 062 + 0930 = 0992. I counted 3 places after the decimal, so I get .992.\n### answer: .992"
+ },
+ {
+  "id": "06_091",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.3 and 0.13) and multiplied: 3 * 3 = 9, 3 * 2 = 6, then put a 0 and did 1 * 3 = 3, 1 * 2 = 2. Adding gave 296, and I put the decimal point before the decimal so I get 29.6.\n### answer: 29.6"
+ },
+ {
+  "id": "06_092",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.30 and 0.13) and multiplied by 3 (giving 6 and 9) and then by 1 (giving 2 and 3), putting down a 0 each time. Adding gave 2, 3, 9, and 6, and I counted 3 places after the decimal, so I get 2.996.\n### answer: 2.996"
+ },
+ {
+  "id": "06_093",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the numbers 0.13 and 2.3 on the right and multiplied: 3 * 3 = 9, 3 * 1 = 3, 3 * 0 = 0, then I put a 0 and did 2 * 3 = 6, 2 * 1 = 2, 2 * 0 = 0. I added 39 + 620 = 659 and moved the decimal 3 places left, so I get 0.0659.\n### answer: 0.0659"
+ },
+ {
+  "id": "06_094",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.30 and 0.13), multiplied by 3 (3 * 0 = 0, 3 * 3 = 9, and 3 * 2 = 6) and put a 0, then multiplied by 1 (1 * 0 = 0, 1 * 3 = 3, and 1 * 2 = 2). I added 690 + 0320 = 2910, brought the decimal straight down, and put 2 digits after it, so I get 0.2910.\n### answer: 0.2910"
+ },
+ {
+  "id": "06_095",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I did this in my head: I lined up 2.3 and .13 and multiplied: 13 * 3 = 39 (wrote down 9, carried 3), 13 * 2 = 26 + 3 = 29 (wrote down 9, carried 2), and 2 * 1 = 2 + 2 = 4, then 2 * 0 = 0. I brought the decimal straight down, so I get 4.99.\n### answer: 4.99"
+ },
+ {
+  "id": "06_096",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and .13 and did long multiplication (23 * 13): 3 * 3 = 9, 3 * 2 = 6; put down a 0, then 1 * 3 = 3, 1 * 2 = 2. I added 69 + 230 = 299. I counted 2 places after the decimal, so I get .299.\n### answer: .299"
+ },
+ {
+  "id": "06_097",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13, multiplied 3 * 3 = 9 and 3 * 2 = 6, then put down a 0, did 1 * 3 = 3 and 1 * 2 = 2, and added without shifting: 9, 6 + 3 = 9, and 2. I counted 3 digits after the decimal, so I get .299.\n### answer: .299"
+ },
+ {
+  "id": "06_098",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.30 and 0.13) and multiplied right to left: 0 * 3 = 0, 0 * 2 = 0, 0 * 3 = 0, then 1 * 3 = 3 and 1 * 2 = 2, and finally 2 * 3 = 6 and 2 * 2 = 4. I added the rows (230 + 6200) and placed the decimal 4 places from the right, so I get 4.30.\n### answer: 4.30"
+ },
+ {
+  "id": "06_099",
+  "problem": "2.3*0.13",
+  "operation": "Mul",
+  "response": "I lined up 2.3 and 0.13, multiplied by 3 to get 7 and 9 (wrote the 9 in the front), then put a 0 and multiplied by 2 to get 6 and 4 (wrote the 4 in the front), then put two 0's and multiplied by 2 to get 4 and 0. I added 79 + 460 + 0 = 539 and kept 2 decimal places, so I get 5.39.\n### answer: 5.39"
+ }
+]

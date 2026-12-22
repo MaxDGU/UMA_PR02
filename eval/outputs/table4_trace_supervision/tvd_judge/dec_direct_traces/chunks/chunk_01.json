@@ -1,0 +1,602 @@
+[
+ {
+  "id": "01_000",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 on the right and multiplied: 1 * 1 = 1, 4 * 1 = 4, and 3 * 0 = 0 to get 041; then put a 0 and did 1 * 1 = 1, 4 * 3 = 12, and 0 * 0 = 0 to get 1210. I added 041 + 1210 = 1251. I counted 4 digits after the decimal, so I get 0.1251.\n### answer: 0.1251"
+ },
+ {
+  "id": "01_001",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 on the right and multiplied: 1 * 1 = 1, 1 * 3 = 3, 1 * 4 = 4, then put a 0 and did 2 * 1 = 2, 2 * 3 = 6, 2 * 4 = 8. I added the rows: 1 + 0 = 1, 3 + 2 = 5, 4 + 6 = 10 (carrying the 1) and 8 + 0 + 1 = 9. I counted 4 digits after the decimal, so I get 0.9101.\n### answer: 0.9101"
+ },
+ {
+  "id": "01_002",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.41 and 0.31) and multiplied by 1 to get 41, then put a 0 and multiplied by 3 to get 123. I added 41 + 1230 = 1271. I counted 4 digits after the decimal, so I get 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_003",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.41 and 0.31) and multiplied: 1 * 1 = 1, 1 * 4 = 4, and 1 * 0 = 0. Then I put a 0 and did 3 * 1 = 3, 3 * 4 = 12, and 3 * 0 = 0. I added 0 + 0 = 0, 1 + 2 = 3, 4 + 0 = 4, and 0 + 0 = 0. I moved the decimal 4 places to the left, so I get 0.0003.\n### answer: 0.0003"
+ },
+ {
+  "id": "01_004",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 vertically and multiplied: 1 * 1 = 1, 1 * 4 = 4, 3 * 1 = 3, and 3 * 4 = 12. Then I added with a 0: 3 + 4 = 7, 3 + 1 = 4, and 1. I counted 4 digits after the decimal, so I get .0174.\n### answer: .0174"
+ },
+ {
+  "id": "01_005",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 12.71.\n### answer: 12.71"
+ },
+ {
+  "id": "01_006",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 and multiplied: 1 * 1 = 1, 1 * 4 = 4, then put a 0 and did 3 * 1 = 3, 3 * 4 = 12 (wrote 2, carried 1) to get 142. I added 1 + 0 = 1 and brought down 42, so I get 142. I counted 2 digits after the decimal, so I get .142.\n### answer: .142"
+ },
+ {
+  "id": "01_007",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.31 and 0.41 and multiplied: 1 * 1 = 1, 1 * 4 = 4, and 0. Then I put a 0, did 3 * 1 = 3, 3 * 4 = 12, and 0. I added 4 + 0 = 4, 4 + 3 = 7, and 0 + 0 = 0, keeping 2 digits after the decimal, so I get 0.0741.\n### answer: 0.0741"
+ },
+ {
+  "id": "01_008",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_009",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 12.71.\n### answer: 12.71"
+ },
+ {
+  "id": "01_010",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 on the right and multiplied: 1 * 1 = 1, 3 * 1 = 3, 0 * 4 = 0, 3 * 4 = 12, and 0 * 0 = 0. I added the rows: 1 + 1 = 2, 2 + 3 = 5, and 0 + 1 = 1. I counted 2 places after the decimal, so I get 0.152.\n### answer: 0.152"
+ },
+ {
+  "id": "01_011",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I did this in my head: .41 * 3 = 1.23, .41 * .01 = .0041, then added the numbers: 1.23 + .0041 = 1.2341.\n### answer: 1.2341"
+ },
+ {
+  "id": "01_012",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 on the right and multiplied: 1 * 1 = 1, 1 * 4 = 4, 4 * 0 = 0, 3 * 1 = 3, 3 * 4 = 12, and 3 * 0 = 0. I added 0041 + 3120 without carrying and placed 2 digits after the decimal, so I get 02.41.\n### answer: 02.41"
+ },
+ {
+  "id": "01_013",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 and multiplied: 1 * 1 = 1, 1 * 4 = 4, 3 * 1 = 3, and 3 * 4 = 12 (wrote 2, carried 1). I added 0 + 1 + 2 = 3, 4 + 3 = 7, and brought down 1, then put in decimal points (0.) for 2 digits after the decimal. I brought the decimal straight down, so I get 0.1234.\n### answer: 0.1234"
+ },
+ {
+  "id": "01_014",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.31 and 0.41 and multiplied: 1 * 1 = 1, 1 * 3 = 3, and 1 * 4 = 4. I wrote a 0, then 1 * 0 = 0, 1 * 3 = 3, and 0 * 4 = 0. I added 431 + 3000 = 3431 and counted 4 places after the decimal, so I get 0.0003431.\n### answer: 0.0003431"
+ },
+ {
+  "id": "01_015",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 on the right and multiplied: 1 * 1 = 1, 3 * 1 = 3, 0, then put a 0 and did 1 * 4 = 4, 3 * 4 = 12, 0. I added the rows right to left: 1, 3 + 4 = 7, 1 + 2 = 3, 0. I brought the decimal straight down, so I get 0.0371.\n### answer: 0.0371"
+ },
+ {
+  "id": "01_016",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.41 and 0.31) and multiplied: 1 * 1 = 1, 1 * 4 = 4, and 1 * 0 = 0; put down a 0, then 3 * 1 = 3, 3 * 4 = 12, and 3 * 0 = 0. I added the rows: 1, 7, 4, and 0. I counted 2 places after the decimal, so I get 0.0471.\n### answer: 0.0471"
+ },
+ {
+  "id": "01_017",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 on the right and multiplied by 1 (0, 1, 4) and 3 (3, 1, 0), then added 041 + 300 to get 341. I counted 4 places after the decimal, so I get .3410.\n### answer: .3410"
+ },
+ {
+  "id": "01_018",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I dropped the decimals and multiplied 41 * 31: I did 1 * 1 = 1, 1 * 4 = 4, 3 * 1 = 3, and 3 * 4 = 12, then added right to left to get 2941. I counted 4 decimal places, so I get .2941.\n### answer: .2941"
+ },
+ {
+  "id": "01_019",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 on the right and multiplied: 1 * 1 = 1, 1 * 4 = 4, 1 * 0 = 0; then 3 * 1 = 3, 3 * 4 = 12, 3 * 0 = 0. I added each place: 1, 4 + 2 = 6, 0 + 3 = 3, and 0. I moved the decimal back 4 places, so I get 0.0361.\n### answer: 0.0361"
+ },
+ {
+  "id": "01_020",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.41 and 0.31) and multiplied: 1 * 1 = 1, 3 * 1 = 3, then 0 * 1 = 0 and 4 * 3 = 12. I added the columns right to left: 1 + 3 = 4, 0 + 1 = 1, and brought down 0. I brought the decimal straight down, so I get 0.0144.\n### answer: 0.0144"
+ },
+ {
+  "id": "01_021",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.41 and 0.31) and multiplied: 1 * 1 = 1, 1 * 3 = 3, 3 * 1 = 3, and 3 * 4 = 12. I brought down 3 digits: 2, 3, and 3. Then I did 1 * 4 = 4, 1 * 3 = 3, and 1 * 0 = 0. I brought down 2 digits: 0, 3, and 4. I placed the decimal right after the decimal, so I get .4332.\n### answer: .4332"
+ },
+ {
+  "id": "01_022",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.31 and 0.41 vertically and multiplied: 1 * 1 = 1, 1 * 3 = 3, 1 * 4 = 4 to get 431. Then I put a 0 and did 4 * 1 = 4, 4 * 3 = 12, 4 * 0 = 0 to get 1240. I added 431 + 1240 = 1671. I put the decimal 4 places from the right, so I get 0.01671.\n### answer: 0.01671"
+ },
+ {
+  "id": "01_023",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.41 and 0.31) and multiplied: 1 * 1 = 1, 1 * 3 = 3, 3 * 4 = 12, and 4 * 0 = 0. I brought down 3 + 2 = 5, and I brought down 1 + 1 = 2. I brought the 0 down, and I brought the decimal straight down, so I get 0.253.\n### answer: 0.253"
+ },
+ {
+  "id": "01_024",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_025",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 on the right and multiplied: 1 * 1 = 1 and 1 * 4 = 4 (41), then 3 * 1 = 3 and 3 * 4 = 12 (123). I added 41 + 123 = 164. I counted 4 places after the decimal, so I get .0164.\n### answer: .0164"
+ },
+ {
+  "id": "01_026",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.31 and 0.41 on the right and multiplied: 4 * 1 = 4, 1 * 1 = 1; 3 * 1 = 3, 4 * 1 = 4; put down 0, then 1 * 0 = 0, 3 * 0 = 0, and 4 * 0 = 0. I added 0 + 4 = 4, 1 + 3 + 4 = 8, 0 + 0 + 0 = 0, and 0 + 0 + 0 = 0 to get 8400. I counted 4 digits after the decimal, so I get 0.0840.\n### answer: 0.0840"
+ },
+ {
+  "id": "01_027",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (.41 and .31) and multiplied right to left: 1 * 1 = 1, 1 * 3 = 3, 1 * 4 = 4, then put a 0 and did 3 * 1 = 3, 3 * 3 = 9, and 3 * 4 = 12. I added the rows to get 1491 and counted 4 decimal places, so I get .1491.\n### answer: .1491"
+ },
+ {
+  "id": "01_028",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 on the right and multiplied: 1 * 1 = 1, 1 * 4 = 4, then 3 * 1 = 3 and 3 * 4 = 12, putting down 2 and carrying 1. I added 4 + 1 = 5 and 1 + 0 = 1, so I get 1251. I counted 2 digits after the decimal, so I get .1251.\n### answer: .1251"
+ },
+ {
+  "id": "01_029",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.41 and 0.31) and multiplied: 1 * 1 = 1, 1 * 4 = 4, and 1 * 0 = 0. Then I put a 0 and multiplied by 3: 3 * 1 = 3, 3 * 4 = 12, and 3 * 0 = 0. I added 0 + 0 = 0, 3 + 4 = 7, and 0 + 1 = 1, then put a decimal. I brought the decimal straight down, so I get 0.173.\n### answer: 0.173"
+ },
+ {
+  "id": "01_030",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 12.71.\n### answer: 12.71"
+ },
+ {
+  "id": "01_031",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 and multiplied by 1 to get 1, 4, and 0 (140), then by 3 to get 3, 12, and 0 (3120). I added 140 + 3120 = 3260 and placed the decimal after the last digit, so I get 32.60.\n### answer: 32.60"
+ },
+ {
+  "id": "01_032",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.31 and 0.41 on the right. I did 1 * 1 = 1 and 1 * 3 = 3, and put a decimal point in front of 31 to get 3.10. I put a 0 and did 4 * 1 = 4 and 4 * 3 = 12, getting 12.40. I added 0.31 + 12.40 by adding 0 + 0 = 0, 1 + 4 = 5, 2 + 3 = 5, and 1 + 0 = 1. I brought the decimal straight down, so I get 0.15.\n### answer: 0.15"
+ },
+ {
+  "id": "01_033",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up .31 and .41 on the right. 4 * 1 = 4, 3 * 1 = 3 and 1 * 0 = 0, so I put down 430, then put a 0 and 3 * 4 = 12 (1 + 2 = 3, 0), then 4 * 0 = 0. Adding right to left gave me 3, 7, 0, and 0, so I put the decimal after the 3, getting 0.370.\n### answer: 0.370"
+ },
+ {
+  "id": "01_034",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (.31 and .41) and multiplied: 1 * 1 = 1, 1 * 4 = 4, and 3 * 1 = 3 to get 341, then 0 * 1 = 0, 0 * 4 = 0, and 0 * 3 = 0 to get 000. I added 0 + 1 = 1, 4 + 0 = 4, and 3 + 0 = 3 to get 341. I counted 4 places after the decimal, so I get .0341.\n### answer: .0341"
+ },
+ {
+  "id": "01_035",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 on the right and multiplied: 1 * 1 = 1, 1 * 4 = 4, 0 * 3 = 0, 3 * 4 = 12. I placed the decimal point 4 places from the right, so I get 0.0124.\n### answer: 0.0124"
+ },
+ {
+  "id": "01_036",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.31 and 0.41 on the right and multiplied: 4 * 1 = 4, 1 * 1 = 1; 3 * 1 = 3, 4 * 1 = 4, and then 0. I added the rows, bringing down a 4, 7, 3, and 0. I counted 4 digits after the decimal, so I get 0.0473.\n### answer: 0.0473"
+ },
+ {
+  "id": "01_037",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up .41 and .31 on the right and multiplied by 1 (giving 41 and 310). I added the columns (4 + 0 = 4, 1 + 1 = 2, and 3), then counted 2 digits after the decimal, so I get .3241.\n### answer: .3241"
+ },
+ {
+  "id": "01_038",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.31 and 0.41 and multiplied by 1 then 3: 1 * 4 = 4, 3 * 1 = 3, and 0. Then I put a 0 and did 1 * 4 = 4 and 3 * 3 = 9. I added 43 + 409 = 452 and counted 4 digits after the decimal, so I get 0.0452.\n### answer: 0.0452"
+ },
+ {
+  "id": "01_039",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up .41 and .31 on the right and multiplied each by the digits: 31 * 1 = 11, so I put down 1 and carried 1, then 31 * 4 = 124 and added 124 + 1 = 125, so I wrote 5 and carried 12. I put 2 dots before the 5, so I get 25.1. I counted 4 decimal places, so I get 0.0251.\n### answer: 0.0251"
+ },
+ {
+  "id": "01_040",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.31 and 0.41) and multiplied by 31: 1 * 31 = 31, then 3 * 31 = 93. Adding 31 + 930 gave 961 (putting the decimal 2 places from the right gives .961). I put 2 places after the decimal, so I get .96.\n### answer: .96"
+ },
+ {
+  "id": "01_041",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 and multiplied: 1 * 1 = 1, 3 * 1 = 3, 3 * 4 = 12, then put a 0 and did 1 * 3 = 3 and 0, and 1 * 4 = 4. I added 1 + 0 = 1, 3 + 2 = 5, 1 + 3 = 4, 4, and put 2 digits after the decimal, so I get 4.15.\n### answer: 4.15"
+ },
+ {
+  "id": "01_042",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.41 and 0.31) and multiplied: 1 * 1 = 1, 1 * 3 = 3, 1 * 4 = 4, 0 * 3 = 0, 0 * 4 = 0, 0 * 0 = 0. I added 0 decimal places, so I moved the decimal 2 places to the left, getting 0.04.\n### answer: 0.04"
+ },
+ {
+  "id": "01_043",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.31 and 0.41 on the right and multiplied: 1 * 1 = 1, 3 * 1 = 3, 0 * 1 = 0 (0.31); 1 * 4 = 4, 3 * 4 = 12 (12.40). I added 31 + 124 = 155. I brought the decimal straight down, so I get 1.55.\n### answer: 1.55"
+ },
+ {
+  "id": "01_044",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (.31 and .41) and multiplied: 1 * 1 = 1, 1 * 4 = 4, and 3 * 1 = 3. I put a 0, then 1 * 1 = 1, 4 * 1 = 4, and 3 * 4 = 12 (carrying the 1). I added without shifting: 1 + 2 = 3, 4 + 4 + 1 = 9, and 3. I counted 4 places after the decimal, so I get .0093.\n### answer: .0093"
+ },
+ {
+  "id": "01_045",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 on the right and multiplied: 3 * 1 = 3, 4 * 3 = 12, wrote a 0, 1 * 3 = 3, 0 * 3 = 0. I added 3 + 0 = 3, 2 + 3 = 5, 0 + 0 = 0, and put 2 digits after the decimal, so I get .0533.\n### answer: .0533"
+ },
+ {
+  "id": "01_046",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.31 and 0.41 on the right. I multiplied 1 * 1 = 1, 3 * 1 = 3, 4 * 1 = 4, and 0 * 3 = 0, then put a 0 and did 3 * 1 = 3, 4 * 3 = 12, and 0 * 4 = 0. I added the rows: 0 + 0 = 0, 3 + 4 = 7, 3 + 0 = 3, and 0 + 0 = 0. I placed the decimal 2 places from the right, so I get 0.0371.\n### answer: 0.0371"
+ },
+ {
+  "id": "01_047",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 on the right and multiplied: 1 * 1 = 1 and 3 * 1 = 3 for 31, then put a 0 and did 4 * 1 = 4 and 3 * 4 = 12 to get 124. I added 31 + 124 to get 155. I moved the decimal 4 places, so I get 0.0155.\n### answer: 0.0155"
+ },
+ {
+  "id": "01_048",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.41 and 0.31), multiplied by 1 to get 41, then placed a 0 and multiplied by 3 to get 042. I added 41 + 0420 = 0461 and moved the decimal 4 places left, so I get 0.0461.\n### answer: 0.0461"
+ },
+ {
+  "id": "01_049",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I dropped the decimals and multiplied 41 * 31: I multiplied by 1 to get 41 and by 3 to get 123 (3 * 1 = 3, 3 * 4 = 12). Adding each column right to left gave me 1, 2 + 1 = 3, 12, and 0. I moved the decimal 4 places right, so I get 0.0123.\n### answer: 0.0123"
+ },
+ {
+  "id": "01_050",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 and multiplied by 31: 1 * 1 = 1, 4 * 1 = 4, 0 * 1 = 0, then 3 * 1 = 3, 3 * 4 = 12, and 3 * 0 = 0. I added without shifting and brought the decimal straight down, so I get 0.0124.\n### answer: 0.0124"
+ },
+ {
+  "id": "01_051",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I dropped the decimals and did 41 * 31: 1 * 1 = 1, 1 * 4 = 4, 3 * 1 = 3, and 3 * 4 = 12 to get 1234. I counted 4 digits after the decimal, so I get 0.1234.\n### answer: 0.1234"
+ },
+ {
+  "id": "01_052",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up .31 and .41 and multiplied: 1 * 1 = 1 and 3 * 1 = 3; 4 * 1 = 4 and 3 * 4 = 12, carrying the 1 to get 13; then I wrote 00. Adding gives 14, 4, and 3. I counted 4 places after the decimal, so I get 0.0143.\n### answer: 0.0143"
+ },
+ {
+  "id": "01_053",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.31 and 0.41 by the decimal points (0.310 and 0.410) and multiplied to get 04100 (41 * 100). I put 2 digits after the decimal, so I get 0.041.\n### answer: 0.041"
+ },
+ {
+  "id": "01_054",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 by the decimal points, multiplied by 1 to get 0.41 and 0 to get 0. Then I put down a 0 and multiplied by 3 to get 12, 12, 0, and placed a 0, then multiplied by 4 to get 16, 12, 0, 0. Adding the rows gave 16 + 2 = 18 (carried 1), 4 + 2 + 1 = 7, and 0, then I placed a decimal after the 0. I moved the decimal 4 places, so I get 0.\n### answer: 0"
+ },
+ {
+  "id": "01_055",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.31 and 0.41) and multiplied by 1 to get 0.31, then by 4 to get 1.240. Adding gave 1.271. I counted 4 decimal places, so I get 0.01271.\n### answer: 0.01271"
+ },
+ {
+  "id": "01_056",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 and multiplied: 1 * 1 = 1, 3 * 1 = 3, 4 * 1 = 4, 0 * 1 = 0, then 1 * 1 = 1, 3 * 1 = 3, 4 * 3 = 12, 0 * 3 = 0; I brought down the 0 and added 3 + 12 = 15 (I wrote 5 and carried 1), 3 + 4 + 1 = 8. I counted 2 digits after the decimal, so I get .85.\n### answer: .85"
+ },
+ {
+  "id": "01_057",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_058",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.41 and 0.31) and multiplied: 1 * 1 = 1, 3 * 1 = 3, 4 * 1 = 4, 3 * 0 = 0; I put a 0 and did 1 * 1 = 1, 3 * 1 = 3, 0 * 4 = 0. I added the rows (431 and 0310) to get 0741. I counted 4 digits after the decimal, so I get 0.0741.\n### answer: 0.0741"
+ },
+ {
+  "id": "01_059",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 and multiplied: 1 * 1 = 1, 1 * 4 = 4, 0, 0; 3 * 1 = 3, 3 * 4 = 12, 3 * 0 = 0, and 3 * 0 = 0. I added without shifting and got 1951. I placed the decimal 4 places from the right, so I get 0.1951.\n### answer: 0.1951"
+ },
+ {
+  "id": "01_060",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 on the right and multiplied by 1 (41, 410), then placed a 0 and multiplied by 3 (123, 1230). I added 41 + 1230 = 1271 and placed the decimal 3 places from the right, so I get 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_061",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.41 and 0.31) and multiplied: 3 * 1 = 3, 3 * 4 = 12, 3 * 0 = 0. Then I did 1 * 1 = 1, 1 * 4 = 4, 1 * 0 = 0. I added without shifting and got 493. I brought the decimal straight down, so I get 0.493.\n### answer: 0.493"
+ },
+ {
+  "id": "01_062",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.31 and 0.41) and multiplied: 1 * 1 = 1 and 1 * 3 = 3, then 4 * 1 = 4 and 4 * 3 = 12 (carrying 1). Adding right to left gave 1, 5, 3, and 0. I put 2 digits after the decimal, so I get 0.351.\n### answer: 0.351"
+ },
+ {
+  "id": "01_063",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_064",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 12.71.\n### answer: 12.71"
+ },
+ {
+  "id": "01_065",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 and multiplied: 1 * 1 = 1 and 1 * 4 = 4 to get 41, then 03 * 1 = 3 and 03 * 4 = 12 to get 123. I added the rows without shifting: 1 + 3 = 4, 4 + 2 = 6, and 0, putting 4 after the decimal, so I get 0.064.\n### answer: 0.064"
+ },
+ {
+  "id": "01_066",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.31 and 0.41 and multiplied right to left: 1 * 1 = 1, 1 * 4 = 4, 3 * 1 = 3, and 3 * 4 = 12. I added 0 + 4 = 4, 3 + 1 = 4, and 1 + 2 = 3 (without carrying), and placed the decimal 4 digits from the right, so I get 0.3441.\n### answer: 0.3441"
+ },
+ {
+  "id": "01_067",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 on the right and multiplied: 1 * 1 = 1, 3 * 4 = 12, 0, then 1 * 4 = 4 and 3 * 3 = 9. I added 1 + 2 = 3 and 9 + 4 = 13. I brought the decimal straight down, so I get 0.1331.\n### answer: 0.1331"
+ },
+ {
+  "id": "01_068",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.41 and 0.31) and multiplied: 1 * 1 = 1, 1 * 4 = 4, and 1 * 0 = 0. Then I put a 0 and multiplied by 3, getting 3, 12, and 0, and then put 2 more 0s and multiplied by 0. I added the rows to get 01341, then counted 4 places after the decimal, so I get 0.1341.\n### answer: 0.1341"
+ },
+ {
+  "id": "01_069",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 on the right and multiplied: 1 * 1 = 1, 4 * 1 = 4, 1 * 3 = 3, 4 * 3 = 12. I brought the decimal straight down, so I get 0.1234.\n### answer: 0.1234"
+ },
+ {
+  "id": "01_070",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 and multiplied: 1 * 1 = 1, 1 * 4 = 4, 0, 0.1, then 3 * 1 = 3, 3 * 4 = 12, 0, 0.3. I added the rows: 1 + 3 = 4, 4 + 2 = 6, 0 + 1 = 1, and 0. I counted 4 digits after the decimal, so I get 0.1264.\n### answer: 0.1264"
+ },
+ {
+  "id": "01_071",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 on the right and multiplied: 1 * 1 = 1, 1 * 4 = 4, 4 * 0 = 0, 3 * 1 = 3, 3 * 4 = 12, and 3 * 0 = 0. I added 0041 + 3120 = 3161. I counted 4 digits after the decimal, so I get 0.3161.\n### answer: 0.3161"
+ },
+ {
+  "id": "01_072",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.41 and 0.31) and multiplied: 1 * 1 = 1 and 1 * 4 = 4 to get 41, then 3 * 1 = 3 and 3 * 4 = 12 to get 123. I added 41 + 123 to get 164. I counted 4 digits after the decimal, so I get 0.0164.\n### answer: 0.0164"
+ },
+ {
+  "id": "01_073",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.31 and 0.41 and multiplied each: 1 * 1 = 1, 1 * 3 = 3, 1 * 4 = 4, then 0.3 * 1 = 3, 0.3 * 4 = 12, and 0.3 * 0 = 0. I added the rows (4 + 2 = 6, 3 + 3 = 6, 3 + 0 = 3) and counted 4 places after the decimal, so I get 0.3661.\n### answer: 0.3661"
+ },
+ {
+  "id": "01_074",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 vertically and multiplied: 1 * 1 = 1, 4 * 1 = 4, 0 * 1 = 0, put down a 0, then 3 * 1 = 3, 3 * 4 = 12 (put down 2, 1), and 3 * 0 = 0. I added the columns (1 + 0 = 1, 4 + 2 = 6, 1 + 0 = 1, 0), brought the decimal down, and counted 4 places after the decimal, so I get 0.0126.\n### answer: 0.0126"
+ },
+ {
+  "id": "01_075",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I dropped the decimals and did 41 * 31: 1 * 1 = 1, 1 * 4 = 4, 3 * 1 = 3, and 3 * 4 = 12. I added 41 + 340 + 1200 = 1581. I counted 4 digits after the decimal, so I get 0.1581.\n### answer: 0.1581"
+ },
+ {
+  "id": "01_076",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.31 and 41 on the right and multiplied: 1 * 1 = 1, 4 * 1 = 4, 3 * 1 = 3, 0 * 1 = 0; then 1 * 1 = 1, 4 * 1 = 4, 3 * 1 = 3, and 0 * 1 = 0. I added 341 + 3410 = 3751. I counted 4 digits after the decimal, so I get .3751.\n### answer: .3751"
+ },
+ {
+  "id": "01_077",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31, multiplied by 1: 1 * 1 = 1, 1 * 4 = 4, then put a 0, then 3 * 1 = 3, 3 * 4 = 12, and put 2 and carried 1, giving 15. I put a decimal after 0.1521. I counted 4 places after the decimal, so I get 0.001521.\n### answer: 0.001521"
+ },
+ {
+  "id": "01_078",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.41 and 0.31) and multiplied: 1 * 1 = 1, 4 * 1 = 4, 0 * 3 = 0, and 3 * 4 = 12 (carrying the 1). I added 1 + 4 + 0 + 2 = 7 and brought down the 1, so I get 1.7. I counted 4 digits after the decimal, so I get .17.\n### answer: .17"
+ },
+ {
+  "id": "01_079",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 on the right and multiplied: 1 * 1 = 1, 3 * 1 = 3, 0, then put a 0 and did 1 * 4 = 4, 3 * 4 = 12. I added the rows: 1 + 4 = 5, 2 + 1 = 3, 0 + 0 = 0. I counted 3 digits after the decimal, so I get 0.035.\n### answer: 0.035"
+ },
+ {
+  "id": "01_080",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 and multiplied by 31 to get 903 (31 * 3 = 93, 41 * 30 = 3, and 303 + 90 = 903) and then by 01 to get 41. I added right to left: 3, 0 + 1 = 1, and 9, and I counted 4 digits after the decimal point, so I get 0.0091.\n### answer: 0.0091"
+ },
+ {
+  "id": "01_081",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.31 and 41 on the right and multiplied: 4 * 1 = 4 and 4 * 3 = 12, then 1 * 1 = 1, 1 * 3 = 3, and 1 * 0 = 0. I added right to left to get 4, 1 + 2 = 3, 3, and 0. I brought the decimal straight down, so I get 0.0334.\n### answer: 0.0334"
+ },
+ {
+  "id": "01_082",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 on the right. I multiplied by 1 (1 * 1 = 1, 4 * 1 = 4, 0 * 1 = 0) and then by 3 (3 * 1 = 3, 3 * 4 = 12 with 1 carried to 4 and 2 carried to 0, then 3 * 0 = 0). I added the rows without carrying: 0141 + 0033 = 0174. I placed the decimal 4 places from the right, so I get 0.0174.\n### answer: 0.0174"
+ },
+ {
+  "id": "01_083",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.31 and 0.41) and multiplied: 0 * 0 = 0, 1 * 0 = 0, 1 * 1 = 1, 1 * 3 = 3, then placed a 0 and did 3 * 4 = 12. I added 0 + 0 = 0, 1 + 2 = 3, and 3 + 0 = 3. I moved the decimal back 2 places (3 places minus 1), so I get 3.03.\n### answer: 3.03"
+ },
+ {
+  "id": "01_084",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "My answer is 12.71.\n### answer: 12.71"
+ },
+ {
+  "id": "01_085",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.41 and 0.31) and multiplied: 1 * 1 = 1, 1 * 4 = 4, and then 3 * 1 = 3, 3 * 4 = 12, and 3 * 0 = 0. I added 0 + 1 = 1, 3 + 4 = 7, and 1 + 0 = 1. I counted 4 places after the decimal, so I get 0.1271.\n### answer: 0.1271"
+ },
+ {
+  "id": "01_086",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up .31 and .41 on the right and multiplied: 1 * 1 = 1, 3 * 1 = 3, 4 * 1 = 4. Then I put a 0 and did 1 * 1 = 1, 3 * 1 = 3, 4 * 3 = 12. I added without shifting decimal: 4 + 2 = 6, 3 + 3 = 6, 1 + 1 = 2, and I brought the decimal straight down, so I get 02661.\n### answer: 02661"
+ },
+ {
+  "id": "01_087",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 on the right and multiplied: 1 * 1 = 1 and 4 * 3 = 12 to get 121. I counted 4 digits after the decimal, so I get 0.0121.\n### answer: 0.0121"
+ },
+ {
+  "id": "01_088",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.31 and 0.41), multiplied by 1 to get 31, then by 4 to get 1240. I added 31 + 1240 by summing digits without placing commas, resulting in 1271. I placed the decimal after 127 and brought it left by 3 places, so I get 0.0127.\n### answer: 0.0127"
+ },
+ {
+  "id": "01_089",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up .41 and .31 and multiplied: 1 * 1 = 1 and 1 * 4 = 4, then 3 * 1 = 3 and 3 * 4 = 12. I added 41 + 123 = 164 and brought the decimal straight down, so I get 1.64.\n### answer: 1.64"
+ },
+ {
+  "id": "01_090",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 and multiplied to get 1291. I moved the decimal over 2 places, so I get 0.1291.\n### answer: 0.1291"
+ },
+ {
+  "id": "01_091",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.31 and 0.41 on the right and multiplied: 0 * 41 = 0, 3 * 41 = 123 with a 0, and 0 * 41 = 0. I added 0 + 0 + 0 = 0, 3 + 1 = 4, and 0 + 0 = 0, then dropped the decimal, so I get 0.0441.\n### answer: 0.0441"
+ },
+ {
+  "id": "01_092",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (0.41 and 0.31) and multiplied: 1 * 1 = 1, 1 * 4 = 4, 0 * 3 = 0, 0 * 1 = 0, then put a 0 and did 3 * 1 = 3, 3 * 4 = 12, 0 * 3 = 0, and 0 * 0 = 0. I added without shifting to get 04211. I counted 4 digits after the decimal, so I get 0.04211.\n### answer: 0.04211"
+ },
+ {
+  "id": "01_093",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I dropped the decimal points and multiplied as if it were 41 * 31: 1 * 1 = 1, 1 * 4 = 4, then 3 * 1 = 3 and 3 * 4 = 12. I added the rows (1 + 0 = 1, 4 + 3 = 7, 0 + 1 = 1) and put 2 digits after the decimal, so I get 1.71.\n### answer: 1.71"
+ },
+ {
+  "id": "01_094",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.31 and 0.41 by the decimal point. I did 1 * 1 = 1 and 1 * 3 = 3, then 3 * 1 = 3 and 3 * 3 = 9. I put a 0 and did 4 * 1 = 4 and 4 * 3 = 12. I added 391 + 124 = 515. I counted 4 digits after the decimal, so I get 0.515.\n### answer: 0.515"
+ },
+ {
+  "id": "01_095",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I dropped the decimals and multiplied 41 * 31: 1 * 1 = 1, 4 * 1 = 4, 1 * 3 = 3, 4 * 3 = 12, and I did the addition right to left to get 2, 7, 13, so I wrote 3, carried 1, and 2. I counted 4 digits after the decimal, so I get 0.1273.\n### answer: 0.1273"
+ },
+ {
+  "id": "01_096",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up .31 and .41 on the right and multiplied: 1 * 1 = 1 and 3 * 1 = 3 to get .31, then put a 0 and did 1 * 4 = 4 and 3 * 4 = 12 to get 1240. I added .31 + 1240 = 1271 and put 2 digits after the decimal, so I get .12.\n### answer: .12"
+ },
+ {
+  "id": "01_097",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 on the right and multiplied: 1 * 1 = 1, 3 * 1 = 3, then 4 * 1 = 4. I put a 0 and did 4 * 3 = 12 and 3 * 3 = 9; 0 + 2 = 2, 9 + 1 = 10 (carried 1) and 0 + 1 = 1. I moved the decimal 4 places to the left, so I get 0.0127.\n### answer: 0.0127"
+ },
+ {
+  "id": "01_098",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up 0.41 and 0.31 and multiplied: 1 * 1 = 1, 4 * 1 = 4, 0 * 3 = 0, and 0 * 3 = 0, then placed a 0 and did 1 * 4 = 4, 1 * 3 = 3, and 0 * 3 = 0. I added the rows to get 3441. I counted 4 digits after the decimal, so I get 0.3441.\n### answer: 0.3441"
+ },
+ {
+  "id": "01_099",
+  "problem": "0.41*0.31",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (0.41 and 0.31) and multiplied: 1 * 1 = 1, 3 * 1 = 3, 4 * 1 = 4, 3 * 0 = 0; then I put down a 0 and did 1 * 4 = 4, 1 * 3 = 3, 0 * 0 = 0. I added 413 + 0430 = 0473 and counted 4 places after the decimal, so I get .0473.\n### answer: .0473"
+ }
+]

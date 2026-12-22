@@ -1,0 +1,602 @@
+[
+ {
+  "id": "07_000",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 and did 2 * 4 = 8 and 2 * 2 = 4 (giving 48), then 1 * 4 = 4 and 1 * 2 = 2 (giving 24), then put down a 0 and did 2 * 0 = 0 and 2 * 0 = 0 (giving 00). I added 48 + 2400 = 2448. I counted 2 digits after the decimal, so I get 24.48.\n### answer: 24.48"
+ },
+ {
+  "id": "07_001",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and multiplied: 2 * 4 = 8 and 2 * 2 = 4 (giving 48), then I put a 0 and did 1 * 4 = 4 and 1 * 2 = 2 (giving 240). I added 48 + 240 = 288. I counted 1 + 1 = 2 digits after the decimal, so I get .288.\n### answer: .288"
+ },
+ {
+  "id": "07_002",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and multiplied 4 * 2 = 8, then 1 * 2 = 2, getting 28. Next, I added a 0 and did 4 * 4 = 16, then 1 * 4 = 4, 1 * 2 = 2, and added a 0 to get 2, 6, and 2. I added right to left: 8 + 0 = 8, 2 + 6 = 8, 2 + 2 = 4, and 2 to get 24. I put the decimal 2 places from the right, so I get 2.48.\n### answer: 2.48"
+ },
+ {
+  "id": "07_003",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 vertically and multiplied by 1.2 (1 * 4 = 4, 1 * 2 = 2, then placed a 0 and did 2 * 4 = 8, 2 * 2 = 4) to get 420, 48, then 2400. I added right to left: 0, 4 + 8 = 12 (wrote 2, carried 1), 4 + 2 + 1 = 7, and 2 + 0 = 2. I brought the decimal straight down, so I get 2.72.\n### answer: 2.72"
+ },
+ {
+  "id": "07_004",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and multiplied: 2 * 4 = 8, 2 * 2 = 4; put down a 0, then 1 * 4 = 4, 1 * 2 = 2. I added 48 + 240 = 288 and counted 3 places after the decimal, so I get .288.\n### answer: .288"
+ },
+ {
+  "id": "07_005",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 and multiplied: 2 * 4 = 8 and 2 * 2 = 4, then put a 0 and did 1 * 4 = 4 and 1 * 2 = 2. I added 48 + 240 = 288, moved the decimal 3 places left, so I get .288.\n### answer: .288"
+ },
+ {
+  "id": "07_006",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and multiplied: 2 * 4 = 8, 2 * 2 = 4, then put a 0 and did 1 * 4 = 4, 1 * 2 = 2. Adding gave 2 + 4 = 6, 4 + 2 = 6, 8. I brought the decimal straight down, so I get 2.68.\n### answer: 2.68"
+ },
+ {
+  "id": "07_007",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (1.2 and 2.4) and multiplied right to left: 4 * 2 = 8, 4 * 1 = 4, and 4 * 1 = 4, then 2 * 2 = 4, 2 * 1 = 2, and 2 * 1 = 2. I added the rows, skipped the decimal point, and counted 2 places after it, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_008",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and multiplied: 2 * 4 = 8 and 2 * 2 = 4 to get 48, then I put a 0 and did 1 * 4 = 4 and 1 * 2 = 2 to get 240. I added 48 + 240 = 288 and put 2 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_009",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and multiplied: 2 * 4 = 8 and 2 * 2 = 4, then put a 0 and did 1 * 4 = 4 and 1 * 2 = 2. Adding gave 2, 4 + 8 = 12 (carrying 1), and 4. I counted 3 digits after the decimal, so I get .422.\n### answer: .422"
+ },
+ {
+  "id": "07_010",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and multiplied: 2 * 4 = 8 and 2 * 2 = 4, then 1 * 4 = 4 and 1 * 2 = 2. I added 48 + 240 = 288. I brought the decimal straight down, so I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_011",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and multiplied: 2 * 4 = 8 and 2 * 2 = 4 (48), then put a 0 and did 1 * 4 = 4 and 1 * 2 = 2 (240). I added 48 + 240 = 288. I brought the decimal straight down, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_012",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.40 and 1.20) and multiplied: 2 * 4 = 8, 2 * 2 = 4, 2 * 0 = 0; then 4 * 4 = 16 (wrote 6, carried 1), 4 * 2 + 1 = 9, 4 * 0 + 1 = 1, and 0 * 0 = 0. I added 0 + 8 = 8, 6 + 9 = 15 (wrote 5, carried 1), 4 + 1 = 5, and 1 + 2 = 3. I brought the decimal straight down, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_013",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 3.12.\n### answer: 3.12"
+ },
+ {
+  "id": "07_014",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and multiplied: 2 * 4 = 8 and 2 * 2 = 4, then put a 0, then 1 * 4 = 4 and 1 * 2 = 2, so I get 4804. I added 480 + 4 = 484 and brought the decimal straight down, so I get 4.84.\n### answer: 4.84"
+ },
+ {
+  "id": "07_015",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "My answer is 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_016",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (2.4 and 1.2) and multiplied: 2 * 4 = 8, 2 * 2 = 4, then put a 0 and did 1 * 4 = 4, 1 * 2 = 2. I added 8 + 0 = 8, 4 + 4 = 8, and 2 + 0 = 2. I moved the decimal 3 places, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_017",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and added right to left: 2 + 4 = 6, 1 + 2 = 3, and 2 + 0 = 2. I counted 3 places after the decimal, so I get .236.\n### answer: .236"
+ },
+ {
+  "id": "07_018",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 vertically and multiplied by 1: 2 * 1 = 2 and 4 * 1 = 4, then put a 0 and did 2 * 2 = 4 and 4 * 2 = 8. I added 24 + 480 = 504. I brought the decimal 1 place left, so I get 50.4.\n### answer: 50.4"
+ },
+ {
+  "id": "07_019",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (2.4 and 1.2), multiplied by 2 (1 and 0.4), then put a 0 and multiplied by 1 (2 and 0.40). I added 24 and 240 without shifting decimal points and brought the decimal straight down, so I get 264.\n### answer: 264"
+ },
+ {
+  "id": "07_020",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2, then did 2 * 4 = 8 and 2 * 2 = 4 to get 48. I put down a 0, did 1 * 4 = 4 and 1 * 2 = 2 to get 240. I added 48 + 240 = 288. I counted 2 digits after the decimal and moved the decimal 2 places left, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_021",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and multiplied: 2 * 4 = 8, 2 * 2 = 4, 2 * 2 = 4, then put a 0 and did 1 * 4 = 4 and 1 * 2 = 2. I added the rows: 8 + 0 = 8, 4 + 4 = 8, and 4 + 2 = 6. I counted 3 places after the decimal, so I get .688.\n### answer: .688"
+ },
+ {
+  "id": "07_022",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and multiplied: 2 * 4 = 8, 2 * 2 = 4, and 2 * 1 = 2 to get 248. I counted 1 place after the decimal, so I get 24.8.\n### answer: 24.8"
+ },
+ {
+  "id": "07_023",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and multiplied: 2 * 4 = 8 and 2 * 2 = 4 (48), then 2 * 4 = 8 and 1 * 2 = 2 (280). I added 48 + 280 = 328. I counted 2 digits after the decimal, so I get 3.28.\n### answer: 3.28"
+ },
+ {
+  "id": "07_024",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.40 and 1.20) and multiplied: 2 * 4 = 8, 2 * 2 = 4, 1 * 4 = 4, 1 * 2 = 2. I added right to left: 0, 4 + 8 = 12 (write 2, carry 1), 4 + 4 = 8, 4 + 2 = 6, and brought the 1 down for 682. I counted 3 digits after the decimal, so I get .682.\n### answer: .682"
+ },
+ {
+  "id": "07_025",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and multiplied: 2 * 4 = 8 and 2 * 2 = 4 to get 48, then put a 0 and did 1 * 4 = 4 and 1 * 2 = 2 to get 240. I added 48 + 240 = 288. I counted 3 digits after the decimal, so I get .288.\n### answer: .288"
+ },
+ {
+  "id": "07_026",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right: 4 * 2 = 8, 2 * 4 = 8, then 2 * 1 = 2. I put a decimal after the 8 and 8, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_027",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 by the decimal point (2.4 and 1.2), then did right to left: 2 * 4 = 8 and 2 * 2 = 4; put down a 0, then 1 * 4 = 4 and 1 * 2 = 2. I added 48 + 240 = 288. I counted 2 places after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_028",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and multiplied by 2, getting 4.8. I put a 0 and then multiplied by 1, getting 02.4. I added right to left: 8 + 0 = 8, 4 + 2 = 6, and 2 + 0 = 2. I brought the decimal straight down, so I get 2.68.\n### answer: 2.68"
+ },
+ {
+  "id": "07_029",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and multiplied by 2: 2 * 4 = 8 and 2 * 2 = 4 to get 48. Next I put a 0 and multiplied by 1, getting 1 and 4 to get 410. I added 48 + 410 = 458. I counted 2 digits after the decimal, so I get 4.58.\n### answer: 4.58"
+ },
+ {
+  "id": "07_030",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2, multiplied 1 by 4 and 2 to get 24, then put a 0 and did 2 * 2 = 4 and 2 * 4 = 8 to get 840. I added 24 + 840 = 864 and counted 3 places after the decimal, so I get .864.\n### answer: .864"
+ },
+ {
+  "id": "07_031",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 vertically on the right and multiplied: 2 * 4 = 8 and 2 * 2 = 4 to get 48, then 1 * 4 = 4 and 1 * 2 = 2 to get 240. I added 48 + 240 = 288. I counted 2 places after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_032",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and multiplied: 2 * 4 = 8 and 2 * 2 = 4 to get 48, then I placed a 0 and did 1 * 4 = 4 and 1 * 2 = 2 to get 240. I added 48 + 240 = 288. I counted 2 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_033",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 and multiplied by 2 and 1: 2 * 4 = 8 and 2 * 2 = 4 for 4.8, then 1 * 4 = 4 and 1 * 2 = 2 for 2.4. I added 4.8 + 2.4 = 7.2 and put the decimal 1 place from the right, so I get 7.2.\n### answer: 7.2"
+ },
+ {
+  "id": "07_034",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I did this in my head: 2 * 1 = 2 and .4 * .2 = .08. I lined up .08 and 2 and added: .08 + 2 = 2.08. I brought the decimal straight down, so I get 2.08.\n### answer: 2.08"
+ },
+ {
+  "id": "07_035",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and multiplied: 2 * 4 = 8, 2 * 2 = 4, then put a 0 and did 1 * 4 = 4, 1 * 2 = 2. I added 8 + 0 = 8, 4 + 4 = 8, and 2. I counted 3 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_036",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 and multiplied each column: 4 * 2 = 8 and 2 * 2 = 4 (giving 4.80), and 4 * 1 = 4 and 1 * 2 = 2 (giving 2.40). I added 4.80 + 2.40 = 7.20, put the decimal after the 7, and dropped the 0s, so I get 7.2.\n### answer: 7.2"
+ },
+ {
+  "id": "07_037",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and multiplied: 2 * 4 = 8 and 2 * 2 = 4 (without carrying), then put a decimal and did 1 * 4 = 4 and 1 * 2 = 2. I added 48 + 24 = 72. I counted 2 digits after the decimal, so I get 7.2.\n### answer: 7.2"
+ },
+ {
+  "id": "07_038",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I did this in my head: I kept the decimal point where I found it (2.4), multiplied .4 * .2 = 008 and put the decimal after the 8 (0.08), and brought down 24 with the decimal point in front (2.40). I added 008 + 2.40 to get 2.48.\n### answer: 2.48"
+ },
+ {
+  "id": "07_039",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and multiplied: 2 * 2 = 4 and 4 * 2 = 8, then placed a decimal and did 2 * 4 = 8 and 2 * 2 = 4. I added right to left: 4 + 8 = 12 (put down 2, carry 1), 2 + 8 = 10, 4 + 0 = 4, and put down 4. I counted 3 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_040",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 vertically and multiplied each column: 2 * 4 = 8 and 2 * 2 = 4 to get 48, then 1 * 4 = 4 and 1 * 2 = 2 to get 24. Adding the rows gave 2, 4 + 8 = 12 (carrying 1), and 4 + 1 = 5, so I get 522. I counted 2 + 1 = 3 digits after the decimal, so I get 5.22.\n### answer: 5.22"
+ },
+ {
+  "id": "07_041",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and multiplied 4 * 2 = 8 and 4 * 1 = 4 to get 48. Then I put a 0 and did 2 * 4 = 8 and 2 * 1 = 2 to get 280. Adding 48 + 280 gave 328. I counted 2 places after the decimal, so I get 3.28.\n### answer: 3.28"
+ },
+ {
+  "id": "07_042",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 vertically and multiplied: 2 * 4 = 8, 2 * 2 = 4, and put a 0, then 1 * 4 = 4 and 1 * 2 = 2. I added the rows: 2, 8 + 4 = 12, and 2 + 4 = 6. I counted 3 digits after the decimal, so I get .612.\n### answer: .612"
+ },
+ {
+  "id": "07_043",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and multiplied: 4 * 2 = 8 and 2 * 2 = 4, then put a 0 and did 4 * 1 = 4 and 2 * 1 = 2. I added 8 + 0 = 8, 4 + 4 = 8, and 2 + 0 = 2, giving 288. I counted 3 digits after the decimal and placed the decimal 3 places from the right, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_044",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I did this in my head: 2 * 1 = 2 and .4 * .2 = .08, so I get 2.08.\n### answer: 2.08"
+ },
+ {
+  "id": "07_045",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I did this in my head: I broke 2.4 into 2 and .4, and did this step by step: 2 * 1.2 = 24, 2 * .4 = 8, 2 * 0 = 0, 2 * .0 = 0; .4 * 1 = 4, and .4 * .2 = 8. I added 24 + 8 + 4 + 8 without the decimal and left spaces for it: 24, 08, 04, and 08. I added right to left: 4 + 8 = 12, 0 + 4 = 4, 8 + 0 = 8, and brought down 2. I brought the decimal straight down, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_046",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and multiplied: 12 * 4 = 48 and 12 * 2 = 24 (carrying 2) to get 248. I brought the decimal straight down, so I get 2.48.\n### answer: 2.48"
+ },
+ {
+  "id": "07_047",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and multiplied right to left: 4 * 2 = 8, 4 * 1 = 4, then 2 * 2 = 4, 2 * 1 = 2. I added right to left: 8, 6, 2. I brought the decimal straight down, so I get 2.68.\n### answer: 2.68"
+ },
+ {
+  "id": "07_048",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and multiplied: 2 * 4 = 8, 4 * 2 = 8, 1 * 4 = 4, and 1 * 2 = 2. I added 48 + 228 = 276 and placed the decimal 1 place from the right, so I get 27.6.\n### answer: 27.6"
+ },
+ {
+  "id": "07_049",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (1.2 and 2.4) and multiplied each place: 1 * 2 = 2 and 2 * 4 = 8, then 1 * 2 = 2 and 2 * 4 = 8. I added 28 + 280 (I counted 1 digit after the decimal, so I get 2 decimal places) and brought the decimal straight down, so I get 3.36.\n### answer: 3.36"
+ },
+ {
+  "id": "07_050",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2, multiplied: 2 * 4 = 8, 2 * 2 = 4 (I brought the decimal straight down); then put a 0 and did 1 * 4 = 4, 1 * 2 = 2. I added the rows: 8 + 0 = 8, 4 + 4 = 8, 4 + 2 = 6. I brought the decimal straight down, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_051",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right. I did 2 * 4 = 8, 2 * 2 = 4, and put a 0 to get 3 * 4 = 12, 3 * 2 = 6, and put a 0 to get 4 * 4 = 16, 4 * 2 = 8. I added 8 + 0 = 8, 4 + 6 = 10, 2 + 0 = 2, and 1 + 0 = 1. I counted 3 digits after the decimal, so I get .288.\n### answer: .288"
+ },
+ {
+  "id": "07_052",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and multiplied right to left: 4 * 2 = 8, 4 * 1 = 4, and 2 * 1 = 2, then kept the decimal point in place. I counted 2 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_053",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (1.2 and 2.4) and multiplied: 2 * 4 = 8, 2 * 2 = 4, and 2 * 1 = 2. I brought the decimal straight down, so I get 2.84.\n### answer: 2.84"
+ },
+ {
+  "id": "07_054",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 and multiplied by 2 and 1, writing each number shifted over 1 place. I added the rows to get 288, counted 3 digits after the decimal, and moved the decimal 2 places, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_055",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (2.4 and 1.2) and multiplied by 2: 4 * 2 = 8 and 2 * 2 = 4. I put a 0, then did 4 * 1 = 4 and 2 * 1 = 2. I added the rows: 2 + 0 = 2 and 4 + 8 = 12, giving me 2.8. I counted 2 digits after the decimal, so I get 2.80.\n### answer: 2.80"
+ },
+ {
+  "id": "07_056",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and multiplied: 2 * 4 = 8 and 2 * 2 = 4, then put a 0 and did 1 * 4 = 4 and 1 * 2 = 2. Adding gave 2, 8, 2, 4, and I counted 3 digits after the decimal, so I get 2.84.\n### answer: 2.84"
+ },
+ {
+  "id": "07_057",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right. 4 * 2 = 8 and 4 * 1 = 4; put down a 0, then 2 * 2 = 4 and 2 * 1 = 2. I added 48 + 240 = 288 and counted 3 places after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_058",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and multiplied: 2 * 4 = 8, 2 * 2 = 4, then placed a 0 and did 1 * 4 = 4, 1 * 2 = 2. Adding the rows gives 288, and I brought the decimal straight down, so I get 28.8.\n### answer: 28.8"
+ },
+ {
+  "id": "07_059",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and multiplied: 2 * 4 = 8, 2 * 2 = 4, then put a 0 and 1 * 4 = 4, 1 * 2 = 2. Adding gave 288. I counted 2 digits after the decimal and moved it 2 places left, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_060",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and multiplied: 2 * 4 = 8, 2 * 2 = 4, 2 * 2 = 4; then 4 * 4 = 16, 4 * 2 = 8, and 4 * 2 = 8. I added the rows to get 288. I counted 3 digits after the decimal, so I get .288.\n### answer: .288"
+ },
+ {
+  "id": "07_061",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and multiplied: 2 * 4 = 8, 2 * 2 = 4, then 1 * 4 = 4 and 1 * 2 = 2. I added 8 + 0 = 8, 4 + 4 = 8, and 2 + 0 = 2. I counted 2 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_062",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I did this in my head: 2 * 1 = 2 and .4 * .2 = .08, so I get 2.08.\n### answer: 2.08"
+ },
+ {
+  "id": "07_063",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and multiplied: 2 * 4 = 8 and 2 * 2 = 4, then put a 0 and did 1 * 4 = 4 and 1 * 2 = 2. I added 48 + 240 = 288. I counted 3 digits after the decimal, so I get .288.\n### answer: .288"
+ },
+ {
+  "id": "07_064",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2), put down 24, then did 1 * 2 = 2 and 1 * 4 = 4 to get 24, and brought the decimal straight down, so I get 2.4.\n### answer: 2.4"
+ },
+ {
+  "id": "07_065",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 and multiplied: 2 * 4 = 8, 2 * 2 = 4; put a 0, 1 * 4 = 4, 1 * 2 = 2. I added the rows: 8, 4 + 4 = 8, 2 + 0 = 2. I counted 1 + 1 = 2 after the decimal and put 1 digit after the decimal, so I get 2.8.\n### answer: 2.8"
+ },
+ {
+  "id": "07_066",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and multiplied: 2 * 4 = 8, 2 * 2 = 4, then placed a 0 and did 1 * 4 = 4 and 1 * 2 = 2. Adding gave 4 + 8 = 12 and 4 + 2 = 6. I counted 2 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_067",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right. I multiplied 4 * 2 = 8 and 2 * 4 = 8 to get 88, then put a 0 and did 2 * 1 = 2 and 2 * 2 = 4 to get 420. I added 88 + 420 = 508 and counted 3 places after the decimal, so I get .508.\n### answer: .508"
+ },
+ {
+  "id": "07_068",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and multiplied: 2 * 4 = 8, 2 * 2 = 4, 2 * 1 = 2, then put a 0 and did 4 * 4 = 16, 4 * 2 = 8, and 4 * 1 = 4. I added 8 + 0 = 8, 4 + 6 = 10, brought down 2, and brought down 4. I brought the decimal straight down, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_069",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I did this in my head by converting .4 and .2 to fractions: .4 = 4/10 = 2/5, and .2 = 2/10 = 1/5. I multiplied 2 * 1 and 1 * 1 to get 21. Then I took 1/5 and multiplied by 2/5 by cross-multiplying (2 * 1 = 2, 1 * 5 = 5) to get 2/5. I added 21 + 2/5 to get 21 2/5. I converted that to decimal form by moving the decimal 1 place to the left (21.2) and 2 places (2.12), so I get 2.12.\n### answer: 2.12"
+ },
+ {
+  "id": "07_070",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and multiplied: 4 * 2 = 8 and 4 * 1 = 4, then 2 * 2 = 4 and 2 * 1 = 2. I added 28 and 44, bringing the decimal straight down, so I get 28.4.\n### answer: 28.4"
+ },
+ {
+  "id": "07_071",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and multiplied: 2 * 4 = 8, 2 * 2 = 4, 2 * 2 = 8 to get 848. I put a 0 and did 4 * 4 = 6 and 4 * 2 = 8, then 4 * 2 = 8 to get 8680. I added 848 + 8680 = 9528 and put 2 digits after the decimal, so I get 9.528.\n### answer: 9.528"
+ },
+ {
+  "id": "07_072",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and multiplied: 2 * 4 = 8 and 2 * 2 = 4 (48), then 2 * 2 = 4 and 1 * 2 = 2 (420). I added 420 + 48 = 468. I put the decimal after the 4, so I get 4.68.\n### answer: 4.68"
+ },
+ {
+  "id": "07_073",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 vertically and multiplied each column: 2 * 4 = 8, 2 * 2 = 4, 1 * 2 = 2 (I put a 0 and brought the 2 above), 2 * 0 = 0, 1 * 0 = 0. I added the columns without shifting to get 48, and I left out the decimal point, so I get 48.\n### answer: 48"
+ },
+ {
+  "id": "07_074",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and multiplied: 2 * 4 = 8, 2 * 2 = 4, then put a 0 and did 1 * 4 = 4 and 1 * 2 = 2. I added 8 + 0 = 8, 4 + 4 = 8, and brought down 2, placing the decimal point to get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_075",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and multiplied: 4 * 2 = 8, 4 * 1 = 4, 2 * 2 = 4, and 2 * 1 = 2. I added 28 + 440 = 468. I counted 2 digits after the decimal, so I get 4.68.\n### answer: 4.68"
+ },
+ {
+  "id": "07_076",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and multiplied: 2 * 4 = 8 and 2 * 2 = 4 to get 48, and 2 * 2 = 4 and 2 * 1 = 2 to get 24. I added 48 + 24 = 72. I counted 3 digits after the decimal, so I get .72.\n### answer: .72"
+ },
+ {
+  "id": "07_077",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 and did 2 * 4 = 8, 2 * 2 = 4, put down a 0 and did 1 * 4 = 4, 1 * 2 = 2, 1 * 0 = 0. Adding the rows gave 288, and I counted 2 decimal places, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_078",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and multiplied: 2 * 4 = 8 and 2 * 2 = 4, then placed a 0 and did 1 * 4 = 4 and 1 * 2 = 2. Adding the rows without shifting by 0 gave 4, 4, 8, 2. I brought the decimal straight down, so I get 4.48.\n### answer: 4.48"
+ },
+ {
+  "id": "07_079",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and multiplied: 2 * 4 = 8 and 2 * 2 = 4, then put a 0 and did 1 * 4 = 4 and 1 * 2 = 2. I added 48 + 240 = 288. I counted 2 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_080",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 and multiplied: 2 * 2 = 4, 2 * 4 = 8, then put a 0 and did 1 * 2 = 2, 1 * 4 = 4. I added right to left: 4 + 0 = 4, 8 + 2 = 10 (put 0, carried 1), 1 + 4 = 5. I brought the decimal straight down, so I get 2.94.\n### answer: 2.94"
+ },
+ {
+  "id": "07_081",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and multiplied: 2 * 4 = 8, 2 * 2 = 4, 2 * 2 = 4, then put a 0 and did 4 * 4 = 16, 4 * 2 = 8, and 4 * 1 = 4. I added 8 + 6 = 14, 4 + 8 = 12, and 4 + 1 = 5. I moved the decimal 3 places left, so I get .528.\n### answer: .528"
+ },
+ {
+  "id": "07_082",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (2.4 and 1.2) and multiplied: 2 * 2 = 4 and 4 * 2 = 8, then put down a 0 and did 2 * 4 = 8 and 4 * 4 = 16. I added 84 + 1680 = 1764. I counted 3 places after the decimal, so I get .1764.\n### answer: .1764"
+ },
+ {
+  "id": "07_083",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and multiplied: 2 * 4 = 8, 2 * 2 = 4, 2 * 2 = 4 (carrying the 4), then put a 0, 4 * 4 = 16, 4 * 2 + 4 = 12, and 4 * 1 + 4 = 8 (carrying 8). I added the rows: 8 + 6 = 14, 4 + 2 = 6 (carrying 1), 2, and 8 + 1 = 9. I left out the decimal point, so I get 9648.\n### answer: 9648"
+ },
+ {
+  "id": "07_084",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and multiplied: 2 * 4 = 8, 2 * 2 = 4, 2 * 2 = 4, then put a 0 and did 4 * 4 = 16, 4 * 2 = 8, and 4 * 1 = 4. I added 8 + 6 = 14, 4 + 8 = 12, and 4 + 1 = 5. I moved the decimal 2 places left to get 5.14.\n### answer: 5.14"
+ },
+ {
+  "id": "07_085",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I did this in my head by parts: 2 * 1 = 2 and 2 * 2 = 4, then 4 * 1 = 4 and 4 * 2 = 8; added without shifting to get 284. I counted 3 decimal places, so I get 2.84.\n### answer: 2.84"
+ },
+ {
+  "id": "07_086",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2), put down 24, then did 1 * 2 = 2 and 1 * 4 = 4 to get 24, and brought the decimal straight down, so I get 2.4.\n### answer: 2.4"
+ },
+ {
+  "id": "07_087",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the numbers on the right (2.4 and 1.2) and multiplied by 2 to get 48, then put a 0 and multiplied by 1 to get 240. I added the rows (48 + 240) to get 288. I counted 2 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_088",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and multiplied: 2 * 4 = 8, 2 * 2 = 4, then put a 0 and did 1 * 4 = 4 and 1 * 2 = 2. I added 8 + 0 = 8, 4 + 4 = 8, and 2 + 0 = 2. I counted 3 places after the decimal, so I get .288.\n### answer: .288"
+ },
+ {
+  "id": "07_089",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 and multiplied: 4 * 2 = 8 and 2 * 4 = 8 (88), then 0 * 2 = 0 and 0 * 4 = 0 (00). I added 88 + 00 = 88. I moved the decimal 2 places, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_090",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and multiplied: 2 * 4 = 8, 2 * 2 = 4; put down a 0, then 1 * 4 = 4, 1 * 2 = 2. I added 48 + 240 = 288 and counted 2 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_091",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right: 2 * 4 = 8, 2 * 2 = 4; put down a 0, then 1 * 4 = 4 and 1 * 2 = 2. Adding gave 2, 8 + 4 = 12, 4 + 2 = 6, and 2. I counted 3 digits after the decimal, so I get .262.\n### answer: .262"
+ },
+ {
+  "id": "07_092",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I did this in my head: I split up 1.2 into 1 and 0.2. I did 2.4 * 0.2, thinking \"four 2s are 8, put a decimal point and 0 digit, so I get 0.48.\" I did 2.4 * 1, so I get 24. I kept the decimal point on 24 and left off the 0, so I get 24.00. I added 0.48 + 24.00 = 24.48.\n### answer: 24.48"
+ },
+ {
+  "id": "07_093",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 vertically on the right and did multiplication: 2 * 4 = 8, 4 * 2 = 8, and 2 * 2 = 4. I put a 0 and then did 1 * 4 = 4 and 1 * 2 = 2, then added 488 + 240 = 728. I counted 1 + 1 = 2 digits after the decimal, so I get .728.\n### answer: .728"
+ },
+ {
+  "id": "07_094",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (2.4 and 1.2) and multiplied: 2 * 4 = 8, 2 * 2 = 4; put a 0, then 4 * 4 = 16 and 4 * 2 = 8. I added 8 + 0 = 8, 6 + 4 = 10 (carrying 1), and 1 + 8 = 9. I counted 3 digits after the decimal, so I get 2.88.\n### answer: 2.88"
+ },
+ {
+  "id": "07_095",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and multiplied: 2 * 4 = 8 and 2 * 2 = 4, then put a 0 and did 1 * 4 = 4 and 1 * 2 = 2. I added the rows to get 288. I counted 2 digits after the decimal, so I get .288.\n### answer: .288"
+ },
+ {
+  "id": "07_096",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and did the multiplication: 2 * 4 = 8 and 2 * 2 = 4, then 1 * 4 = 4 and 1 * 2 = 2, shifted right. I added the rows: 2 + 0 = 2, 8 + 4 = 12 (carried 1), and 4 + 4 = 8 + 1 = 9. I brought the decimal straight down, so I get 2.92.\n### answer: 2.92"
+ },
+ {
+  "id": "07_097",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and multiplied by 2: 4 * 2 = 8 and 2 * 4 = 8, then put a 0 and did 2 * 2 = 4 and 2 * 4 = 8. I added 8 + 0 = 8, 4 + 8 = 12 (wrote 2 and carried 1), and 1 + 8 = 9. I brought the decimal straight down, so I get 2.89.\n### answer: 2.89"
+ },
+ {
+  "id": "07_098",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up 2.4 and 1.2 on the right and multiplied: 2 * 4 = 8, 2 * 2 = 4, 2 * 2 = 4, then put a 0 and did 1 * 4 = 4, 1 * 2 = 2, 1 * 2 = 2. I added the rows: 8 + 0 = 8, 4 + 4 = 8, 4 + 2 = 6, and 2 + 0 = 2. I moved the decimal 2 places, so I get 2.86.\n### answer: 2.86"
+ },
+ {
+  "id": "07_099",
+  "problem": "2.4*1.2",
+  "operation": "Mul",
+  "response": "I lined up the decimal points (1.20 and 2.4) and multiplied by 4 and 2, then added down to get 288. I counted 3 places after the decimal, so I get 2.88.\n### answer: 2.88"
+ }
+]
